@@ -1,0 +1,13 @@
+.env
+*.env
+*.sqlite
+*.sqlite-*
+*.warc
+*.warc.gz
+data/release/
+/models/
+/cache/
+/runs/
+__pycache__/
+.pytest_cache/
+/reproduced/

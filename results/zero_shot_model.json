@@ -1,0 +1,225 @@
+{
+ "experiment": "zero-shot-model",
+ "model_file": "~/the final zero-shot model (zs_final.pkl)",
+ "sha256": "022941d11ce6e17aac4c5043b90f4395ace431c68247264670821d7fb79215ff",
+ "sha1": "6bb9e43d9dae1d7710fca3b16a48ac74654abb24",
+ "format": "pickle of sklearn HistGradientBoostingClassifier (as the leave-one-language-out models); load: src.zs_scorer.load_model",
+ "train_file": "~/lrl-crawl-data/models/e54/zs_final_train.npz",
+ "train_sha256": "cf9924342798bf933d10fe25ccb23b30bce1a1a2c17138c22ec8da8209913390",
+ "train_labels": [
+  "mni_Beng",
+  "ike_Cans",
+  "ava_Cyrl",
+  "chv_Cyrl",
+  "kaa_Cyrl",
+  "kbd_Cyrl",
+  "xmf_Geor",
+  "atj_Latn",
+  "bre_Latn",
+  "fij_Latn",
+  "lug_Latn",
+  "mak_Latn",
+  "nah_Latn",
+  "sma_Latn",
+  "smn_Latn",
+  "wsg_Telu"
+ ],
+ "per_label": {
+  "mni_Beng": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 0,
+   "rows": 8000,
+   "pos": 5371,
+   "pos_share": 0.671375
+  },
+  "ike_Cans": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 586,
+   "rows": 7414,
+   "pos": 4460,
+   "pos_share": 0.6015646074993256
+  },
+  "ava_Cyrl": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 0,
+   "rows": 8000,
+   "pos": 1777,
+   "pos_share": 0.222125
+  },
+  "chv_Cyrl": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 0,
+   "rows": 8000,
+   "pos": 5251,
+   "pos_share": 0.656375
+  },
+  "kaa_Cyrl": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 0,
+   "rows": 8000,
+   "pos": 4254,
+   "pos_share": 0.53175
+  },
+  "kbd_Cyrl": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 4835,
+   "rows": 3165,
+   "pos": 298,
+   "pos_share": 0.09415481832543444
+  },
+  "xmf_Geor": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 1,
+   "rows": 7999,
+   "pos": 7296,
+   "pos_share": 0.9121140142517815
+  },
+  "atj_Latn": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 0,
+   "rows": 8000,
+   "pos": 2582,
+   "pos_share": 0.32275
+  },
+  "bre_Latn": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 0,
+   "rows": 8000,
+   "pos": 6718,
+   "pos_share": 0.83975
+  },
+  "fij_Latn": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 6247,
+   "rows": 1753,
+   "pos": 199,
+   "pos_share": 0.11351968054763263
+  },
+  "lug_Latn": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 339,
+   "rows": 7661,
+   "pos": 502,
+   "pos_share": 0.06552669364312753
+  },
+  "mak_Latn": {
+   "rows_sampled": 98,
+   "rows_dropped_host_rule": 0,
+   "rows": 98,
+   "pos": 98,
+   "pos_share": 1.0
+  },
+  "nah_Latn": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 6653,
+   "rows": 1347,
+   "pos": 668,
+   "pos_share": 0.495916852264291
+  },
+  "sma_Latn": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 165,
+   "rows": 7835,
+   "pos": 986,
+   "pos_share": 0.12584556477345246
+  },
+  "smn_Latn": {
+   "rows_sampled": 8000,
+   "rows_dropped_host_rule": 0,
+   "rows": 8000,
+   "pos": 6805,
+   "pos_share": 0.850625
+  },
+  "wsg_Telu": {
+   "rows_sampled": 1226,
+   "rows_dropped_host_rule": 0,
+   "rows": 1226,
+   "pos": 1016,
+   "pos_share": 0.8287112561174551
+  }
+ },
+ "rows": 94498,
+ "pos": 48281,
+ "pos_share": 0.5109208660500751,
+ "n_iter": 200,
+ "features": [
+  "a_pL",
+  "a_logrank",
+  "a_top1_is_L",
+  "a_top1_p",
+  "a_empty",
+  "c_pL",
+  "c_logrank",
+  "c_top1_is_L",
+  "c_top1_p",
+  "c_empty",
+  "src_is_L",
+  "src_conf_L",
+  "src_known",
+  "src_conf_any",
+  "u_tag_is_L",
+  "u_tag_other2",
+  "u_tag_other3",
+  "u_tag_same_as_src",
+  "u_src_tag_is_L",
+  "u_hreflang_is_L",
+  "same_host",
+  "same_regdom",
+  "anchor_len",
+  "anchor_words",
+  "src_n_extracted"
+ ],
+ "n_features": 25,
+ "params": {
+  "categorical_features": "from_dtype",
+  "class_weight": null,
+  "early_stopping": "auto",
+  "interaction_cst": null,
+  "l2_regularization": 0.0,
+  "learning_rate": 0.1,
+  "loss": "log_loss",
+  "max_bins": 255,
+  "max_depth": 4,
+  "max_features": 1.0,
+  "max_iter": 200,
+  "max_leaf_nodes": 31,
+  "min_samples_leaf": 20,
+  "monotonic_cst": null,
+  "n_iter_no_change": 10,
+  "random_state": 0,
+  "scoring": "loss",
+  "tol": 1e-07,
+  "validation_fraction": 0.1,
+  "verbose": 0,
+  "warm_start": false
+ },
+ "sklearn": "1.7.2",
+ "numpy": "1.26.4",
+ "train_per_label": 8000,
+ "sample_seed": 0,
+ "host_rule": {
+  "rule": "drop rows with source or target host in a seed host of a test label",
+  "n_test_labels": 40,
+  "test_labels_without_seed_file": [],
+  "n_test_hosts": 423,
+  "dropped": {
+   "mni_Beng": 0,
+   "ike_Cans": 586,
+   "ava_Cyrl": 0,
+   "chv_Cyrl": 0,
+   "kaa_Cyrl": 0,
+   "kbd_Cyrl": 4835,
+   "xmf_Geor": 1,
+   "atj_Latn": 0,
+   "bre_Latn": 0,
+   "fij_Latn": 6247,
+   "lug_Latn": 339,
+   "mak_Latn": 0,
+   "nah_Latn": 6653,
+   "sma_Latn": 165,
+   "smn_Latn": 0,
+   "wsg_Telu": 0
+  },
+  "dropped_total": 18826
+ }
+}

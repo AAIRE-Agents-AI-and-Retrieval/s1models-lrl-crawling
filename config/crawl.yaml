@@ -1,0 +1,7 @@
+user_agent: "LRLCrawlResearch/0.1 (contact: <your e-mail>)"
+request_timeout: 10
+lid_threshold: 0.7
+host_interval_s: 1.0
+max_url_length: 65536
+robots_cache_s: 86400
+glotlid_model_path: models/model_v3.bin  # relative: under the data root (env LRL_DATA, src/paths.py)

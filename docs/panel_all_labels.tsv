@@ -1,0 +1,419 @@
+label	name	script	family	sub	sites	glotcc_files	docs	hosts	docs_bl	hosts_bl	seed_cap	f1	prec	rec	n	flags	eligible
+abk_Cyrl	Abkhazian	Cyrl	Abkhaz-Adyge	Abkhaz-Abaza	23	1	609	44	608	43	97	0.997506	0.995025	1.0	1483583		1
+abq_Cyrl	Abaza	Cyrl	Abkhaz-Adyge		1	1	15	2	15	2	6	0.909091	1.0	0.833333	167	M:f1/prec/rec=0.91/1.00/0.83	0
+abs_Latn	Ambonese Malay	Latn	Austronesian		2	1	15	6	15	6	10	0.967742	0.986842	0.949367	1571	M:f1/prec/rec=0.97/0.99/0.95;J:ind	1
+ace_Latn	Achinese	Latn	Austronesian		4	1	655	11	328	8	19	0.993471	0.997982	0.989	56397	J:ind/min	1
+ady_Cyrl	Adyghe	Cyrl	Abkhaz-Adyge	Circassian	4	1	31	9	31	9	16	0.994965	0.99798	0.991968	4972	J:kbd	1
+ahk_Latn	Akha	Latn	Sino-Tibetan	Lolo-Burmese	1	0	0	0	0	0	0	1.0	1.0	1.0	155160		0
+aii_Syrc	Assyrian Neo-Aramaic	Syrc	Afro-Asiatic		7	1	34	9	26	8	15	1.0	1.0	1.0	28753		1
+ain_Latn	Ainu (Japan)	Latn	Ainu		3	1	2	1	2	1	2	0.99811	1.0	0.996226	5303		0
+ajz_Latn	Amri Karbi	Latn	Sino-Tibetan		1	1	2	1	2	1	2	1.0	1.0	1.0	13017		0
+akb_Latn	Batak Angkola	Latn	Austronesian		1	1	28	4	26	3	7	0.992958	0.998988	0.987	15889		0
+alt_Cyrl	Southern Altai	Cyrl	Turkic		6	1	91	10	90	9	17	0.997501	0.997003	0.998	99816	J:kjh/tyv	1
+ami_Latn	Amis	Latn	Austronesian		2	1	21	4	20	3	7	0.9995	0.999001	1.0	102992		0
+amu_Latn	Guerrero Amuzgo	Latn	Otomanguean		1	1	8	2	8	2	6	1.0	1.0	1.0	21059		0
+ann_Latn	Obolo	Latn	Atlantic-Congo		2	1	47	3	46	2	6	1.0	1.0	1.0	26029		0
+anp_Deva	Angika	Deva	Indo-European	Eastern Indo-Aryan	2	1	16	3	16	3	8	0.831063	0.968254	0.727924	5294	M:f1/prec/rec=0.83/0.97/0.73	0
+ast_Latn	Asturian	Latn	Indo-European		179	1	14735	338	14733	338	699	0.976447	0.958574	0.995	1035393	J:spa/cat	1
+atb_Latn	Zaiwa	Latn	Sino-Tibetan		1	1	9	2	9	2	5	1.0	1.0	1.0	29528		0
+atj_Latn	Atikamekw	Latn	Algic		4	1	274	33	274	33	61	0.989744	0.994845	0.984694	1956		1
+ava_Cyrl	Avaric	Cyrl	Nakh-Daghestanian		11	1	547	16	547	16	34	0.9995	1.0	0.999	20746		1
+ban_Latn	Balinese	Latn	Austronesian		11	1	1082	31	1071	28	48	0.994481	0.997986	0.991	49168	J:ind	1
+bbc_Latn	Batak Toba	Latn	Austronesian		9	1	326	19	321	16	34	0.991538	0.987116	0.996	303790	J:Batak cluster	1
+bal_Arab	Southern Balochi	Arab	Indo-European		19	1	352	61	206	58	92					M:not in GlotLID v3 table;J:fas/urd	1
+bcl_Latn	Central Bikol	Latn	Austronesian		13	1	2025	20	2025	20	43	0.995507	0.994018	0.997	1221980	J:ceb/fil	1
+bdq_Latn	Bahnar	Latn	Austroasiatic		3	1	4	2	4	2	4	1.0	1.0	1.0	4989		0
+bew_Latn	Betawi	Latn	Austronesian		328	1	13004	2697	12989	2689	4812	0.981285	0.992835	0.97	19166	J:ind/zsm	1
+bho_Deva	Bhojpuri	Deva	Indo-European		12	1	949	32	948	32	57	0.961091	0.971399	0.951	65699	P:bho/bih conflated (paper Tab.3);M:f1/prec/rec=0.96/0.97/0.95	1
+bim_Latn	Bimoba	Latn	Atlantic-Congo		1	1	3	2	2	1	2	0.9995	0.999001	1.0	70688		0
+bin_Latn	Bini	Latn	Atlantic-Congo		1	1	1	1	1	1	1	0.9995	0.999001	1.0	128029		0
+bis_Latn	Bislama	Latn	Indo-European		13	1	61	21	42	15	28	0.9995	1.0	0.999	1001520	J:eng	1
+bjn_Latn	Banjar	Latn	Austronesian		10	1	799	18	799	18	28	0.94494	0.993385	0.901	32536	M:f1/prec/rec=0.94/0.99/0.90;J:min/ind	1
+blk_Mymr	Pa'o Karen	Mymr	Sino-Tibetan		2	1	34	2	34	2	6	0.997494	1.0	0.995	30885		0
+blw_Latn	Balangao	Latn	Austronesian		2	1	4	3	3	2	3	1.0	1.0	1.0	20154		0
+bpy_Beng	Bishnupriya	Beng	Indo-European		2	1	2259	3	2259	3	7	0.988878	1.0	0.978	29998		0
+bre_Latn	Breton	Latn	Indo-European		204	1	13759	331	13757	330	691	0.994492	0.995988	0.993	39269		1
+brh_Arab	Brahui	Arab	Dravidian		2	1	35	5	35	5	8	0.992958	0.998988	0.987	13664		0
+bru_Latn	Eastern Bru	Latn	Austroasiatic		1	1	128	2	128	2	6	1.0	1.0	1.0	20863		0
+brx_Deva	Bodo (India)	Deva	Sino-Tibetan		8	1	108	6	108	6	14	0.992537	1.0	0.985185	4048		1
+bts_Latn	Batak Simalungun	Latn	Austronesian		6	1	169	14	45	11	20	0.998499	0.998999	0.998	47394	J:Batak cluster	1
+btx_Latn	Batak Karo	Latn	Austronesian		6	1	46	10	45	9	20	0.982403	0.987867	0.977	199332	J:Batak cluster	1
+bxr_Cyrl	Russia Buriat	Cyrl	Mongolic-Khitan		23	1	1200	37	1200	37	81	0.993457	1.0	0.987	32989		1
+bzj_Latn	Belize Kriol English	Latn	Indo-European		2	1	3	2	3	2	3	0.99349	0.994985	0.992	127628		0
+cak_Latn	Kaqchikel	Latn	Mayan		4	1	71	7	51	4	12	0.996997	0.997996	0.996	281166	J:(Mayan cluster)	1
+cbk_Latn	Chavacano	Latn	Indo-European		4	1	332	31	329	29	49	0.987393	0.995931	0.979	120570	J:spa	1
+ccp_Latn	Chakma	Latn	Indo-European		0	1	2	1	2	1	2	0.998107	0.998737	0.997478	7957		0
+ceb_Latn	Cebuano	Latn	Austronesian		481	1	12672	1080	12449	1063	2029	0.989578	0.982266	0.997	2266139		1
+cfm_Latn	Falam Chin	Latn	Sino-Tibetan		11	1	143	20	106	16	28	0.993497	0.993994	0.993	94985	J:Chin cluster	1
+cho_Latn	Choctaw	Latn	Muskogean		3	1	4	3	1	1	1	1.0	1.0	1.0	1213		0
+chu_Cyrl	Church Slavic	Cyrl	Indo-European		2	1	12	3	12	3	5	0.957949	0.983158	0.934	30487	M:f1/prec/rec=0.96/0.98/0.93	0
+chv_Cyrl	Chuvash	Cyrl	Turkic		38	1	5347	62	5345	62	142	0.993497	0.993994	0.993	56256		1
+ckm_Latn	Chakavian	Latn	Indo-European		20	1	409	141	409	141	239	0.887591	0.921212	0.856338	3538	M:f1/prec/rec=0.89/0.92/0.86;J:hrv	1
+ckt_Cyrl	Chukot	Cyrl	Chukotko-Kamchatkan		1	1	12	1	12	1	3	0.990403	1.0	0.980989	2670		0
+cmo_Latn	Central Mnong	Latn	Austroasiatic		2	1	132	4	132	4	8	0.9995	0.999001	1.0	21164		0
+cnh_Latn	Hakha Chin	Latn	Sino-Tibetan		22	1	4267	38	4251	35	81	0.995511	0.993035	0.998	419551		1
+cop_Copt	Coptic	Copt	Afro-Asiatic		6	1	11	5	11	5	10	1.0	1.0	1.0	32357		1
+cor_Latn	Cornish	Latn	Indo-European		15	1	1240	16	1238	14	28	0.998	0.998	0.998	48753		1
+cos_Latn	Corsican	Latn	Indo-European		564	1	10554	1143	10551	1141	2209	0.980769	0.992828	0.969	11087	J:ita	1
+crk_Cans	Plains Cree	Cans	Algic		2	1	2	2	2	2	2	0.996176	1.0	0.992381	5241		0
+crk_Latn	Plains Cree	Latn	Algic		5	1	15	8	15	8	13	0.999314	1.0	0.998628	7280	J:(Cree cluster)	1
+crl_Cans	Northern East Cree	Cans	Algic	Cree-Montagnais-Naskapi	1	1	2	1	2	1	2	1.0	1.0	1.0	5053		0
+crs_Latn	Seselwa Creole French	Latn	Indo-European		4	1	72	10	71	9	18	0.993516	0.991045	0.996	506817	J:fra	1
+csb_Latn	Kashubian	Latn	Indo-European		17	1	1004	27	1004	27	61	0.983257	0.99794	0.969	10984	J:pol	1
+csw_Latn	Swampy Cree	Latn	Algic		3	1	6	2	6	2	4	0.983051	0.966667	1.0	291		0
+csy_Latn	Siyin Chin	Latn	Sino-Tibetan		1	1	6	4	5	3	5	0.99147	0.994965	0.988	43182		0
+ctd_Latn	Tedim Chin	Latn	Sino-Tibetan		7	1	510	17	481	15	33	0.938958	0.93202	0.946	78148	M:f1/prec/rec=0.94/0.93/0.95;J:Chin cluster	1
+ctu_Latn	Chol	Latn	Mayan		1	1	2	2	1	1	1	0.998999	1.0	0.998	223272		0
+dag_Latn	Dagbani	Latn	Atlantic-Congo		2	1	17	1	17	1	3	0.991444	0.997974	0.985	14289		0
+dak_Latn	Dakota	Latn	Siouan		3	1	16	3	14	1	3	1.0	1.0	1.0	2376		0
+dar_Cyrl	Dargwa	Cyrl	Nakh-Daghestanian		7	1	14	2	14	2	6	0.997732	0.995475	1.0	2200		0
+dik_Latn	Southwestern Dinka	Latn	Nilotic		3	1	28	4	18	3	6	0.997496	0.998997	0.996	47587		0
+diq_Latn	Dimli (individual language)	Latn	Indo-European		23	1	1130	40	1125	37	71	0.986882	0.995927	0.978	32996	J:kmr/tur	1
+dje_Latn	Zarma	Latn	Songhay		1	1	5	2	3	1	3	0.994336	0.998736	0.989975	8002		0
+djk_Latn	Eastern Maroon Creole	Latn	Indo-European		1	1	7	4	2	2	2	0.996	0.996	0.996	108245		0
+djr_Latn	Djambarrpuyngu	Latn	Pama-Nyungan		2	1	1	1	1	1	1	1.0	1.0	1.0	12702		0
+dng_Cyrl	Dungan	Cyrl	Sino-Tibetan		1	1	48	2	48	2	6	0.994709	1.0	0.989474	946		0
+doi_Deva	Dogri (macrolanguage)	Deva	Indo-European		7	1	104	13	104	13	22	0.984795	0.99763	0.972286	4323	J:hin	1
+dsb_Latn	Lower Sorbian	Latn	Indo-European		26	1	755	39	755	39	78	0.977146	0.992776	0.962	10900	J:hsb/pol	1
+dtp_Latn	Kadazan Dusun	Latn	Austronesian		2	1	14	4	14	4	6	0.983639	0.975418	0.992	61805		0
+dts_Latn	Toro So Dogon	Latn	Dogon		1	1	2	1	2	1	2	1.0	1.0	1.0	15713		0
+dua_Latn	Duala	Latn	Atlantic-Congo		1	1	3	2	3	2	3	0.998	0.998	0.998	51613		0
+dyi_Latn	Djimini Senoufo	Latn	Atlantic-Congo		1	1	2	1	2	1	2	1.0	1.0	1.0	20944		0
+dyo_Latn	Jola-Fonyi	Latn	Atlantic-Congo		1	1	1	1	1	1	1	0.9995	1.0	0.999	17417		0
+efi_Latn	Efik	Latn	Atlantic-Congo		1	1	86	3	85	2	6	0.999	0.999	0.999	957737		0
+esu_Latn	Central Yupik	Latn	Eskimo-Aleut		0	1	2	2	1	1	1	1.0	1.0	1.0	13009		0
+eve_Cyrl	Even	Cyrl	Tungusic		0	1	10	1	10	1	3	0.993464	1.0	0.987013	2298		0
+ewe_Latn	Ewe	Latn	Atlantic-Congo		10	1	288	16	178	14	32	0.989599	0.980373	0.999	1691646		1
+ext_Latn	Extremaduran	Latn	Indo-European		9	1	548	14	548	14	28	0.971311	0.995798	0.948	10227	M:f1/prec/rec=0.97/1.00/0.95;J:spa	1
+fij_Latn	Fijian	Latn	Austronesian		18	1	303	50	133	44	79	0.997504	0.996012	0.999	1242638		1
+fkv_Latn	Kven Finnish	Latn	Uralic		7	1	129	11	129	11	19	0.758294	0.80402	0.717489	2217	M:f1/prec/rec=0.76/0.80/0.72;J:fin/nor	1
+fon_Latn	Fon	Latn	Atlantic-Congo		2	1	72	7	66	4	8	0.996491	0.998995	0.994	243423		0
+frr_Latn	Northern Frisian	Latn	Indo-European		13	1	1008	16	1008	16	34	0.987854	1.0	0.976	12699		1
+fub_Latn	Adamawa Fulfulde	Latn	Atlantic-Congo		1	1	15	1	15	1	3	0.991487	0.992979	0.99	44998		0
+fuf_Latn	Pular	Latn	Atlantic-Congo		1	1	73	3	68	1	3	0.996502	0.996004	0.997	25495		0
+fur_Latn	Friulian	Latn	Indo-European		56	1	1732	97	1732	97	213	0.959877	0.988347	0.933	54322	M:f1/prec/rec=0.96/0.99/0.93;J:ita	1
+fuv_Latn	Nigerian Fulfulde	Latn	Atlantic-Congo		2	1	42	3	42	3	6	0.98542	0.9909	0.98	35975		0
+gag_Latn	Gagauz	Latn	Turkic		5	1	40	15	39	14	21	0.998999	1.0	0.998	16853	J:tur	1
+gcf_Latn	Guadeloupean Creole French	Latn	Indo-European		12	1	93	21	93	21	38	0.988563	0.983185	0.994	79282	J:fra	1
+gil_Latn	Gilbertese	Latn	Austronesian		8	1	150	17	50	15	32	0.998499	0.998999	0.998	428459		1
+glk_Arab	Gilaki	Arab	Indo-European		6	1	255	4	255	4	12	0.96827	0.991614	0.946	26192	M:f1/prec/rec=0.97/0.99/0.95;J:fas	1
+glv_Latn	Manx	Latn	Indo-European		5	1	151	11	149	9	16	0.9995	1.0	0.999	71730		1
+gor_Latn	Gorontalo	Latn	Austronesian		3	1	100	6	93	3	7	0.9995	1.0	0.999	15810		0
+gos_Latn	Gronings	Latn	Indo-European		16	1	207	31	207	31	61	0.976948	0.997758	0.956989	4643	J:nld	1
+gug_Latn	Paraguayan Guaraní	Latn	Tupian		28	1	1672	49	1481	46	86	0.970426	0.972864	0.968	489288		1
+guw_Latn	Gun	Latn	Atlantic-Congo		3	1	67	6	66	5	13	0.996505	0.995015	0.998	675427		1
+guz_Latn	Gusii	Latn	Atlantic-Congo		2	1	15	4	12	2	5	0.996528	0.99884	0.994226	8834		0
+hac_Arab	Gurani	Arab	Indo-European		13	1	320	52	320	52	88	0.9818	0.992843	0.971	33785	P:fas/prs/Kurdish-type conflation; Persian merged label (languages-v3.md)	1
+hil_Latn	Hiligaynon	Latn	Austronesian		16	1	544	27	540	25	52	0.994018	0.991054	0.997	1753491	J:ceb/war	1
+hmr_Latn	Hmar	Latn	Sino-Tibetan		2	1	27	5	25	3	8	0.999001	0.998004	1.0	72316		0
+hne_Deva	Chhattisgarhi	Deva	Indo-European		5	1	169	10	162	8	14	0.985901	0.992901	0.979	59421	P:Hindi/Awadhi-type conflation (paper Tab.3); Hindi belt	1
+hnj_Latn	Hmong Njua	Latn	Hmong-Mien		6	1	119	11	117	9	19	0.999	0.999	0.999	71879		1
+hsb_Latn	Upper Sorbian	Latn	Indo-European		71	1	6987	111	6985	110	244	0.981038	0.979084	0.983	33249		1
+hus_Latn	Huastec	Latn	Mayan		2	1	6	3	5	2	4	0.997494	1.0	0.995	67660		0
+iba_Latn	Iban	Latn	Austronesian		22	1	394	23	386	21	43	0.997	0.997	0.997	197687		1
+ibg_Latn	Ibanag	Latn	Austronesian		1	1	5	1	5	1	3	0.998501	0.998002	0.999	114688		0
+ike_Cans	Eastern Canadian Inuktitut	Cans	Eskimo-Aleut		102	1	690	136	690	136	287	0.9995	1.0	0.999	36148		1
+ikt_Latn	Inuinnaqtun	Latn	Eskimo-Aleut		7	1	58	16	58	16	35	1.0	1.0	1.0	1884	J:ike	1
+ikw_Latn	Ikwere	Latn	Atlantic-Congo		1	1	2	1	2	1	2	1.0	1.0	1.0	20976		0
+inh_Cyrl	Ingush	Cyrl	Nakh-Daghestanian		13	1	580	166	579	165	240	0.942857	1.0	0.891892	2967	M:f1/prec/rec=0.94/1.00/0.89	1
+ium_Latn	Iu Mien	Latn	Hmong-Mien		1	1	98	3	98	3	7	0.9995	1.0	0.999	49560		0
+jra_Latn	Jarai	Latn	Austronesian		3	1	165	7	128	4	10	1.0	1.0	1.0	23239		1
+jvn_Latn	Caribbean Javanese	Latn	Austronesian		1	1	7	4	2	2	2	0.997496	0.998997	0.996	28162		0
+kaa_Cyrl	Kara-Kalpak	Cyrl	Turkic		13	1	153	21	153	21	43	0.999	0.999	0.999	44952	J:kaz/uzn	1
+kab_Latn	Kabyle	Latn	Afro-Asiatic		30	1	835	52	826	49	90	0.981336	0.964286	0.999	864832	J:tzm/shi	1
+kac_Latn	Kachin	Latn	Sino-Tibetan		5	1	154	10	152	9	21	0.9995	1.0	0.999	245017		1
+kbd_Cyrl	Kabardian	Cyrl	Abkhaz-Adyge		15	1	507	22	505	21	48	0.998002	0.997006	0.999	54434	J:ady/kaz	1
+kby_Latn	Manga Kanuri	Latn	Saharan		1	1	4	1	4	1	3	0.984615	0.984615	0.984615	1294		0
+kcg_Latn	Tyap	Latn	Atlantic-Congo		1	1	2	2	2	2	2	1.0	1.0	1.0	12995		0
+kck_Latn	Kalanga	Latn	Atlantic-Congo		2	1	3	1	3	1	3	0.954758	0.994583	0.918	30922	M:f1/prec/rec=0.95/0.99/0.92	0
+kea_Latn	Kabuverdianu	Latn	Indo-European		8	1	31	14	31	14	22	0.966281	0.972644	0.96	153476	M:f1/prec/rec=0.97/0.97/0.96;J:por	1
+kek_Latn	Kekchí	Latn	Mayan		3	1	7	5	6	4	6	0.9995	1.0	0.999	231926		0
+kik_Latn	Kikuyu	Latn	Atlantic-Congo		4	1	20	9	15	5	12	0.993529	0.989098	0.998	565588		1
+kjh_Cyrl	Khakas	Cyrl	Turkic		4	1	142	10	141	9	20	0.978659	0.994835	0.963	46505	J:alt/tyv	1
+kmb_Latn	Kimbundu	Latn	Atlantic-Congo		1	1	1	1	1	1	1	0.991496	0.991992	0.991	380793		0
+knc_Latn	Central Kanuri	Latn	Saharan		2	1	14	3	14	3	5	0.993477	0.996979	0.99	11008		0
+kog_Latn	Cogui	Latn	Chibchan		2	1	1	1	1	1	1	1.0	1.0	1.0	20927		0
+koi_Cyrl	Komi-Permyak	Cyrl	Uralic		3	1	66	5	66	5	13	0.94889	0.98079	0.919	15926	M:f1/prec/rec=0.95/0.98/0.92;J:kpv	1
+kpe_Latn	Kpelle	Latn	Mande		1	1	3	3	1	1	1	0.992519	0.99005	0.995	92171		0
+kpv_Cyrl	Komi-Zyrian	Cyrl	Uralic		13	1	402	12	402	12	25	0.954568	0.933142	0.977	44140	M:f1/prec/rec=0.95/0.93/0.98;J:koi	1
+kqn_Latn	Kaonde	Latn	Atlantic-Congo		2	1	1	1	1	1	1	0.996004	0.99501	0.997	500409		0
+krc_Cyrl	Karachay-Balkar	Cyrl	Turkic		7	1	386	10	386	10	19	0.999001	0.998004	1.0	27551	J:kum	1
+kri_Latn	Krio	Latn	Indo-European		8	1	20	10	19	9	14	0.996502	0.996004	0.997	194372	J:eng	1
+krl_Latn	Karelian	Latn	Uralic		7	1	196	10	196	10	27	0.967347	0.9875	0.948	10990	P:krl/fin conflated (paper Tab.3);M:f1/prec/rec=0.97/0.99/0.95	1
+ksh_Latn	Kölsch	Latn	Indo-European		36	1	1228	68	1228	68	108	0.981228	0.995881	0.967	13448	J:deu	1
+ksw_Mymr	S'gaw Karen	Mymr	Sino-Tibetan		7	1	40	8	40	8	18	0.9995	1.0	0.999	137505		1
+ktu_Latn	Kituba (Democratic Republic of Congo)	Latn	Atlantic-Congo		2	1	4	2	3	1	3	0.969294	0.992662	0.947	25110	M:f1/prec/rec=0.97/0.99/0.95	0
+ktz_Latn	Juǀʼhoan	Latn	Kxa		1	1	1	1	1	1	1	1.0	1.0	1.0	420		0
+kua_Latn	Kuanyama	Latn	Atlantic-Congo		5	1	44	10	36	6	10	0.937056	0.889488	0.99	474895	M:f1/prec/rec=0.94/0.89/0.99;J:ndo	1
+kum_Cyrl	Kumyk	Cyrl	Turkic		6	1	692	7	692	7	14	0.998999	1.0	0.998	15625	J:krc	1
+kwn_Latn	Kwangali	Latn	Atlantic-Congo		1	1	5	1	5	1	3	0.998501	0.998002	0.999	301982		0
+kzj_Latn	kzj	Latn	Austronesian		1	1	7	2	3	1	3	0.967298	0.979094	0.955782	5878	M:f1/prec/rec=0.97/0.98/0.96	0
+lbe_Cyrl	Lak	Cyrl	Nakh-Daghestanian		1	1	6	2	6	2	4	0.974359	1.0	0.95	215		0
+lew_Latn	Ledo Kaili	Latn	Austronesian		2	1	4	2	4	2	4	1.0	1.0	1.0	15745		0
+lez_Cyrl	Lezghian	Cyrl	Nakh-Daghestanian		16	1	190	18	190	18	39	0.987654	0.97561	1.0	397		1
+lfn_Cyrl	Lingua Franca Nova	Cyrl	Artificial Language		1	1	3	3	3	3	3	0.998496	1.0	0.996997	6653		0
+lfn_Latn	Lingua Franca Nova	Latn	Artificial Language		4	1	1320	6	1301	6	16	0.978702	0.992798	0.965	14344	J:(constructed)	1
+lgg_Latn	Lugbara	Latn	Central Sudanic		2	1	1	1	1	1	1	0.995988	0.998994	0.993	10899		0
+lia_Latn	West-Central Limba	Latn	Atlantic-Congo		1	1	1	1	1	1	1	1.0	1.0	1.0	15845		0
+lif_Limb	Limbu	Limb	Sino-Tibetan		1	1	1	1	1	1	1	1.0	1.0	1.0	12883		0
+lij_Latn	Ligurian	Latn	Indo-European		12	1	583	20	583	20	38	0.980866	0.98783	0.974	41575	J:ita	1
+lis_Lisu	Lisu	Lisu	Sino-Tibetan		1	1	1	1	1	1	1	1.0	1.0	1.0	7921		0
+liv_Latn	Liv	Latn	Uralic		4	1	48	4	48	4	8	0.937063	0.985294	0.893333	736	M:f1/prec/rec=0.94/0.99/0.89	0
+ljp_Latn	Lampung Api	Latn	Austronesian		1	1	2	2	1	1	1	0.996491	0.998995	0.994	15808		0
+lki_Arab	Laki	Arab	Indo-European		1	1	13	11	13	11	13	0.8	0.947368	0.692308	249	M:f1/prec/rec=0.80/0.95/0.69	0
+lld_Latn	Ladin	Latn	Indo-European		45	1	432	65	432	65	137	0.978495	1.0	0.957895	958	J:ita/fur	1
+lmk_Latn	Lamkang	Latn	Sino-Tibetan		1	1	1	1	1	1	1	0.999	0.999	0.999	20966		0
+lmo_Latn	Lombard	Latn	Indo-European		29	1	1412	74	1412	74	129	0.972596	0.969215	0.976	68867	J:ita	1
+lsi_Latn	Lashi	Latn	Sino-Tibetan		1	1	5	1	5	1	3	1.0	1.0	1.0	12939		0
+ltg_Latn	Latgalian	Latn	Indo-European		32	1	623	41	623	41	85	0.984848	0.994898	0.975	17130	J:lav	1
+lug_Latn	Ganda	Latn	Atlantic-Congo		26	1	1239	59	1208	53	101	0.984691	0.972683	0.997	441738		1
+lun_Latn	Lunda	Latn	Atlantic-Congo		1	1	1	1	0	0	0	0.9995	1.0	0.999	390811		0
+luo_Latn	Luo (Kenya and Tanzania)	Latn	Nilotic		3	1	83	9	6	6	6	0.996509	0.99403	0.999	601324		0
+lwg_Latn	Wanga	Latn	Atlantic-Congo		1	1	1	1	1	1	1	0.98773	1.0	0.975758	1638		0
+maa_Latn	San Jerónimo Tecóatl Mazatec	Latn	Otomanguean		1	1	15	3	15	3	9	0.9995	1.0	0.999	44787		0
+mag_Deva	Magahi	Deva	Indo-European		2	1	73	2	73	2	4	0.984848	0.994898	0.975	15115		0
+mak_Latn	Makasar	Latn	Austronesian		2	1	35	7	26	5	11	0.996498	0.996997	0.996	30646		1
+mal_Latn	Malayalam	Latn	Dravidian		8	1	47	19	27	15	21	0.988978	0.990964	0.987	12581	J:romanized Indic	1
+mam_Latn	Mam	Latn	Mayan		4	1	10	6	7	4	7	0.997501	0.997003	0.998	323464		0
+mar_Latn	Marathi	Latn	Indo-European		2	1	26	8	26	8	14	0.957377	0.964758	0.950108	4617	M:f1/prec/rec=0.96/0.96/0.95;J:hin (romanized)	1
+mas_Latn	Masai	Latn	Nilotic		2	1	15	1	15	1	3	0.998002	0.997006	0.999	37586		0
+mau_Latn	Huautla Mazatec	Latn	Otomanguean		2	1	1	1	1	1	1	0.9995	1.0	0.999	208493		0
+maz_Latn	Central Mazahua	Latn	Otomanguean		2	1	5	3	5	3	5	1.0	1.0	1.0	20692		0
+mdf_Cyrl	Moksha	Cyrl	Uralic		5	1	68	8	68	8	18	0.995484	0.998993	0.992	19253	J:myv	1
+men_Latn	Mende (Sierra Leone)	Latn	Mande		1	1	1	1	1	1	1	0.997996	1.0	0.996	19321		0
+mfe_Latn	Morisyen	Latn	Indo-European		11	1	156	26	152	23	38	0.99351	0.992024	0.995	443110	J:fra	1
+mfq_Latn	Moba	Latn	Atlantic-Congo		1	1	10	1	10	1	3	0.998999	1.0	0.998	25358		0
+mfy_Latn	Mayo	Latn	Uto-Aztecan		1	1	3	1	3	1	3	1.0	1.0	1.0	23427		0
+mhi_Latn	Ma'di	Latn	Central Sudanic		0	1	1	1	1	1	1	1.0	1.0	1.0	15932		0
+mhw_Latn	Mbukushu	Latn	Atlantic-Congo		0	1	9	2	1	1	1	0.976	0.983871	0.968254	617		0
+mhx_Latn	Maru	Latn	Sino-Tibetan		1	1	4	3	1	1	1	1.0	1.0	1.0	20626		0
+mic_Latn	Mi'kmaq	Latn	Algic		4	1	34	2	14	1	3	1.0	1.0	1.0	20843		0
+min_Latn	Minangkabau	Latn	Austronesian		10	1	1273	25	1270	24	44	0.987116	0.978389	0.996	166271	J:ind/zsm	1
+mip_Latn	Apasco-Apoala Mixtec	Latn	Otomanguean		1	1	7	2	7	2	6	0.996849	1.0	0.993719	7958		0
+miq_Latn	Mískito	Latn	Misumalpan		1	1	1	1	1	1	1	0.997499	0.997998	0.997	101332		0
+mjc_Latn	San Juan Colorado Mixtec	Latn	Otomanguean		1	1	4	2	4	2	4	1.0	1.0	1.0	20877		0
+mjw_Latn	Karbi	Latn	Sino-Tibetan		1	1	2	2	1	1	1	1.0	1.0	1.0	13045		0
+mkn_Latn	Kupang Malay	Latn	Austronesian		1	1	15	6	4	1	3	0.9995	1.0	0.999	21600		0
+mnb_Latn	Muna	Latn	Austronesian		1	1	2	2	2	2	2	0.998999	1.0	0.998	15899		0
+mni_Beng	Manipuri	Beng	Sino-Tibetan		15	1	505	20	505	20	52	0.996991	1.0	0.994	49137		1
+mni_Latn	Manipuri	Latn	Sino-Tibetan		3	1	26	6	26	6	14	0.990476	0.990476	0.990476	1047	J:mni_Beng	1
+mni_Mtei	Manipuri	Mtei	Sino-Tibetan		4	1	19	6	19	6	11	0.997512	1.0	0.995037	4029	J:mni_Beng	1
+mnk_Latn	Mandinka	Latn	Mande		2	1	9	3	6	2	5	0.999	0.999	0.999	15926		0
+mns_Cyrl	Mansi	Cyrl	Uralic		1	1	53	3	53	3	5	0.978166	0.982456	0.973913	1143		0
+mnw_Mymr	Mon	Mymr	Austroasiatic		2	1	24	4	24	4	11	0.985507	1.0	0.971429	343		1
+moc_Latn	Mocoví	Latn	Guaicuruan		1	1	2	1	2	1	2	0.999	0.999	0.999	21236		0
+moh_Latn	Mohawk	Latn	Iroquoian		6	1	15	9	11	6	9	1.0	1.0	1.0	1846		0
+mph_Latn	Maung	Latn	Iwaidjan Proper		0	1	3	1	3	1	3	1.0	1.0	1.0	1196		0
+mqj_Latn	Mamasa	Latn	Austronesian		1	1	1	1	1	1	1	0.997003	0.996008	0.998	28872		0
+mrw_Latn	Maranao	Latn	Austronesian		4	1	8	6	6	4	6	0.997998	0.998998	0.997	38654		0
+mui_Latn	Musi	Latn	Austronesian		3	1	127	30	127	30	45	0.966555	0.989726	0.944444	3048	M:f1/prec/rec=0.97/0.99/0.94;J:ind	1
+mup_Deva	Malvi	Deva	Indo-European		0	1	6	2	6	2	4	0.998741	1.0	0.997484	7947		0
+mvp_Latn	Duri	Latn	Austronesian		2	1	13	3	10	2	6	1.0	1.0	1.0	15749		0
+mwl_Latn	Mirandese	Latn	Indo-European		16	1	328	29	328	29	56	0.993464	0.998989	0.988	34703	J:por/spa	1
+mxt_Latn	Jamiltepec Mixtec	Latn	Otomanguean		2	1	3	2	3	2	3	1.0	1.0	1.0	20869		0
+myv_Cyrl	Erzya	Cyrl	Uralic		9	1	301	11	301	11	21	0.995507	0.994018	0.997	54810	J:mdf	1
+mzn_Arab	Mazanderani	Arab	Indo-European		2	1	228	5	228	5	9	0.957878	0.997833	0.921	29898	M:f1/prec/rec=0.96/1.00/0.92	0
+nah_Latn	nah	Latn	Uto-Aztecan		7	1	79	14	79	14	24	0.979716	0.993827	0.966	16922	J:macro-label	1
+nan_Latn	Min Nan Chinese	Latn	Sino-Tibetan		13	1	949	20	947	18	41	0.997998	0.998998	0.997	48996		1
+naq_Latn	Khoekhoe	Latn	Khoe-Kwadi		1	1	16	3	15	2	5	0.999	0.999	0.999	108892		0
+nbl_Latn	South Ndebele	Latn	Atlantic-Congo		8	1	50	11	49	10	21	0.969819	0.975709	0.964	244285	M:f1/prec/rec=0.97/0.98/0.96;J:zul/xho	1
+nbu_Latn	Rongmei Naga	Latn	Sino-Tibetan		1	1	28	1	28	1	3	0.997998	0.998998	0.997	35944		0
+nch_Latn	Central Huasteca Nahuatl	Latn	Uto-Aztecan		0	1	63	5	4	3	4	0.990486	0.991976	0.989	203396		0
+ncj_Latn	Northern Puebla Nahuatl	Latn	Uto-Aztecan		1	1	6	2	6	2	6	0.992016	0.99004	0.994	202806		0
+ndo_Latn	Ndonga	Latn	Atlantic-Congo		6	1	167	11	164	9	17	0.930724	0.987654	0.88	482709	M:f1/prec/rec=0.93/0.99/0.88;J:kua	1
+new_Deva	Newari	Deva	Sino-Tibetan		9	1	1271	13	1271	13	27	0.976081	0.993782	0.959	30149		1
+nhi_Latn	Zacatlán-Ahuacatlán-Tepetzintla Nahuatl	Latn	Uto-Aztecan		1	1	16	3	5	2	5	0.994975	1.0	0.99	21883		0
+nhw_Latn	Western Huasteca Nahuatl	Latn	Uto-Aztecan		1	1	5	2	1	1	1	0.962588	0.973415	0.952	20960	M:f1/prec/rec=0.96/0.97/0.95	0
+nhx_Latn	Isthmus-Mecayapan Nahuatl	Latn	Uto-Aztecan		1	1	2	1	2	1	2	0.997501	0.997003	0.998	41932		0
+nia_Latn	Nias	Latn	Austronesian		3	1	93	6	92	5	11	0.999	0.999	0.999	242065		1
+niu_Latn	Niuean	Latn	Austronesian		3	1	34	9	33	8	16	0.999001	0.998004	1.0	553917	J:Polynesian	1
+njn_Latn	Liangmai Naga	Latn	Sino-Tibetan		1	1	20	2	20	2	4	0.995005	0.994012	0.996	35191		0
+nmz_Latn	Nawdm	Latn	Atlantic-Congo		1	1	4	1	4	1	3	1.0	1.0	1.0	15827		0
+nnb_Latn	Nande	Latn	Atlantic-Congo		2	1	2	2	1	1	1	0.989463	0.992951	0.986	98683		0
+nnw_Latn	Southern Nuni	Latn	Atlantic-Congo		1	1	2	1	2	1	2	1.0	1.0	1.0	20795		0
+nog_Cyrl	Nogai	Cyrl	Turkic		2	1	9	2	9	2	5	0.9995	1.0	0.999	22556		0
+non_Latn	Old Norse	Latn	Indo-European		6	1	24	10	24	10	17	0.957265	0.982456	0.933333	591	M:f1/prec/rec=0.96/0.98/0.93	1
+not_Latn	Nomatsiguenga	Latn	Arawakan		1	1	1	1	1	1	1	1.0	1.0	1.0	28512		0
+nov_Latn	Novial	Latn	Artificial Language		4	1	15	4	15	4	7	0.956098	0.994924	0.920188	2133	M:f1/prec/rec=0.96/0.99/0.92	0
+npi_Latn	Nepali (individual language)	Latn	Indo-European		4	1	34	9	34	9	17	0.963855	1.0	0.930233	423	M:f1/prec/rec=0.96/1.00/0.93;J:hin/nep	1
+npy_Latn	Napu	Latn	Austronesian		2	1	7	2	4	1	3	0.998999	1.0	0.998	15593		0
+nqo_Nkoo	N'Ko	Nkoo	Artificial Language		3	1	178	4	178	4	9	0.999481	1.0	0.998962	9966		0
+nso_Latn	Pedi	Latn	Atlantic-Congo		17	1	110	31	91	29	55	0.992519	0.99005	0.995	1986921	J:sot/tsn	1
+nsu_Latn	Sierra Negra Nahuatl	Latn	Uto-Aztecan		1	1	4	1	4	1	3	0.997998	0.998998	0.997	20930		0
+nuj_Latn	Nyole	Latn	Atlantic-Congo		1	1	8	1	8	1	3	0.993724	0.995807	0.991649	9781		0
+nus_Latn	Nuer	Latn	Nilotic		3	1	5	4	4	3	4	0.997499	0.997998	0.997	16931		0
+nyk_Latn	Nyaneka	Latn	Atlantic-Congo		1	1	2	1	2	1	2	0.988978	0.990964	0.987	294453		0
+nyn_Latn	Nyankole	Latn	Atlantic-Congo		4	1	11	7	8	5	7	0.978532	0.977069	0.98	246438		0
+nzi_Latn	Nzima	Latn	Atlantic-Congo		1	1	2	2	0	0	0	0.996502	0.996004	0.997	379966		0
+nzm_Latn	Zeme Naga	Latn	Sino-Tibetan		1	1	3	2	1	1	1	0.9995	1.0	0.999	36143		0
+obo_Latn	Obo Manobo	Latn	Austronesian		1	1	3	2	3	2	3	0.997494	1.0	0.995	20667		0
+ojb_Latn	Northwestern Ojibwa	Latn	Algic		1	1	2	1	2	1	2	1.0	1.0	1.0	31225		0
+olo_Latn	Livvi	Latn	Uralic		9	1	894	16	894	16	32	0.973002	0.972487	0.973517	9427	J:fin/krl	1
+omw_Latn	South Tairora	Latn	Nuclear Trans New Guinea		0	1	7	2	3	1	3	0.9995	1.0	0.999	32080		0
+orv_Cyrl	Old Russian	Cyrl	Indo-European		25	1	347	73	347	73	132	0.976721	0.98873	0.965	32744	P:rus/chu conflated (paper Tab.3, Old Russian ~ Church Slavic)	1
+ory_Latn	Odia	Latn	Indo-European		2	1	9	6	9	6	8	0.952381	0.943396	0.961538	512	M:f1/prec/rec=0.95/0.94/0.96	0
+oss_Cyrl	Ossetian	Cyrl	Indo-European		10	1	121	18	121	18	43	0.9995	0.999001	1.0	629520		1
+ota_Arab	Ottoman Turkish (1500-1928)	Arab	Turkic		2	1	24	2	24	2	6	0.918919	1.0	0.85	794	M:f1/prec/rec=0.92/1.00/0.85	0
+otd_Latn	Ot Danum	Latn	Austronesian		1	1	1	1	1	1	1	0.996833	0.998731	0.994943	7905		0
+ote_Latn	Mezquital Otomi	Latn	Otomanguean		1	1	6	3	3	2	3	0.984399	0.990881	0.978	66476		0
+otw_Latn	Ottawa	Latn	Algic		6	1	21	8	21	8	18	1.0	1.0	1.0	100	J:(Ojibwe cluster)	1
+pag_Latn	Pangasinan	Latn	Austronesian		2	1	14	8	8	5	8	0.99552	0.99108	1.0	1271039		0
+pam_Latn	Pampanga	Latn	Austronesian		11	1	360	18	360	18	39	0.994475	0.998991	0.99	40200		1
+pan_Latn	Panjabi	Latn	Indo-European		5	1	261	17	261	17	30	0.963441	0.988962	0.939203	4782	M:f1/prec/rec=0.96/0.99/0.94;J:hin/pan (romanized)	1
+pbb_Latn	Páez	Latn	Paezan		1	1	1	1	1	1	1	1.0	1.0	1.0	20879		0
+pcd_Latn	Picard	Latn	Indo-European		6	1	122	17	122	17	34	0.952191	0.991701	0.915709	2604	M:f1/prec/rec=0.95/0.99/0.92	1
+pck_Latn	Paite Chin	Latn	Sino-Tibetan		2	1	62	3	58	3	7	0.981095	0.976238	0.986	44111		0
+pdt_Latn	Plautdietsch	Latn	Indo-European		3	1	34	3	34	3	7	0.998502	0.997009	1.0	155991		0
+pfl_Latn	Pfaelzisch	Latn	Indo-European		40	1	559	60	559	60	108	0.974722	0.985685	0.964	10000	J:deu	1
+pis_Latn	Pijin	Latn	Indo-European		0	1	29	4	1	1	1	0.996008	0.994024	0.998	630073		0
+pjt_Latn	Pitjantjatjara	Latn	Pama-Nyungan		0	1	362	6	3	3	3	1.0	1.0	1.0	23271		0
+pls_Latn	San Marcos Tlacoyalco Popoloca	Latn	Otomanguean		1	1	1	1	1	1	1	1.0	1.0	1.0	43447		0
+pma_Latn	Paama	Latn	Austronesian		1	1	137	5	102	1	3	1.0	1.0	1.0	36645		0
+pmf_Latn	Pamona	Latn	Austronesian		1	1	2	2	0	0	0	0.9995	1.0	0.999	15677		0
+pms_Latn	Piemontese	Latn	Indo-European		7	1	661	18	661	18	33	0.991952	0.997976	0.986	30764	J:ita	1
+pmx_Latn	Poumei Naga	Latn	Sino-Tibetan		1	1	5	4	3	2	3	0.997499	0.997998	0.997	35333		0
+pnt_Grek	Pontic	Grek	Indo-European		2	1	15	5	15	5	9	0.942408	1.0	0.891089	996	M:f1/prec/rec=0.94/1.00/0.89	0
+poe_Latn	San Juan Atzingo Popoloca	Latn	Otomanguean		1	1	1	1	0	0	0	0.9995	1.0	0.999	40732		0
+pot_Latn	Potawatomi	Latn	Algic		1	1	1	1	0	0	0	0.996407	0.997602	0.995215	4169		0
+ppk_Latn	Uma	Latn	Austronesian		1	1	17	4	2	1	2	1.0	1.0	1.0	15587		0
+prg_Latn	Prussian	Latn	Indo-European		4	1	50	3	50	3	7	0.985646	1.0	0.971698	1049		0
+ptu_Latn	Bambam	Latn	Austronesian		1	1	3	2	0	0	0	0.998499	0.998999	0.998	20762		0
+pui_Latn	Puinave	Latn	-		2	1	14	2	14	2	4	0.998742	1.0	0.997487	7954		0
+pwn_Latn	Paiwan	Latn	Austronesian		3	1	18	6	18	6	12	0.96124	1.0	0.925373	661	M:f1/prec/rec=0.96/1.00/0.93	1
+qub_Latn	Huallaga Huánuco Quechua	Latn	Quechuan		1	1	35	14	24	12	22	0.974026	0.973054	0.975	101638		0
+qug_Latn	Chimborazo Highland Quichua	Latn	Quechuan		1	1	2	2	1	1	1	0.966683	0.961424	0.972	164449	M:f1/prec/rec=0.97/0.96/0.97	0
+qup_Latn	Southern Pastaza Quechua	Latn	Quechuan		5	1	38	14	38	14	27	0.998	0.998	0.998	28099	P:Quechua varieties conflated (paper Tab.3)	1
+quy_Latn	Ayacucho Quechua	Latn	Quechuan		5	1	146	16	143	14	29	0.98006	0.977137	0.983	474755	P:Quechua varieties conflated (paper Tab.3)	1
+quz_Latn	Cusco Quechua	Latn	Quechuan		3	1	44	13	22	10	17	0.974129	0.969307	0.979	378194	P:Quechua varieties conflated (paper Tab.3)	1
+qvc_Latn	Cajamarca Quechua	Latn	Quechuan		1	1	13	2	2	1	2	1.0	1.0	1.0	20568		0
+qvw_Latn	Huaylla Wanca Quechua	Latn	Quechuan		1	1	4	2	1	1	1	0.9995	0.999001	1.0	27780		0
+qxl_Latn	Salasaca Highland Quichua	Latn	Quechuan		1	1	18	3	5	2	5	1.0	1.0	1.0	12892		0
+qxo_Latn	Southern Conchucos Ancash Quechua	Latn	Quechuan		1	1	46	2	25	1	3	0.990486	0.991976	0.989	27147		0
+rad_Latn	Rade	Latn	Austronesian		1	1	99	3	97	2	6	0.998498	1.0	0.997	36143		0
+rar_Latn	Rarotongan	Latn	Austronesian		8	1	53	16	51	14	26	0.994018	0.991054	0.997	909317	J:tah/Polynesian	1
+raw_Latn	Rawang	Latn	Sino-Tibetan		1	1	46	15	46	15	25	1.0	1.0	1.0	7923		0
+rcf_Latn	Réunion Creole French	Latn	Indo-European		6	1	49	15	49	15	28	0.999	0.999	0.999	12597	J:fra	1
+rjs_Deva	Rajbanshi	Deva	Indo-European		1	1	1	1	1	1	1	0.998742	1.0	0.997487	7954		0
+rmc_Latn	Carpathian Romani	Latn	Indo-European		8	1	157	11	113	9	20	0.998499	0.998999	0.998	46060	J:Romani cluster	1
+rml_Latn	Baltic Romani	Latn	Indo-European		1	1	1	1	1	1	1	0.995261	0.995261	0.995261	2107		0
+rmn_Cyrl	Balkan Romani	Cyrl	Indo-European		1	1	10	2	10	2	4	0.998499	0.998999	0.998	76389		0
+rmn_Latn	Balkan Romani	Latn	Indo-European		23	1	164	45	164	45	76	0.995511	0.993035	0.998	164413	J:Romani cluster	1
+rmy_Cyrl	Vlax Romani	Cyrl	Indo-European		1	1	169	4	3	3	3	0.99499	0.996988	0.993	35395		0
+rmy_Latn	Vlax Romani	Latn	Indo-European		14	1	286	29	257	25	42	0.971198	0.981614	0.961	83062	J:Romani cluster	1
+rnl_Latn	Ranglong	Latn	Sino-Tibetan		1	1	1	1	1	1	1	0.9995	0.999001	1.0	25870		0
+ron_Cyrl	Romanian	Cyrl	Indo-European		9	1	17	7	17	7	11	0.998498	1.0	0.997	36044	J:rus/ron_Latn	1
+rop_Latn	Kriol	Latn	Indo-European		1	1	53	6	32	2	4	0.997	0.997	0.997	64100		0
+rtm_Latn	Rotuman	Latn	Austronesian		3	1	4	2	3	1	3	0.998999	1.0	0.998	10574		0
+rue_Cyrl	Rusyn	Cyrl	Indo-European		32	1	1728	54	1728	54	110	0.958918	0.998917	0.922	10002	M:f1/prec/rec=0.96/1.00/0.92;J:ukr	1
+rup_Latn	Macedo-Romanian	Latn	Indo-European		8	1	347	12	345	10	24	0.994073	0.998299	0.989882	5921		1
+sat_Latn	Santali	Latn	Austroasiatic		1	1	4	1	4	1	3	0.9995	1.0	0.999	12862		0
+sbd_Latn	Southern Samo	Latn	Mande		1	1	2	2	2	2	2	0.9995	0.999001	1.0	15839		0
+sdc_Latn	Sassarese Sardinian	Latn	Indo-European		0	1	4	3	4	3	4	0.955975	0.987013	0.926829	815	M:f1/prec/rec=0.96/0.99/0.93	0
+ses_Latn	Koyraboro Senni Songhai	Latn	Songhay		1	1	1	1	1	1	1	0.995502	0.995005	0.996	25994		0
+sgc_Latn	Kipsigis	Latn	Nilotic		1	1	3	2	3	2	3	0.994947	0.997748	0.992161	13996		0
+sgh_Cyrl	Shughni	Cyrl	Indo-European		1	1	3	3	3	3	3	0.978723	0.985714	0.971831	723		0
+sgs_Latn	Samogitian	Latn	Indo-European		12	1	1337	24	1337	24	48	0.992443	1.0	0.985	10022	J:lit	1
+shi_Latn	Tachelhit	Latn	Afro-Asiatic		3	1	22	6	22	6	13	0.991952	0.997976	0.986	10430	J:kab/tzm	1
+shk_Latn	Shilluk	Latn	Nilotic		1	1	1	1	1	1	1	1.0	1.0	1.0	7922		0
+shn_Mymr	Shan	Mymr	Tai-Kadai		12	1	648	20	648	20	52	1.0	1.0	1.0	38446		1
+shp_Latn	Shipibo-Conibo	Latn	Pano-Tacanan		1	1	7	3	5	1	3	0.997494	1.0	0.995	84339		0
+sid_Latn	Sidamo	Latn	Afro-Asiatic		4	1	6	2	5	1	3	1.0	1.0	1.0	129234		0
+skr_Arab	Saraiki	Arab	Indo-European		2	1	16	3	16	3	8	0.965368	1.0	0.933054	2384	M:f1/prec/rec=0.97/1.00/0.93	0
+sma_Latn	Southern Sami	Latn	Uralic		42	1	1339	50	1328	49	99	0.996495	0.997994	0.995	13676		1
+smj_Latn	Lule Sami	Latn	Uralic		32	1	1597	49	1586	48	94	0.994652	0.998926	0.990415	9390	J:sme/nor	1
+smk_Latn	Bolinao	Latn	Austronesian		1	1	19	2	1	1	1	1.0	1.0	1.0	20821		0
+sml_Latn	Central Sama	Latn	Austronesian		1	1	11	2	9	1	3	1.0	1.0	1.0	15807		0
+smn_Latn	Inari Sami	Latn	Uralic		39	1	494	42	494	42	79	0.996495	0.997994	0.995	14273	J:sme/fin	1
+snd_Deva	Sindhi	Deva	Indo-European		1	1	2	2	2	2	2	0.977778	0.995885	0.960317	2527		0
+sop_Latn	Songe	Latn	Atlantic-Congo		1	1	2	1	2	1	2	0.994995	0.995992	0.994	209908		0
+spp_Latn	Supyire Senoufo	Latn	Atlantic-Congo		1	1	4	1	4	1	3	1.0	1.0	1.0	20834		0
+srn_Latn	Sranan Tongo	Latn	Indo-European		3	1	36	6	28	4	8	0.99453	0.98912	1.0	1127101		0
+srr_Latn	Serer	Latn	Atlantic-Congo		1	1	1	1	1	1	1	0.995461	1.0	0.990964	3374		0
+ssg_Latn	Seimat	Latn	Austronesian		1	1	1	1	1	1	1	1.0	1.0	1.0	28854		0
+stq_Latn	Saterfriesisch	Latn	Indo-European		3	1	438	5	438	5	13	0.99499	0.996988	0.993	10549	J:nds/fry	1
+suk_Latn	Sukuma	Latn	Atlantic-Congo		2	2	35	4	33	2	6	0.9995	1.0	0.999	26168		0
+swg_Latn	Swabian	Latn	Indo-European		1	1	17	4	16	3	5	0.971606	0.992616	0.951466	9890		0
+swp_Latn	Suau	Latn	Austronesian		1	1	3	2	1	1	1	0.9995	1.0	0.999	30449		0
+sxb_Latn	Suba	Latn	Atlantic-Congo		1	1	4	1	4	1	3	0.9995	1.0	0.999	20929		0
+syc_Syrc	Classical Syriac	Syrc	Afro-Asiatic		10	1	468	25	408	21	43	0.9988	1.0	0.997602	8357		1
+syl_Beng	Sylheti	Beng	Indo-European		1	1	6	2	6	2	4	0.995893	1.0	0.99182	4898		0
+szl_Latn	Silesian	Latn	Indo-European		22	1	798	57	798	57	107	0.984894	0.991886	0.978	65182	J:pol	1
+szy_Latn	Sakizaya	Latn	Austronesian		1	1	171	3	171	3	5	0.996094	0.992218	1.0	2984		0
+tab_Cyrl	Tabassaran	Cyrl	Nakh-Daghestanian		3	1	7	2	7	2	4	0.9995	0.999001	1.0	20765		0
+tah_Latn	Tahitian	Latn	Austronesian		17	1	237	33	148	30	59	0.997009	0.994036	1.0	1153926	J:rar/Polynesian	1
+tam_Latn	Tamil	Latn	Dravidian		5	1	63	22	57	20	37	0.977871	0.985138	0.970711	4802	J:romanized Indic	1
+tar_Latn	Central Tarahumara	Latn	Uto-Aztecan		1	1	1	1	1	1	1	0.994492	0.995988	0.993	54979		0
+tat_Latn	Tatar	Latn	Turkic		8	1	350	15	350	15	30	0.97561	1.0	0.952381	1042	J:rus-script/tat_Cyrl	1
+tay_Latn	Atayal	Latn	Austronesian		2	1	14	5	12	3	5	1.0	1.0	1.0	875		0
+tcy_Knda	Tulu	Knda	Dravidian		8	1	551	22	551	22	43	0.989335	1.0	0.978894	9950		1
+tcz_Latn	Thado Chin	Latn	Sino-Tibetan		5	1	376	15	348	9	15	0.99351	0.992024	0.995	80746	J:Chin cluster	1
+tel_Latn	Telugu	Latn	Dravidian		19	1	372	43	372	43	86	0.940919	0.979499	0.905263	4754	M:f1/prec/rec=0.94/0.98/0.91;J:romanized Indic	1
+teo_Latn	Teso	Latn	Nilotic		1	1	46	2	46	2	5	0.997499	0.997998	0.997	49207		0
+tgp_Latn	Tangoa	Latn	Austronesian		1	1	31	2	8	1	3	1.0	1.0	1.0	20901		0
+thl_Deva	Dangaura Tharu	Deva	Indo-European		1	1	21	3	21	3	9	0.997528	0.998762	0.996296	8136		0
+tig_Ethi	Tigre	Ethi	Afro-Asiatic		1	1	1	1	1	1	1	0.792642	1.0	0.65651	3605	M:f1/prec/rec=0.79/1.00/0.66	0
+tkl_Latn	Tokelau	Latn	Austronesian		3	1	111	5	111	5	7	0.918919	1.0	0.85	595	M:f1/prec/rec=0.92/1.00/0.85	0
+tkr_Cyrl	Tsakhur	Cyrl	Nakh-Daghestanian		1	1	3	1	3	1	3	1.0	1.0	1.0	915		0
+tlh_Latn	Klingon	Latn	Artificial Language		7	1	27	9	27	9	18	0.996991	1.0	0.994	50362	J:(constructed)	1
+tll_Latn	Tetela	Latn	Atlantic-Congo		2	1	3	2	2	1	2	0.996509	0.99403	0.999	577980		0
+tly_Latn	Talysh	Latn	Indo-European		4	1	105	6	105	6	16	0.993377	1.0	0.986842	4581	J:aze/fas	1
+tnr_Latn	Ménik	Latn	Atlantic-Congo		1	1	1	1	1	1	1	0.999348	1.0	0.998696	7666		0
+tob_Latn	Toba	Latn	Guaicuruan		1	1	1	1	1	1	1	0.994497	0.994995	0.994	49414		0
+toi_Latn	Tonga (Zambia)	Latn	Atlantic-Congo		2	1	19	5	16	2	4	0.99453	0.98912	1.0	739221		0
+toj_Latn	Tojolabal	Latn	Mayan		1	1	1	1	1	1	1	0.996491	0.998995	0.994	202111		0
+tok_Latn	Toki Pona	Latn	Artificial Language		20	1	539	32	536	30	59	0.999	0.999	0.999	57474	J:(constructed)	1
+top_Latn	Papantla Totonac	Latn	Totonacan		1	1	5	2	1	1	1	0.998502	0.997009	1.0	256468		0
+trn_Latn	Trinitario	Latn	Arawakan		1	1	1	1	1	1	1	1.0	1.0	1.0	7867		0
+trp_Latn	Kok Borok	Latn	Sino-Tibetan		4	1	70	5	70	5	10	0.996502	0.996004	0.997	36020		1
+trv_Latn	Sediq	Latn	Austronesian		2	1	3	2	3	2	3	0.999194	1.0	0.99839	6228		0
+tsg_Latn	Tausug	Latn	Austronesian		1	1	2	1	2	1	2	1.0	1.0	1.0	12933		0
+tuk_Arab	Turkmen	Arab	Turkic		1	2	8	2	8	2	4	1.0	1.0	1.0	5628		0
+tuk_Cyrl	Turkmen	Cyrl	Turkic		0	1	1	1	1	1	1	0.9995	0.999001	1.0	173363		0
+tyv_Cyrl	Tuvinian	Cyrl	Turkic		13	1	423	20	423	20	44	0.997496	0.998997	0.996	149956		1
+tzh_Latn	Tzeltal	Latn	Mayan		2	1	2	2	1	1	1	0.999	0.999	0.999	234895		0
+tzm_Tfng	Central Atlas Tamazight	Tfng	Afro-Asiatic		1	1	11	2	11	2	4	0.888298	0.888298	0.888298	1871	M:f1/prec/rec=0.89/0.89/0.89	0
+tzo_Latn	Tzotzil	Latn	Mayan		1	1	26	3	1	1	1	0.9995	0.999001	1.0	572860		0
+udm_Cyrl	Udmurt	Cyrl	Uralic		15	1	722	29	722	29	66	0.993523	0.99007	0.997	145682		1
+uig_Cyrl	Uighur	Cyrl	Turkic		12	1	1945	19	1823	17	40	0.998999	1.0	0.998	46368	J:uig_Arab	1
+uig_Latn	Uighur	Latn	Turkic		13	1	1988	22	1930	21	41	0.9995	1.0	0.999	69996	J:uig_Arab	1
+und_Dsrt		Dsrt				1	3	1	3	1	3	0.9995	1.0	0.999	100000		0
+und_Gran		Gran				1	3	1	3	1	3	0.999	0.999	0.999	100000		0
+und_Hung		Hung				1	57	1	57	1	3	0.9995	0.999001	1.0	100000		0
+und_Newa		Newa				1	24	1	24	1	3	1.0	1.0	1.0	100000		0
+und_Shaw		Shaw				1	1	1	1	1	1	1.0	1.0	1.0	100000		0
+syl_Sylo	Sylheti	Sylo	Indo-European	Eastern Indo-Aryan	3	0	0	0	0	0	0					M:not in GlotLID v3 table	0
+uzs_Arab	Southern Uzbek	Arab	Turkic		5	1	325	24	322	24	45	0.999	0.999	0.999	181063		1
+vep_Latn	Veps	Latn	Uralic		4	1	653	8	653	8	16	0.994985	0.997988	0.992	11703	J:fin/krl	1
+vmw_Latn	Makhuwa	Latn	Atlantic-Congo		1	1	1	1	1	1	1	0.987065	0.982178	0.992	302985		0
+vol_Latn	Volapük	Latn	Artificial Language		6	1	156	9	156	9	16	0.999	0.999	0.999	104460	J:(constructed)	1
+wal_Latn	Wolaytta	Latn	Ta-Ne-Omotic		1	1	9	3	4	2	4	0.997504	0.996012	0.999	338707		0
+war_Latn	Waray (Philippines)	Latn	Austronesian		10	1	1888	58	1887	57	99	0.994995	0.995992	0.994	641944	J:ceb/hil	1
+way_Latn	Wayana	Latn	Cariban		3	1	2	1	2	1	2	1.0	1.0	1.0	15914		0
+wbm_Latn	Wa	Latn	Austroasiatic		1	1	2	2	2	2	2	1.0	1.0	1.0	76040		0
+wbp_Latn	Warlpiri	Latn	Pama-Nyungan		0	1	4	3	0	0	0	1.0	1.0	1.0	24519		0
+wes_Latn	Cameroon Pidgin	Latn	Indo-European		1	1	84	39	84	39	62	0.98846	0.991944	0.985	62143		0
+wls_Latn	Wallisian	Latn	Austronesian		2	1	17	2	17	2	5	0.996509	0.99403	0.999	864686		0
+wlx_Latn	Wali (Ghana)	Latn	Atlantic-Congo		1	1	4	2	4	2	4	0.9995	1.0	0.999	23143		0
+wsg_Telu	Adilabad Gondi	Telu	Dravidian		1	1	2	2	2	2	2	1.0	1.0	1.0	4708		0
+xal_Cyrl	Kalmyk	Cyrl	Mongolic-Khitan		3	1	16	4	16	4	10	0.998498	1.0	0.997	13661		1
+xmf_Geor	Mingrelian	Geor	Kartvelian		2	1	998	3	998	3	7	0.997996	1.0	0.996	122125		0
+xmm_Latn	Manado Malay	Latn	Austronesian		1	1	5	2	5	2	5	0.998739	0.998739	0.998739	7956		0
+xmv_Latn	Antankarana Malagasy	Latn	Austronesian		2	1	3	3	3	3	3	0.996498	0.996997	0.996	66939		0
+xtm_Latn	Magdalena Peñasco Mixtec	Latn	Otomanguean		1	1	2	1	2	1	2	1.0	1.0	1.0	25923		0
+yap_Latn	Yapese	Latn	Austronesian		1	1	85	3	0	0	0	0.998499	0.998999	0.998	317097		0
+yka_Latn	Yakan	Latn	Austronesian		1	1	7	2	6	1	3	1.0	1.0	1.0	29331		0
+yli_Latn	Angguruk Yali	Latn	Nuclear Trans New Guinea		2	1	4	2	0	0	0	1.0	1.0	1.0	15820		0
+yom_Latn	Yombe	Latn	Atlantic-Congo		1	1	15	3	14	2	4	0.992481	0.994975	0.99	83358		0
+yrk_Cyrl	Nenets	Cyrl	Uralic		4	1	11	4	11	4	6	0.995536	1.0	0.991111	2238		0
+yrl_Latn	Nhengatu	Latn	Tupian		1	1	4	2	4	2	4	0.928707	0.947233	0.910891	8139	M:f1/prec/rec=0.93/0.95/0.91	0
+yua_Latn	Yucateco	Latn	Mayan		14	1	688	26	687	25	46	0.998004	0.996016	1.0	615606		1
+yue_Hani	Yue Chinese	Hani	Sino-Tibetan		108	1	732	231	732	231	383	0.927749	0.973626	0.886	125832	P:yue/cmn conflated (GlotLID paper Tab.3);M:f1/prec/rec=0.93/0.97/0.89	1
+zai_Latn	Isthmus Zapotec	Latn	Otomanguean		1	1	6	3	4	1	3	0.997504	0.996012	0.999	283962		0
+zdj_Latn	Ngazidja Comorian	Latn	Atlantic-Congo		2	1	5	2	5	2	5	0.978142	0.983516	0.972826	1851		0
+zea_Latn	Zeeuws	Latn	Indo-European		79	1	1266	168	1266	168	287	0.931987	0.994331	0.877	10007	M:f1/prec/rec=0.93/0.99/0.88;J:nld	1
+zom_Latn	Zou	Latn	Sino-Tibetan		2	1	25	8	24	7	14	0.935078	0.941236	0.929	56979	M:f1/prec/rec=0.94/0.94/0.93;J:Chin cluster	1
+zpm_Latn	Mixtepec Zapotec	Latn	Otomanguean		1	1	4	2	3	1	3	0.9995	1.0	0.999	20353		0
+zpo_Latn	Amatlán Zapotec	Latn	Otomanguean		1	1	8	1	8	1	3	0.9995	1.0	0.999	20921		0
+zpu_Latn	Yalálag Zapotec	Latn	Otomanguean		1	1	3	2	3	2	3	0.999	0.999	0.999	20990		0
+zyb_Latn	Yongbei Zhuang	Latn	Tai-Kadai		3	1	31	5	31	5	11	1.0	1.0	1.0	15654		1
+zyp_Latn	Zyphe Chin	Latn	Sino-Tibetan		1	1	5	4	3	2	3	1.0	1.0	1.0	20953		0

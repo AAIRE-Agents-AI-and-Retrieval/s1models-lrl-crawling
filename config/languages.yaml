@@ -1,0 +1,553 @@
+# Fixed language panel (panel-50, D3 rule A). Made by the panel script (not shipped).
+# Do not edit by hand.
+languages:
+  - label: uzs_Arab
+    name: "Southern Uzbek"
+    script: Arab
+    family: "Turkic"
+    sub: ""
+    sites: 5
+    hosts_bl: 24
+    seed_cap: 45
+    f1: 0.999
+    caveat: ""
+    pilot: false
+  - label: mni_Beng
+    name: "Manipuri"
+    script: Beng
+    family: "Sino-Tibetan"
+    sub: ""
+    sites: 15
+    hosts_bl: 20
+    seed_cap: 52
+    f1: 0.996991
+    caveat: ""
+    pilot: false
+  - label: ike_Cans
+    name: "Eastern Canadian Inuktitut"
+    script: Cans
+    family: "Eskimo-Aleut"
+    sub: ""
+    sites: 102
+    hosts_bl: 136
+    seed_cap: 287
+    f1: 0.9995
+    caveat: ""
+    pilot: true
+  - label: cop_Copt
+    name: "Coptic"
+    script: Copt
+    family: "Afro-Asiatic"
+    sub: ""
+    sites: 6
+    hosts_bl: 5
+    seed_cap: 10
+    f1: 1.0
+    caveat: ""
+    pilot: false
+  - label: abk_Cyrl
+    name: "Abkhazian"
+    script: Cyrl
+    family: "Abkhaz-Adyge"
+    sub: "Abkhaz-Abaza"
+    sites: 23
+    hosts_bl: 43
+    seed_cap: 97
+    f1: 0.997506
+    caveat: ""
+    pilot: false
+  - label: kbd_Cyrl
+    name: "Kabardian"
+    script: Cyrl
+    family: "Abkhaz-Adyge"
+    sub: ""
+    sites: 15
+    hosts_bl: 21
+    seed_cap: 48
+    f1: 0.998002
+    caveat: "ady/kaz"
+    pilot: false
+  - label: ady_Cyrl
+    name: "Adyghe"
+    script: Cyrl
+    family: "Abkhaz-Adyge"
+    sub: "Circassian"
+    sites: 4
+    hosts_bl: 9
+    seed_cap: 16
+    f1: 0.994965
+    caveat: "kbd"
+    pilot: false
+  - label: oss_Cyrl
+    name: "Ossetian"
+    script: Cyrl
+    family: "Indo-European"
+    sub: ""
+    sites: 10
+    hosts_bl: 18
+    seed_cap: 43
+    f1: 0.9995
+    caveat: ""
+    pilot: false
+  - label: bxr_Cyrl
+    name: "Russia Buriat"
+    script: Cyrl
+    family: "Mongolic-Khitan"
+    sub: ""
+    sites: 23
+    hosts_bl: 37
+    seed_cap: 81
+    f1: 0.993457
+    caveat: ""
+    pilot: false
+  - label: xal_Cyrl
+    name: "Kalmyk"
+    script: Cyrl
+    family: "Mongolic-Khitan"
+    sub: ""
+    sites: 3
+    hosts_bl: 4
+    seed_cap: 10
+    f1: 0.998498
+    caveat: ""
+    pilot: false
+  - label: lez_Cyrl
+    name: "Lezghian"
+    script: Cyrl
+    family: "Nakh-Daghestanian"
+    sub: ""
+    sites: 16
+    hosts_bl: 18
+    seed_cap: 39
+    f1: 0.987654
+    caveat: ""
+    pilot: false
+  - label: ava_Cyrl
+    name: "Avaric"
+    script: Cyrl
+    family: "Nakh-Daghestanian"
+    sub: ""
+    sites: 11
+    hosts_bl: 16
+    seed_cap: 34
+    f1: 0.9995
+    caveat: ""
+    pilot: false
+  - label: chv_Cyrl
+    name: "Chuvash"
+    script: Cyrl
+    family: "Turkic"
+    sub: ""
+    sites: 38
+    hosts_bl: 62
+    seed_cap: 142
+    f1: 0.993497
+    caveat: ""
+    pilot: true
+  - label: kaa_Cyrl
+    name: "Kara-Kalpak"
+    script: Cyrl
+    family: "Turkic"
+    sub: ""
+    sites: 13
+    hosts_bl: 21
+    seed_cap: 43
+    f1: 0.999
+    caveat: "kaz/uzn"
+    pilot: false
+  - label: udm_Cyrl
+    name: "Udmurt"
+    script: Cyrl
+    family: "Uralic"
+    sub: ""
+    sites: 15
+    hosts_bl: 29
+    seed_cap: 66
+    f1: 0.993523
+    caveat: ""
+    pilot: false
+  - label: doi_Deva
+    name: "Dogri (macrolanguage)"
+    script: Deva
+    family: "Indo-European"
+    sub: ""
+    sites: 7
+    hosts_bl: 13
+    seed_cap: 22
+    f1: 0.984795
+    caveat: "hin"
+    pilot: false
+  - label: new_Deva
+    name: "Newari"
+    script: Deva
+    family: "Sino-Tibetan"
+    sub: ""
+    sites: 9
+    hosts_bl: 13
+    seed_cap: 27
+    f1: 0.976081
+    caveat: ""
+    pilot: false
+  - label: tcy_Knda
+    name: "Tulu"
+    script: Knda
+    family: "Dravidian"
+    sub: ""
+    sites: 8
+    hosts_bl: 22
+    seed_cap: 43
+    f1: 0.989335
+    caveat: ""
+    pilot: false
+  - label: kab_Latn
+    name: "Kabyle"
+    script: Latn
+    family: "Afro-Asiatic"
+    sub: ""
+    sites: 30
+    hosts_bl: 49
+    seed_cap: 90
+    f1: 0.981336
+    caveat: "tzm/shi"
+    pilot: false
+  - label: atj_Latn
+    name: "Atikamekw"
+    script: Latn
+    family: "Algic"
+    sub: ""
+    sites: 4
+    hosts_bl: 33
+    seed_cap: 61
+    f1: 0.989744
+    caveat: ""
+    pilot: false
+  - label: crk_Latn
+    name: "Plains Cree"
+    script: Latn
+    family: "Algic"
+    sub: ""
+    sites: 5
+    hosts_bl: 8
+    seed_cap: 13
+    f1: 0.999314
+    caveat: "(Cree cluster)"
+    pilot: false
+  - label: otw_Latn
+    name: "Ottawa"
+    script: Latn
+    family: "Algic"
+    sub: ""
+    sites: 6
+    hosts_bl: 8
+    seed_cap: 18
+    f1: 1.0
+    caveat: "(Ojibwe cluster)"
+    pilot: false
+  - label: lug_Latn
+    name: "Ganda"
+    script: Latn
+    family: "Atlantic-Congo"
+    sub: ""
+    sites: 26
+    hosts_bl: 53
+    seed_cap: 101
+    f1: 0.984691
+    caveat: ""
+    pilot: false
+  - label: nso_Latn
+    name: "Pedi"
+    script: Latn
+    family: "Atlantic-Congo"
+    sub: ""
+    sites: 17
+    hosts_bl: 29
+    seed_cap: 55
+    f1: 0.992519
+    caveat: "sot/tsn"
+    pilot: false
+  - label: ewe_Latn
+    name: "Ewe"
+    script: Latn
+    family: "Atlantic-Congo"
+    sub: ""
+    sites: 10
+    hosts_bl: 14
+    seed_cap: 32
+    f1: 0.989599
+    caveat: ""
+    pilot: false
+  - label: bew_Latn
+    name: "Betawi"
+    script: Latn
+    family: "Austronesian"
+    sub: ""
+    sites: 328
+    hosts_bl: 2689
+    seed_cap: 4812
+    f1: 0.981285
+    caveat: "ind/zsm"
+    pilot: false
+  - label: ceb_Latn
+    name: "Cebuano"
+    script: Latn
+    family: "Austronesian"
+    sub: ""
+    sites: 481
+    hosts_bl: 1063
+    seed_cap: 2029
+    f1: 0.989578
+    caveat: ""
+    pilot: false
+  - label: war_Latn
+    name: "Waray (Philippines)"
+    script: Latn
+    family: "Austronesian"
+    sub: ""
+    sites: 10
+    hosts_bl: 57
+    seed_cap: 99
+    f1: 0.994995
+    caveat: "ceb/hil"
+    pilot: false
+  - label: fij_Latn
+    name: "Fijian"
+    script: Latn
+    family: "Austronesian"
+    sub: ""
+    sites: 18
+    hosts_bl: 44
+    seed_cap: 79
+    f1: 0.997504
+    caveat: ""
+    pilot: false
+  - label: tam_Latn
+    name: "Tamil"
+    script: Latn
+    family: "Dravidian"
+    sub: ""
+    sites: 5
+    hosts_bl: 20
+    seed_cap: 37
+    f1: 0.977871
+    caveat: "romanized Indic"
+    pilot: false
+  - label: mal_Latn
+    name: "Malayalam"
+    script: Latn
+    family: "Dravidian"
+    sub: ""
+    sites: 8
+    hosts_bl: 15
+    seed_cap: 21
+    f1: 0.988978
+    caveat: "romanized Indic"
+    pilot: false
+  - label: ikt_Latn
+    name: "Inuinnaqtun"
+    script: Latn
+    family: "Eskimo-Aleut"
+    sub: ""
+    sites: 7
+    hosts_bl: 16
+    seed_cap: 35
+    f1: 1.0
+    caveat: "ike"
+    pilot: false
+  - label: hnj_Latn
+    name: "Hmong Njua"
+    script: Latn
+    family: "Hmong-Mien"
+    sub: ""
+    sites: 6
+    hosts_bl: 9
+    seed_cap: 19
+    f1: 0.999
+    caveat: ""
+    pilot: false
+  - label: cos_Latn
+    name: "Corsican"
+    script: Latn
+    family: "Indo-European"
+    sub: ""
+    sites: 564
+    hosts_bl: 1141
+    seed_cap: 2209
+    f1: 0.980769
+    caveat: "ita"
+    pilot: false
+  - label: bre_Latn
+    name: "Breton"
+    script: Latn
+    family: "Indo-European"
+    sub: ""
+    sites: 204
+    hosts_bl: 330
+    seed_cap: 691
+    f1: 0.994492
+    caveat: ""
+    pilot: true
+  - label: yua_Latn
+    name: "Yucateco"
+    script: Latn
+    family: "Mayan"
+    sub: ""
+    sites: 14
+    hosts_bl: 25
+    seed_cap: 46
+    f1: 0.998004
+    caveat: ""
+    pilot: false
+  - label: cak_Latn
+    name: "Kaqchikel"
+    script: Latn
+    family: "Mayan"
+    sub: ""
+    sites: 4
+    hosts_bl: 4
+    seed_cap: 12
+    f1: 0.996997
+    caveat: "(Mayan cluster)"
+    pilot: false
+  - label: cnh_Latn
+    name: "Hakha Chin"
+    script: Latn
+    family: "Sino-Tibetan"
+    sub: ""
+    sites: 22
+    hosts_bl: 35
+    seed_cap: 81
+    f1: 0.995511
+    caveat: ""
+    pilot: false
+  - label: zyb_Latn
+    name: "Yongbei Zhuang"
+    script: Latn
+    family: "Tai-Kadai"
+    sub: ""
+    sites: 3
+    hosts_bl: 5
+    seed_cap: 11
+    f1: 1.0
+    caveat: ""
+    pilot: false
+  - label: gug_Latn
+    name: "Paraguayan Guaraní"
+    script: Latn
+    family: "Tupian"
+    sub: ""
+    sites: 28
+    hosts_bl: 46
+    seed_cap: 86
+    f1: 0.970426
+    caveat: ""
+    pilot: false
+  - label: uig_Latn
+    name: "Uighur"
+    script: Latn
+    family: "Turkic"
+    sub: ""
+    sites: 13
+    hosts_bl: 21
+    seed_cap: 41
+    f1: 0.9995
+    caveat: "uig_Arab"
+    pilot: false
+  - label: sma_Latn
+    name: "Southern Sami"
+    script: Latn
+    family: "Uralic"
+    sub: ""
+    sites: 42
+    hosts_bl: 49
+    seed_cap: 99
+    f1: 0.996495
+    caveat: ""
+    pilot: false
+  - label: smj_Latn
+    name: "Lule Sami"
+    script: Latn
+    family: "Uralic"
+    sub: ""
+    sites: 32
+    hosts_bl: 48
+    seed_cap: 94
+    f1: 0.994652
+    caveat: "sme/nor"
+    pilot: false
+  - label: smn_Latn
+    name: "Inari Sami"
+    script: Latn
+    family: "Uralic"
+    sub: ""
+    sites: 39
+    hosts_bl: 42
+    seed_cap: 79
+    f1: 0.996495
+    caveat: "sme/fin"
+    pilot: false
+  - label: nah_Latn
+    name: "nah"
+    script: Latn
+    family: "Uto-Aztecan"
+    sub: ""
+    sites: 7
+    hosts_bl: 14
+    seed_cap: 24
+    f1: 0.979716
+    caveat: "macro-label"
+    pilot: false
+  - label: mni_Mtei
+    name: "Manipuri"
+    script: Mtei
+    family: "Sino-Tibetan"
+    sub: ""
+    sites: 4
+    hosts_bl: 6
+    seed_cap: 11
+    f1: 0.997512
+    caveat: "mni_Beng"
+    pilot: false
+  - label: mnw_Mymr
+    name: "Mon"
+    script: Mymr
+    family: "Austroasiatic"
+    sub: ""
+    sites: 2
+    hosts_bl: 4
+    seed_cap: 11
+    f1: 0.985507
+    caveat: ""
+    pilot: false
+  - label: shn_Mymr
+    name: "Shan"
+    script: Mymr
+    family: "Tai-Kadai"
+    sub: ""
+    sites: 12
+    hosts_bl: 20
+    seed_cap: 52
+    f1: 1.0
+    caveat: ""
+    pilot: false
+  - label: syc_Syrc
+    name: "Classical Syriac"
+    script: Syrc
+    family: "Afro-Asiatic"
+    sub: ""
+    sites: 10
+    hosts_bl: 21
+    seed_cap: 43
+    f1: 0.9988
+    caveat: ""
+    pilot: false
+  - label: aii_Syrc
+    name: "Assyrian Neo-Aramaic"
+    script: Syrc
+    family: "Afro-Asiatic"
+    sub: ""
+    sites: 7
+    hosts_bl: 8
+    seed_cap: 15
+    f1: 1.0
+    caveat: ""
+    pilot: false

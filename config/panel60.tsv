@@ -1,0 +1,61 @@
+label	name	script	family	site_group	role	new	e51	e56	data_group
+mni_Beng	Manipuri	Beng	Sino-Tibetan	ge10	dev	no	no	no	
+ike_Cans	Eastern Canadian Inuktitut	Cans	Eskimo-Aleut	ge10	dev	no	no	no	
+ava_Cyrl	Avaric	Cyrl	Nakh-Daghestanian	ge10	dev	no	no	no	
+chv_Cyrl	Chuvash	Cyrl	Turkic	ge10	dev	no	no	no	
+kaa_Cyrl	Kara-Kalpak	Cyrl	Turkic	lt10	dev	no	no	no	
+kbd_Cyrl	Kabardian	Cyrl	Abkhaz-Adyge	lt10	dev	no	no	no	
+xmf_Geor	Mingrelian	Geor	Kartvelian	lt10	dev	yes	yes	no	
+atj_Latn	Atikamekw	Latn	Algic	lt10	dev	no	no	no	
+bre_Latn	Breton	Latn	Indo-European	ge10	dev	no	no	no	
+fij_Latn	Fijian	Latn	Austronesian	ge10	dev	no	no	no	
+ium_Latn	Iu Mien	Latn	Hmong-Mien	lt10	dev	yes	no	no	
+lug_Latn	Ganda	Latn	Atlantic-Congo	ge10	dev	no	no	no	
+mak_Latn	Makasar	Latn	Austronesian	lt10	dev	yes	yes	no	
+nah_Latn	nah	Latn	Uto-Aztecan	lt10	dev	no	no	no	
+qxl_Latn	Salasaca Highland Quichua	Latn	Quechuan	lt10	dev	yes	no	no	
+rmc_Latn	Carpathian Romani	Latn	Indo-European	ge10	dev	yes	no	no	
+sma_Latn	Southern Sami	Latn	Uralic	ge10	dev	no	no	no	
+smn_Latn	Inari Sami	Latn	Uralic	ge10	dev	no	no	no	
+ksw_Mymr	S'gaw Karen	Mymr	Sino-Tibetan	lt10	dev	yes	no	no	
+wsg_Telu	Adilabad Gondi	Telu	Dravidian	lt10	dev	yes	yes	no	
+uzs_Arab	Southern Uzbek	Arab	Turkic	lt10	test	no	no	no	without
+abk_Cyrl	Abkhazian	Cyrl	Abkhaz-Adyge	ge10	test	no	no	no	without
+ady_Cyrl	Adyghe	Cyrl	Abkhaz-Adyge	lt10	test	no	no	no	without
+bxr_Cyrl	Russia Buriat	Cyrl	Mongolic-Khitan	ge10	test	no	no	no	without
+lez_Cyrl	Lezghian	Cyrl	Nakh-Daghestanian	ge10	test	no	no	no	without
+mns_Cyrl	Mansi	Cyrl	Uralic	lt10	test	yes	no	no	without
+oss_Cyrl	Ossetian	Cyrl	Indo-European	lt10	test	no	no	no	without
+udm_Cyrl	Udmurt	Cyrl	Uralic	lt10	test	no	no	no	without
+xal_Cyrl	Kalmyk	Cyrl	Mongolic-Khitan	lt10	test	no	no	no	without
+doi_Deva	Dogri (macrolanguage)	Deva	Indo-European	lt10	test	no	no	no	without
+new_Deva	Newari	Deva	Sino-Tibetan	ge10	test	no	no	no	without
+tcy_Knda	Tulu	Knda	Dravidian	ge10	test	no	no	no	without
+ast_Latn	Asturian	Latn	Indo-European	ge10	test	yes	no	yes	with
+bew_Latn	Betawi	Latn	Austronesian	ge10	test	no	no	no	with
+cak_Latn	Kaqchikel	Latn	Mayan	lt10	test	no	no	no	without
+ceb_Latn	Cebuano	Latn	Austronesian	ge10	test	no	no	no	with
+cos_Latn	Corsican	Latn	Indo-European	ge10	test	no	no	no	with
+crk_Latn	Plains Cree	Latn	Algic	lt10	test	no	no	no	without
+dsb_Latn	Lower Sorbian	Latn	Indo-European	ge10	test	yes	no	yes	with
+efi_Latn	Efik	Latn	Atlantic-Congo	lt10	test	yes	yes	no	without
+ewe_Latn	Ewe	Latn	Atlantic-Congo	lt10	test	no	no	no	without
+fon_Latn	Fon	Latn	Atlantic-Congo	lt10	test	yes	no	no	without
+gor_Latn	Gorontalo	Latn	Austronesian	lt10	test	yes	yes	no	without
+hnj_Latn	Hmong Njua	Latn	Hmong-Mien	lt10	test	no	no	no	without
+hsb_Latn	Upper Sorbian	Latn	Indo-European	ge10	test	yes	no	yes	with
+ikt_Latn	Inuinnaqtun	Latn	Eskimo-Aleut	lt10	test	no	no	no	without
+lld_Latn	Ladin	Latn	Indo-European	ge10	test	yes	no	yes	with
+ltg_Latn	Latgalian	Latn	Indo-European	ge10	test	yes	no	yes	with
+maz_Latn	Central Mazahua	Latn	Otomanguean	lt10	test	yes	no	no	without
+moh_Latn	Mohawk	Latn	Iroquoian	lt10	test	yes	no	no	without
+otw_Latn	Ottawa	Latn	Algic	lt10	test	no	no	no	without
+pfl_Latn	Pfaelzisch	Latn	Indo-European	ge10	test	yes	no	yes	with
+rmn_Latn	Balkan Romani	Latn	Indo-European	ge10	test	yes	no	yes	with
+war_Latn	Waray (Philippines)	Latn	Austronesian	ge10	test	no	no	no	without
+yua_Latn	Yucateco	Latn	Mayan	ge10	test	no	no	no	without
+zyb_Latn	Yongbei Zhuang	Latn	Tai-Kadai	lt10	test	no	no	no	without
+mni_Mtei	Manipuri	Mtei	Sino-Tibetan	lt10	test	no	no	no	without
+mnw_Mymr	Mon	Mymr	Austroasiatic	lt10	test	no	no	no	without
+shn_Mymr	Shan	Mymr	Tai-Kadai	ge10	test	no	no	no	without
+aii_Syrc	Assyrian Neo-Aramaic	Syrc	Afro-Asiatic	lt10	test	no	no	no	without

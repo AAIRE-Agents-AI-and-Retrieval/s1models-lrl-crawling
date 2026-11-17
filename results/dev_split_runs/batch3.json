@@ -1,0 +1,1630 @@
+{
+ "labels": {
+  "atj_Latn": {
+   "sampled_sites": 11,
+   "glotcc_hosts": 33,
+   "seeds": 23,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 15600.1,
+    "stats": {
+     "requests": 31881,
+     "robots_blocked": 34399,
+     "errors": 13
+    },
+    "hit_cap": [
+     "atj.wikipedia.org",
+     "oraprdnt.uqtr.uquebec.ca",
+     "presse.radio-canada.ca"
+    ],
+    "raised": [
+     "atj.wikipedia.org",
+     "oraprdnt.uqtr.uquebec.ca",
+     "presse.radio-canada.ca"
+    ],
+    "hit_cap_raise": [
+     "atj.wikipedia.org",
+     "oraprdnt.uqtr.uquebec.ca"
+    ]
+   },
+   "site_owners": 11,
+   "onehop_phase": {
+    "candidates": 237214,
+    "taken": 30044,
+    "capped": 207153,
+    "netlocs": 3495,
+    "netlocs_at_cap": 968,
+    "batch": "onehop_9_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 59852,
+     "labeled_now": 24463,
+     "seconds": 315.6
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 31881,
+     "status_2xx": 22106,
+     "status_3xx": 6457,
+     "status_4xx_5xx": 3305,
+     "network_error": 13,
+     "with_body": 20584,
+     "body_gz_bytes": 272765555,
+     "raw_bytes": 1285247720,
+     "reduced": 75,
+     "hosts": 11,
+     "lid_L": 6865,
+     "verified_L": 6644,
+     "verified_L_unique_text": 6020
+    },
+    "onehop": {
+     "rows": 27971,
+     "status_2xx": 3979,
+     "status_3xx": 2232,
+     "status_4xx_5xx": 21335,
+     "network_error": 425,
+     "with_body": 3879,
+     "body_gz_bytes": 152563377,
+     "raw_bytes": 860488961,
+     "reduced": 138,
+     "hosts": 6,
+     "lid_L": 30,
+     "verified_L": 13,
+     "verified_L_unique_text": 13,
+     "netlocs": 3644
+    },
+    "robots_rows": 4369,
+    "file_bytes": 520429568
+   },
+   "stored_pages": 59852,
+   "N_L": 22106,
+   "budget": 2211,
+   "B": {
+    "fetches": 2211,
+    "boundary_rate": 0.0018091361374943465,
+    "V_final": 1105,
+    "seconds": 284.1,
+    "digest": "6339d839c18c7cca1dadde2afceeeb95ed6513c7"
+   },
+   "V_B": 1105,
+   "closed_graph": {
+    "extracted": 98297,
+    "removed": 23254,
+    "removed_share": 0.23656876608645228,
+    "removed_share_not_robots": 0.0
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 258,
+     "max_swap_mb": 63,
+     "min_free_disk_gb": 31.47,
+     "end": "# end rc=0 peak_rss_mb=258 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2801,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 30.77,
+     "end": "# end rc=0 peak_rss_mb=2801 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 1974,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 30.87,
+     "end": "# end rc=0 peak_rss_mb=1974 reason=None"
+    }
+   }
+  },
+  "fij_Latn": {
+   "sampled_sites": 11,
+   "glotcc_hosts": 44,
+   "seeds": 25,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 6272.2,
+    "stats": {
+     "requests": 14850,
+     "robots_blocked": 52584,
+     "errors": 12
+    },
+    "hit_cap": [
+     "fj.m.wikipedia.org"
+    ],
+    "raised": [
+     "fj.m.wikipedia.org"
+    ],
+    "hit_cap_raise": []
+   },
+   "site_owners": 11,
+   "onehop_phase": {
+    "candidates": 350539,
+    "taken": 12773,
+    "capped": 335776,
+    "netlocs": 1471,
+    "netlocs_at_cap": 412,
+    "batch": "onehop_9_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 27769,
+     "labeled_now": 7102,
+     "seconds": 180.8
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 14850,
+     "status_2xx": 5513,
+     "status_3xx": 6705,
+     "status_4xx_5xx": 2620,
+     "network_error": 12,
+     "with_body": 5513,
+     "body_gz_bytes": 122323970,
+     "raw_bytes": 632793940,
+     "reduced": 0,
+     "hosts": 11,
+     "lid_L": 2803,
+     "verified_L": 2008,
+     "verified_L_unique_text": 1757
+    },
+    "onehop": {
+     "rows": 12919,
+     "status_2xx": 1630,
+     "status_3xx": 904,
+     "status_4xx_5xx": 10260,
+     "network_error": 125,
+     "with_body": 1589,
+     "body_gz_bytes": 62815975,
+     "raw_bytes": 350097071,
+     "reduced": 50,
+     "hosts": 5,
+     "lid_L": 3,
+     "verified_L": 1,
+     "verified_L_unique_text": 1,
+     "netlocs": 1485
+    },
+    "robots_rows": 1807,
+    "file_bytes": 221319168
+   },
+   "stored_pages": 27769,
+   "N_L": 5513,
+   "budget": 552,
+   "B": {
+    "fetches": 552,
+    "boundary_rate": 0.0018115942028985507,
+    "V_final": 333,
+    "seconds": 120.1,
+    "digest": "9d562300f0d655c80759e4068e08ef430acc1fb1"
+   },
+   "V_B": 333,
+   "closed_graph": {
+    "extracted": 47067,
+    "removed": 935,
+    "removed_share": 0.019865298404402234,
+    "removed_share_not_robots": 0.0
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 141,
+     "max_swap_mb": 16,
+     "min_free_disk_gb": 31.75,
+     "end": "# end rc=0 peak_rss_mb=141 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2515,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 30.86,
+     "end": "# end rc=0 peak_rss_mb=2515 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 1917,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 30.81,
+     "end": "# end rc=0 peak_rss_mb=1917 reason=None"
+    }
+   }
+  },
+  "ium_Latn": {
+   "sampled_sites": 3,
+   "glotcc_hosts": 3,
+   "seeds": 7,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 10202.6,
+    "stats": {
+     "requests": 10191,
+     "robots_blocked": 0,
+     "errors": 2
+    },
+    "hit_cap": [
+     "kinhthanh.httlvn.org"
+    ],
+    "raised": [
+     "kinhthanh.httlvn.org"
+    ],
+    "hit_cap_raise": [
+     "kinhthanh.httlvn.org"
+    ]
+   },
+   "site_owners": 3,
+   "onehop_phase": {
+    "candidates": 0,
+    "taken": 0,
+    "capped": 0,
+    "netlocs": 0,
+    "netlocs_at_cap": 0,
+    "batch": "onehop_2_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 10191,
+     "labeled_now": 6676,
+     "seconds": 80.0
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 10191,
+     "status_2xx": 6676,
+     "status_3xx": 3509,
+     "status_4xx_5xx": 4,
+     "network_error": 2,
+     "with_body": 6676,
+     "body_gz_bytes": 65847268,
+     "raw_bytes": 406649813,
+     "reduced": 0,
+     "hosts": 3,
+     "lid_L": 1107,
+     "verified_L": 1103,
+     "verified_L_unique_text": 1100
+    },
+    "onehop": {
+     "rows": 0,
+     "status_2xx": 0,
+     "status_3xx": 0,
+     "status_4xx_5xx": 0,
+     "network_error": 0,
+     "with_body": 0,
+     "body_gz_bytes": 0,
+     "raw_bytes": 0,
+     "reduced": 0,
+     "hosts": 0,
+     "lid_L": 0,
+     "verified_L": 0,
+     "verified_L_unique_text": 0,
+     "netlocs": 0
+    },
+    "robots_rows": 4,
+    "file_bytes": 76345344
+   },
+   "stored_pages": 10191,
+   "N_L": 6676,
+   "budget": 668,
+   "B": {
+    "fetches": 668,
+    "boundary_rate": 0.0,
+    "V_final": 529,
+    "seconds": 105.6,
+    "digest": "df132deb5495b533a505cb6f4d80c77e19e22141"
+   },
+   "V_B": 529,
+   "closed_graph": {
+    "extracted": 106732,
+    "removed": 29406,
+    "removed_share": 0.2755124985946108,
+    "removed_share_not_robots": 0.2755124985946108
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 88,
+     "max_swap_mb": 8,
+     "min_free_disk_gb": 26.19,
+     "end": "# end rc=0 peak_rss_mb=88 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2196,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.72,
+     "end": "# end rc=0 peak_rss_mb=2196 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 1881,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.72,
+     "end": "# end rc=0 peak_rss_mb=1881 reason=None"
+    }
+   }
+  },
+  "kaa_Cyrl": {
+   "sampled_sites": 13,
+   "glotcc_hosts": 21,
+   "seeds": 29,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 14919.7,
+    "stats": {
+     "requests": 15667,
+     "robots_blocked": 3,
+     "errors": 12
+    },
+    "hit_cap": [
+     "taxtatani.uz"
+    ],
+    "raised": [
+     "taxtatani.uz"
+    ],
+    "hit_cap_raise": [
+     "taxtatani.uz"
+    ]
+   },
+   "site_owners": 13,
+   "onehop_phase": {
+    "candidates": 160,
+    "taken": 103,
+    "capped": 57,
+    "netlocs": 31,
+    "netlocs_at_cap": 2,
+    "batch": "onehop_5_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 15800,
+     "labeled_now": 3902,
+     "seconds": 19.7
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 15667,
+     "status_2xx": 3869,
+     "status_3xx": 11783,
+     "status_4xx_5xx": 3,
+     "network_error": 12,
+     "with_body": 3852,
+     "body_gz_bytes": 19704992,
+     "raw_bytes": 73107232,
+     "reduced": 0,
+     "hosts": 12,
+     "lid_L": 2809,
+     "verified_L": 2805,
+     "verified_L_unique_text": 2132
+    },
+    "onehop": {
+     "rows": 133,
+     "status_2xx": 53,
+     "status_3xx": 39,
+     "status_4xx_5xx": 29,
+     "network_error": 12,
+     "with_body": 50,
+     "body_gz_bytes": 1399161,
+     "raw_bytes": 7880789,
+     "reduced": 1,
+     "hosts": 4,
+     "lid_L": 2,
+     "verified_L": 2,
+     "verified_L_unique_text": 2,
+     "netlocs": 31
+    },
+    "robots_rows": 59,
+    "file_bytes": 31555584
+   },
+   "stored_pages": 15800,
+   "N_L": 3869,
+   "budget": 387,
+   "B": {
+    "fetches": 387,
+    "boundary_rate": 0.0,
+    "V_final": 113,
+    "seconds": 16.9,
+    "digest": "f8fbb5b7377ed063b3c9bc1c55b73a6f50fed000"
+   },
+   "V_B": 113,
+   "closed_graph": {
+    "extracted": 8291,
+    "removed": 0,
+    "removed_share": 0.0,
+    "removed_share_not_robots": 0.0
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 67,
+     "max_swap_mb": 24,
+     "min_free_disk_gb": 26.19,
+     "end": "# end rc=0 peak_rss_mb=67 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 6,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.3,
+     "end": "# end rc=0 peak_rss_mb=6 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 6,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.29,
+     "end": "# end rc=0 peak_rss_mb=6 reason=None"
+    }
+   }
+  },
+  "ksw_Mymr": {
+   "sampled_sites": 8,
+   "glotcc_hosts": 8,
+   "seeds": 18,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 31240.1,
+    "stats": {
+     "requests": 15113,
+     "robots_blocked": 1513,
+     "errors": 23
+    },
+    "hit_cap": [
+     "kayin-odb.org"
+    ],
+    "raised": [
+     "kayin-odb.org"
+    ],
+    "hit_cap_raise": [
+     "kayin-odb.org"
+    ]
+   },
+   "site_owners": 8,
+   "onehop_phase": {
+    "candidates": 15596,
+    "taken": 320,
+    "capped": 15276,
+    "netlocs": 83,
+    "netlocs_at_cap": 8,
+    "batch": "onehop_7_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 15375,
+     "labeled_now": 8652,
+     "seconds": 82.4
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 15113,
+     "status_2xx": 9503,
+     "status_3xx": 5580,
+     "status_4xx_5xx": 7,
+     "network_error": 23,
+     "with_body": 8498,
+     "body_gz_bytes": 203777290,
+     "raw_bytes": 881197110,
+     "reduced": 0,
+     "hosts": 8,
+     "lid_L": 8084,
+     "verified_L": 8071,
+     "verified_L_unique_text": 3216
+    },
+    "onehop": {
+     "rows": 262,
+     "status_2xx": 154,
+     "status_3xx": 84,
+     "status_4xx_5xx": 20,
+     "network_error": 4,
+     "with_body": 154,
+     "body_gz_bytes": 11158303,
+     "raw_bytes": 52371998,
+     "reduced": 24,
+     "hosts": 5,
+     "lid_L": 13,
+     "verified_L": 0,
+     "verified_L_unique_text": 0,
+     "netlocs": 78
+    },
+    "robots_rows": 120,
+    "file_bytes": 236052480
+   },
+   "stored_pages": 15375,
+   "N_L": 9503,
+   "budget": 951,
+   "B": {
+    "fetches": 951,
+    "boundary_rate": 0.014721345951629864,
+    "V_final": 530,
+    "seconds": 80.9,
+    "digest": "1518acb60a95fccec1e91032a64a6dcf2568a6c7"
+   },
+   "V_B": 530,
+   "closed_graph": {
+    "extracted": 35411,
+    "removed": 54,
+    "removed_share": 0.0015249498743328345,
+    "removed_share_not_robots": 0.0
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 73,
+     "max_swap_mb": 20,
+     "min_free_disk_gb": 26.21,
+     "end": "# end rc=0 peak_rss_mb=73 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2207,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 31.54,
+     "end": "# end rc=0 peak_rss_mb=2207 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 1877,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 31.55,
+     "end": "# end rc=0 peak_rss_mb=1877 reason=None"
+    }
+   }
+  },
+  "qxl_Latn": {
+   "sampled_sites": 2,
+   "glotcc_hosts": 2,
+   "seeds": 3,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 156.2,
+    "stats": {
+     "requests": 152,
+     "robots_blocked": 0,
+     "errors": 0
+    },
+    "hit_cap": [],
+    "raised": [],
+    "hit_cap_raise": []
+   },
+   "site_owners": 2,
+   "onehop_phase": {
+    "candidates": 96,
+    "taken": 84,
+    "capped": 12,
+    "netlocs": 10,
+    "netlocs_at_cap": 3,
+    "batch": "onehop_1_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 189,
+     "labeled_now": 108,
+     "seconds": 3.1
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 152,
+     "status_2xx": 146,
+     "status_3xx": 5,
+     "status_4xx_5xx": 1,
+     "network_error": 0,
+     "with_body": 75,
+     "body_gz_bytes": 883051,
+     "raw_bytes": 3800631,
+     "reduced": 0,
+     "hosts": 1,
+     "lid_L": 21,
+     "verified_L": 10,
+     "verified_L_unique_text": 10
+    },
+    "onehop": {
+     "rows": 37,
+     "status_2xx": 33,
+     "status_3xx": 3,
+     "status_4xx_5xx": 1,
+     "network_error": 0,
+     "with_body": 33,
+     "body_gz_bytes": 1769086,
+     "raw_bytes": 21376249,
+     "reduced": 25,
+     "hosts": 1,
+     "lid_L": 0,
+     "verified_L": 0,
+     "verified_L_unique_text": 0,
+     "netlocs": 9
+    },
+    "robots_rows": 13,
+    "file_bytes": 3305472
+   },
+   "stored_pages": 189,
+   "N_L": 146,
+   "budget": 15,
+   "B": {
+    "fetches": 15,
+    "boundary_rate": 0.0,
+    "V_final": 1,
+    "seconds": 0.7,
+    "digest": "7e2527bc2d3d591dab23f3f6428fa14272e775a2"
+   },
+   "V_B": 1,
+   "closed_graph": {
+    "extracted": 256,
+    "removed": 0,
+    "removed_share": 0.0,
+    "removed_share_not_robots": 0.0
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 50,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.94,
+     "end": "# end rc=0 peak_rss_mb=50 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 6,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.92,
+     "end": "# end rc=0 peak_rss_mb=6 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 6,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.92,
+     "end": "# end rc=0 peak_rss_mb=6 reason=None"
+    }
+   }
+  },
+  "rmc_Latn": {
+   "sampled_sites": 9,
+   "glotcc_hosts": 9,
+   "seeds": 20,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 10006.6,
+    "stats": {
+     "requests": 16277,
+     "robots_blocked": 92,
+     "errors": 2585
+    },
+    "hit_cap": [
+     "romanohangos.cekit.cz",
+     "www.chrastava.eu",
+     "www.kesaj.eu"
+    ],
+    "raised": [
+     "romanohangos.cekit.cz",
+     "www.chrastava.eu",
+     "www.kesaj.eu"
+    ],
+    "hit_cap_raise": [
+     "www.kesaj.eu"
+    ]
+   },
+   "site_owners": 9,
+   "onehop_phase": {
+    "candidates": 3758,
+    "taken": 1901,
+    "capped": 1853,
+    "netlocs": 733,
+    "netlocs_at_cap": 14,
+    "batch": "onehop_5_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 19126,
+     "labeled_now": 11531,
+     "seconds": 99.2
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 16277,
+     "status_2xx": 10650,
+     "status_3xx": 58,
+     "status_4xx_5xx": 2984,
+     "network_error": 2585,
+     "with_body": 10628,
+     "body_gz_bytes": 70486145,
+     "raw_bytes": 365452940,
+     "reduced": 478,
+     "hosts": 9,
+     "lid_L": 167,
+     "verified_L": 165,
+     "verified_L_unique_text": 163
+    },
+    "onehop": {
+     "rows": 2849,
+     "status_2xx": 986,
+     "status_3xx": 1278,
+     "status_4xx_5xx": 412,
+     "network_error": 173,
+     "with_body": 903,
+     "body_gz_bytes": 40671755,
+     "raw_bytes": 199119656,
+     "reduced": 79,
+     "hosts": 6,
+     "lid_L": 2,
+     "verified_L": 2,
+     "verified_L_unique_text": 2,
+     "netlocs": 807
+    },
+    "robots_rows": 1147,
+    "file_bytes": 143110144
+   },
+   "stored_pages": 19126,
+   "N_L": 10650,
+   "budget": 1065,
+   "B": {
+    "fetches": 1065,
+    "boundary_rate": 0.0,
+    "V_final": 40,
+    "seconds": 286.1,
+    "digest": "0bedd4376983a9c3c456cf1172a6883a24299358"
+   },
+   "V_B": 40,
+   "closed_graph": {
+    "extracted": 226238,
+    "removed": 23026,
+    "removed_share": 0.10177777384877872,
+    "removed_share_not_robots": 0.0
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 82,
+     "max_swap_mb": 20,
+     "min_free_disk_gb": 32.24,
+     "end": "# end rc=0 peak_rss_mb=82 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2232,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.27,
+     "end": "# end rc=0 peak_rss_mb=2232 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 1923,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 32.17,
+     "end": "# end rc=0 peak_rss_mb=1923 reason=None"
+    }
+   }
+  },
+  "ava_Cyrl": {
+   "sampled_sites": 11,
+   "glotcc_hosts": 16,
+   "seeds": 24,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 12408.6,
+    "stats": {
+     "requests": 90104,
+     "robots_blocked": 58821,
+     "errors": 52
+    },
+    "hit_cap": [
+     "alazan.moy.su",
+     "av.m.wikipedia.org",
+     "hebda-online.ru",
+     "meta.m.wikimedia.org",
+     "tryjenik.3dn.ru",
+     "www.radioerkenli.com",
+     "zuberkha.ru"
+    ],
+    "raised": [
+     "alazan.moy.su",
+     "av.m.wikipedia.org",
+     "hebda-online.ru",
+     "meta.m.wikimedia.org",
+     "tryjenik.3dn.ru",
+     "www.radioerkenli.com",
+     "zuberkha.ru"
+    ],
+    "hit_cap_raise": [
+     "av.m.wikipedia.org",
+     "hebda-online.ru",
+     "meta.m.wikimedia.org",
+     "www.radioerkenli.com"
+    ]
+   },
+   "site_owners": 11,
+   "onehop_phase": {
+    "candidates": 876951,
+    "taken": 54475,
+    "capped": 818756,
+    "netlocs": 14455,
+    "netlocs_at_cap": 1174,
+    "batch": "onehop_8_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 142577,
+     "labeled_now": 61718,
+     "seconds": 1693.0
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 90104,
+     "status_2xx": 48828,
+     "status_3xx": 36772,
+     "status_4xx_5xx": 4453,
+     "network_error": 51,
+     "with_body": 46370,
+     "body_gz_bytes": 774754382,
+     "raw_bytes": 4315486164,
+     "reduced": 3,
+     "hosts": 10,
+     "lid_L": 3515,
+     "verified_L": 2934,
+     "verified_L_unique_text": 2906
+    },
+    "onehop": {
+     "rows": 52473,
+     "status_2xx": 16085,
+     "status_3xx": 10951,
+     "status_4xx_5xx": 21705,
+     "network_error": 3732,
+     "with_body": 15348,
+     "body_gz_bytes": 543944353,
+     "raw_bytes": 2873358047,
+     "reduced": 895,
+     "hosts": 21,
+     "lid_L": 6,
+     "verified_L": 6,
+     "verified_L_unique_text": 6,
+     "netlocs": 14441
+    },
+    "robots_rows": 18188,
+    "file_bytes": 1614307328
+   },
+   "stored_pages": 142577,
+   "N_L": 48828,
+   "budget": 4883,
+   "B": {
+    "fetches": 4883,
+    "boundary_rate": 0.0,
+    "V_final": 526,
+    "seconds": 964.6,
+    "digest": "98542068dfa0998d2796ea2bdc874051f0abf208"
+   },
+   "V_B": 526,
+   "closed_graph": {
+    "extracted": 600871,
+    "removed": 112827,
+    "removed_share": 0.18777241704126177,
+    "removed_share_not_robots": 0.024496106485418667
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 519,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 41.83,
+     "end": "# end rc=0 peak_rss_mb=519 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 3726,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 40.39,
+     "end": "# end rc=0 peak_rss_mb=3726 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 2197,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 40.16,
+     "end": "# end rc=0 peak_rss_mb=2197 reason=None"
+    }
+   }
+  },
+  "kbd_Cyrl": {
+   "sampled_sites": 15,
+   "glotcc_hosts": 21,
+   "seeds": 38,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 10174.0,
+    "stats": {
+     "requests": 53897,
+     "robots_blocked": 83986,
+     "errors": 26
+    },
+    "hit_cap": [
+     "ady.wikipedia.org",
+     "aheku.net",
+     "cherkes-haky.ru",
+     "intercircass.org",
+     "kazakh-republic.ru",
+     "kbd.wikipedia.org",
+     "www.adyglife.com",
+     "zapravakbr.ru"
+    ],
+    "raised": [
+     "ady.wikipedia.org",
+     "aheku.net",
+     "cherkes-haky.ru",
+     "intercircass.org",
+     "kazakh-republic.ru",
+     "kbd.wikipedia.org",
+     "www.adyglife.com",
+     "zapravakbr.ru"
+    ],
+    "hit_cap_raise": [
+     "ady.wikipedia.org",
+     "aheku.net",
+     "kbd.wikipedia.org"
+    ]
+   },
+   "site_owners": 15,
+   "onehop_phase": {
+    "candidates": 342827,
+    "taken": 17967,
+    "capped": 324835,
+    "netlocs": 3744,
+    "netlocs_at_cap": 453,
+    "batch": "onehop_8_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 73422,
+     "labeled_now": 39043,
+     "seconds": 863.6
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 53897,
+     "status_2xx": 38459,
+     "status_3xx": 4035,
+     "status_4xx_5xx": 11377,
+     "network_error": 26,
+     "with_body": 34934,
+     "body_gz_bytes": 560764058,
+     "raw_bytes": 2729630785,
+     "reduced": 2,
+     "hosts": 15,
+     "lid_L": 9847,
+     "verified_L": 8422,
+     "verified_L_unique_text": 4542
+    },
+    "onehop": {
+     "rows": 19525,
+     "status_2xx": 4295,
+     "status_3xx": 3014,
+     "status_4xx_5xx": 11178,
+     "network_error": 1038,
+     "with_body": 4109,
+     "body_gz_bytes": 148773515,
+     "raw_bytes": 835325774,
+     "reduced": 163,
+     "hosts": 9,
+     "lid_L": 3,
+     "verified_L": 2,
+     "verified_L_unique_text": 2,
+     "netlocs": 3852
+    },
+    "robots_rows": 4866,
+    "file_bytes": 829915136
+   },
+   "stored_pages": 73422,
+   "N_L": 38459,
+   "budget": 3846,
+   "B": {
+    "fetches": 3846,
+    "boundary_rate": 0.00078003120124805,
+    "V_final": 540,
+    "seconds": 402.5,
+    "digest": "9cbbf9ca202d483ebc5be1db32e5317b54d3d648"
+   },
+   "V_B": 540,
+   "closed_graph": {
+    "extracted": 105215,
+    "removed": 22707,
+    "removed_share": 0.21581523547022763,
+    "removed_share_not_robots": 0.0009979565651285463
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 342,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 44.6,
+     "end": "# end rc=0 peak_rss_mb=342 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2719,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 40.33,
+     "end": "# end rc=0 peak_rss_mb=2719 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 2001,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 41.11,
+     "end": "# end rc=0 peak_rss_mb=2001 reason=None"
+    }
+   }
+  },
+  "lug_Latn": {
+   "sampled_sites": 19,
+   "glotcc_hosts": 53,
+   "seeds": 44,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 18745.1,
+    "stats": {
+     "requests": 12831,
+     "robots_blocked": 7,
+     "errors": 9
+    },
+    "hit_cap": [
+     "www.divmagic.com",
+     "www.galaxyfm.co.ug"
+    ],
+    "raised": [
+     "www.divmagic.com",
+     "www.galaxyfm.co.ug"
+    ],
+    "hit_cap_raise": [
+     "www.galaxyfm.co.ug"
+    ]
+   },
+   "site_owners": 19,
+   "onehop_phase": {
+    "candidates": 6397,
+    "taken": 460,
+    "capped": 5934,
+    "netlocs": 191,
+    "netlocs_at_cap": 9,
+    "batch": "onehop_4_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 13204,
+     "labeled_now": 4264,
+     "seconds": 102.4
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 12831,
+     "status_2xx": 4195,
+     "status_3xx": 7360,
+     "status_4xx_5xx": 1267,
+     "network_error": 9,
+     "with_body": 4087,
+     "body_gz_bytes": 210973746,
+     "raw_bytes": 1085788597,
+     "reduced": 2329,
+     "hosts": 16,
+     "lid_L": 127,
+     "verified_L": 127,
+     "verified_L_unique_text": 127
+    },
+    "onehop": {
+     "rows": 373,
+     "status_2xx": 179,
+     "status_3xx": 108,
+     "status_4xx_5xx": 50,
+     "network_error": 36,
+     "with_body": 177,
+     "body_gz_bytes": 19337623,
+     "raw_bytes": 86404032,
+     "reduced": 11,
+     "hosts": 4,
+     "lid_L": 0,
+     "verified_L": 0,
+     "verified_L_unique_text": 0,
+     "netlocs": 192
+    },
+    "robots_rows": 260,
+    "file_bytes": 246444032
+   },
+   "stored_pages": 13204,
+   "N_L": 4195,
+   "budget": 420,
+   "B": {
+    "fetches": 420,
+    "boundary_rate": 0.0,
+    "V_final": 19,
+    "seconds": 29.7,
+    "digest": "8856fc0cd216c8ae27947997e45f33c47bff1c81"
+   },
+   "V_B": 19,
+   "closed_graph": {
+    "extracted": 9681,
+    "removed": 245,
+    "removed_share": 0.025307302964569775,
+    "removed_share_not_robots": 0.025307302964569775
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 148,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 42.51,
+     "end": "# end rc=0 peak_rss_mb=148 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2340,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 42.74,
+     "end": "# end rc=0 peak_rss_mb=2340 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 8,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 42.57,
+     "end": "# end rc=0 peak_rss_mb=8 reason=None"
+    }
+   }
+  },
+  "mni_Beng": {
+   "sampled_sites": 15,
+   "glotcc_hosts": 20,
+   "seeds": 42,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 10459.7,
+    "stats": {
+     "requests": 18482,
+     "robots_blocked": 3,
+     "errors": 2
+    },
+    "hit_cap": [
+     "imphalwest.nic.in",
+     "www.gotquestions.org"
+    ],
+    "raised": [
+     "imphalwest.nic.in",
+     "www.gotquestions.org"
+    ],
+    "hit_cap_raise": [
+     "www.gotquestions.org"
+    ]
+   },
+   "site_owners": 15,
+   "onehop_phase": {
+    "candidates": 37615,
+    "taken": 765,
+    "capped": 36849,
+    "netlocs": 318,
+    "netlocs_at_cap": 15,
+    "batch": "onehop_6_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 19406,
+     "labeled_now": 18054,
+     "seconds": 161.7
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 18482,
+     "status_2xx": 17638,
+     "status_3xx": 695,
+     "status_4xx_5xx": 147,
+     "network_error": 2,
+     "with_body": 17594,
+     "body_gz_bytes": 261919229,
+     "raw_bytes": 1286828671,
+     "reduced": 0,
+     "hosts": 14,
+     "lid_L": 1248,
+     "verified_L": 703,
+     "verified_L_unique_text": 607
+    },
+    "onehop": {
+     "rows": 924,
+     "status_2xx": 462,
+     "status_3xx": 334,
+     "status_4xx_5xx": 68,
+     "network_error": 60,
+     "with_body": 460,
+     "body_gz_bytes": 26832676,
+     "raw_bytes": 127297608,
+     "reduced": 22,
+     "hosts": 10,
+     "lid_L": 7,
+     "verified_L": 7,
+     "verified_L_unique_text": 7,
+     "netlocs": 335
+    },
+    "robots_rows": 467,
+    "file_bytes": 315809792
+   },
+   "stored_pages": 19406,
+   "N_L": 17638,
+   "budget": 1764,
+   "B": {
+    "fetches": 1764,
+    "boundary_rate": 0.0,
+    "V_final": 315,
+    "seconds": 194.8,
+    "digest": "d5b43db0e7f2469b31e7c20f302b68b9d93eda02"
+   },
+   "V_B": 315,
+   "closed_graph": {
+    "extracted": 108334,
+    "removed": 1,
+    "removed_share": 9.230712426385068e-06,
+    "removed_share_not_robots": 9.230712426385068e-06
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 162,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 42.31,
+     "end": "# end rc=0 peak_rss_mb=162 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2243,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 42.14,
+     "end": "# end rc=0 peak_rss_mb=2243 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 1894,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 42.53,
+     "end": "# end rc=0 peak_rss_mb=1894 reason=None"
+    }
+   }
+  },
+  "nah_Latn": {
+   "sampled_sites": 10,
+   "glotcc_hosts": 14,
+   "seeds": 18,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 19929.4,
+    "stats": {
+     "requests": 62235,
+     "robots_blocked": 72360,
+     "errors": 1
+    },
+    "hit_cap": [
+     "fromthepage.lib.utexas.edu",
+     "incubator.m.wikimedia.org",
+     "nah.m.wikipedia.org",
+     "nah.wikipedia.org",
+     "neobabel.org"
+    ],
+    "raised": [
+     "fromthepage.lib.utexas.edu",
+     "incubator.m.wikimedia.org",
+     "nah.m.wikipedia.org",
+     "nah.wikipedia.org",
+     "neobabel.org"
+    ],
+    "hit_cap_raise": [
+     "fromthepage.lib.utexas.edu",
+     "incubator.m.wikimedia.org",
+     "nah.m.wikipedia.org",
+     "nah.wikipedia.org"
+    ]
+   },
+   "site_owners": 10,
+   "onehop_phase": {
+    "candidates": 1316966,
+    "taken": 36652,
+    "capped": 1277936,
+    "netlocs": 7048,
+    "netlocs_at_cap": 1098,
+    "batch": "onehop_8_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 95884,
+     "labeled_now": 41324,
+     "seconds": 909.0
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 62195,
+     "status_2xx": 36139,
+     "status_3xx": 23028,
+     "status_4xx_5xx": 3027,
+     "network_error": 1,
+     "with_body": 36137,
+     "body_gz_bytes": 474945006,
+     "raw_bytes": 2572282911,
+     "reduced": 67,
+     "hosts": 10,
+     "lid_L": 5668,
+     "verified_L": 3341,
+     "verified_L_unique_text": 2442
+    },
+    "onehop": {
+     "rows": 33689,
+     "status_2xx": 5440,
+     "status_3xx": 4596,
+     "status_4xx_5xx": 22469,
+     "network_error": 1184,
+     "with_body": 5187,
+     "body_gz_bytes": 189918426,
+     "raw_bytes": 1039147060,
+     "reduced": 320,
+     "hosts": 18,
+     "lid_L": 12,
+     "verified_L": 11,
+     "verified_L_unique_text": 11,
+     "netlocs": 7213
+    },
+    "robots_rows": 8533,
+    "file_bytes": 848023552
+   },
+   "stored_pages": 95884,
+   "N_L": 36139,
+   "budget": 3614,
+   "B": {
+    "fetches": 3614,
+    "boundary_rate": 0.03099059214167128,
+    "V_final": 360,
+    "seconds": 578.1,
+    "digest": "76c693747bc5764b642a5c626d011ccb099f6e67"
+   },
+   "V_B": 360,
+   "closed_graph": {
+    "extracted": 317991,
+    "removed": 66991,
+    "removed_share": 0.2106694843564755,
+    "removed_share_not_robots": 0.0319820372274687
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 795,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 40.81,
+     "end": "# end rc=0 peak_rss_mb=795 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2927,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 40.15,
+     "end": "# end rc=0 peak_rss_mb=2927 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 2103,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 39.95,
+     "end": "# end rc=0 peak_rss_mb=2103 reason=None"
+    }
+   }
+  },
+  "sma_Latn": {
+   "sampled_sites": 13,
+   "glotcc_hosts": 49,
+   "seeds": 33,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 11427.7,
+    "stats": {
+     "requests": 45977,
+     "robots_blocked": 1902,
+     "errors": 16
+    },
+    "hit_cap": [
+     "sametinget.no",
+     "www.1177.se",
+     "www.dembra.no",
+     "www.socialstyrelsen.se",
+     "www.statsforvalteren.no",
+     "www.udir.no"
+    ],
+    "raised": [
+     "sametinget.no",
+     "www.1177.se",
+     "www.dembra.no",
+     "www.socialstyrelsen.se",
+     "www.statsforvalteren.no",
+     "www.udir.no"
+    ],
+    "hit_cap_raise": [
+     "www.1177.se",
+     "www.socialstyrelsen.se",
+     "www.udir.no"
+    ]
+   },
+   "site_owners": 13,
+   "onehop_phase": {
+    "candidates": 55989,
+    "taken": 8779,
+    "capped": 47069,
+    "netlocs": 3169,
+    "netlocs_at_cap": 113,
+    "batch": "onehop_3_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 55707,
+     "labeled_now": 37931,
+     "seconds": 617.0
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 45977,
+     "status_2xx": 36682,
+     "status_3xx": 1327,
+     "status_4xx_5xx": 7952,
+     "network_error": 16,
+     "with_body": 31615,
+     "body_gz_bytes": 1771508364,
+     "raw_bytes": 8805318753,
+     "reduced": 4443,
+     "hosts": 13,
+     "lid_L": 951,
+     "verified_L": 909,
+     "verified_L_unique_text": 804
+    },
+    "onehop": {
+     "rows": 9730,
+     "status_2xx": 6691,
+     "status_3xx": 2266,
+     "status_4xx_5xx": 464,
+     "network_error": 309,
+     "with_body": 6316,
+     "body_gz_bytes": 192776510,
+     "raw_bytes": 1157060746,
+     "reduced": 376,
+     "hosts": 10,
+     "lid_L": 24,
+     "verified_L": 23,
+     "verified_L_unique_text": 23,
+     "netlocs": 3267
+    },
+    "robots_rows": 4070,
+    "file_bytes": 2058211328
+   },
+   "stored_pages": 55707,
+   "N_L": 36682,
+   "budget": 3669,
+   "B": {
+    "fetches": 3669,
+    "boundary_rate": 0.0005451076587626056,
+    "V_final": 299,
+    "seconds": 270.2,
+    "digest": "9f21f5a295aef6fd8e029ab927c3f6e36a3f08a4"
+   },
+   "V_B": 299,
+   "closed_graph": {
+    "extracted": 160610,
+    "removed": 902,
+    "removed_share": 0.005616088661976216,
+    "removed_share_not_robots": 0.0
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 535,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 44.11,
+     "end": "# end rc=0 peak_rss_mb=535 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 3488,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 43.98,
+     "end": "# end rc=0 peak_rss_mb=3488 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 1955,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 44.12,
+     "end": "# end rc=0 peak_rss_mb=1955 reason=None"
+    }
+   }
+  },
+  "smn_Latn": {
+   "sampled_sites": 17,
+   "glotcc_hosts": 42,
+   "seeds": 37,
+   "host_split": null,
+   "site_phase": {
+    "seconds": 24732.0,
+    "stats": {
+     "requests": 63774,
+     "robots_blocked": 41783,
+     "errors": 226
+    },
+    "hit_cap": [
+     "avi.fi",
+     "siida.fi",
+     "smn.m.wikipedia.org",
+     "smn.wikipedia.org",
+     "www.kela.fi",
+     "www.oulu.fi"
+    ],
+    "raised": [
+     "avi.fi",
+     "siida.fi",
+     "smn.m.wikipedia.org",
+     "smn.wikipedia.org",
+     "www.kela.fi",
+     "www.oulu.fi"
+    ],
+    "hit_cap_raise": [
+     "siida.fi",
+     "smn.m.wikipedia.org",
+     "smn.wikipedia.org",
+     "www.oulu.fi"
+    ]
+   },
+   "site_owners": 17,
+   "onehop_phase": {
+    "candidates": 1335203,
+    "taken": 43492,
+    "capped": 1291609,
+    "netlocs": 9013,
+    "netlocs_at_cap": 1199,
+    "batch": "onehop_8_info.json"
+   },
+   "label_phase": [
+    {
+     "rows": 104856,
+     "labeled_now": 49860,
+     "seconds": 1428.9
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 63765,
+     "status_2xx": 42377,
+     "status_3xx": 12793,
+     "status_4xx_5xx": 8369,
+     "network_error": 226,
+     "with_body": 39275,
+     "body_gz_bytes": 1093478751,
+     "raw_bytes": 7612829511,
+     "reduced": 115,
+     "hosts": 17,
+     "lid_L": 13047,
+     "verified_L": 12449,
+     "verified_L_unique_text": 11599
+    },
+    "onehop": {
+     "rows": 41091,
+     "status_2xx": 11063,
+     "status_3xx": 5596,
+     "status_4xx_5xx": 23349,
+     "network_error": 1083,
+     "with_body": 10585,
+     "body_gz_bytes": 342019190,
+     "raw_bytes": 1906997416,
+     "reduced": 556,
+     "hosts": 16,
+     "lid_L": 86,
+     "verified_L": 76,
+     "verified_L_unique_text": 74,
+     "netlocs": 9099
+    },
+    "robots_rows": 10508,
+    "file_bytes": 1615138816
+   },
+   "stored_pages": 104856,
+   "N_L": 42377,
+   "budget": 4238,
+   "B": {
+    "fetches": 4238,
+    "boundary_rate": 0.006134969325153374,
+    "V_final": 2950,
+    "seconds": 1163.8,
+    "digest": "1f09703a30050970488e4d3d70658f13f58661ab"
+   },
+   "V_B": 2950,
+   "closed_graph": {
+    "extracted": 571987,
+    "removed": 117305,
+    "removed_share": 0.20508333231349662,
+    "removed_share_not_robots": 0.04693638142125608
+   },
+   "watchdog": {
+    "site": {
+     "peak_rss_mb": 613,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 41.82,
+     "end": "# end rc=0 peak_rss_mb=613 reason=None"
+    },
+    "label": {
+     "peak_rss_mb": 2791,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 40.86,
+     "end": "# end rc=0 peak_rss_mb=2791 reason=None"
+    },
+    "replay": {
+     "peak_rss_mb": 2086,
+     "max_swap_mb": 0,
+     "min_free_disk_gb": 40.39,
+     "end": "# end rc=0 peak_rss_mb=2086 reason=None"
+    }
+   }
+  }
+ }
+}

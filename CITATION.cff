@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "wsdm2027-s1models-lrl-crawling: code and results of the study 'Decision Models in Web Crawling: A Case Study on Low-Resource Languages'"
+authors:
+  - family-names: "Dinzinger"
+    given-names: "Michael"
+    affiliation: "University of Passau"
+    email: "michael.dinzinger@uni-passau.de"
+contact:
+  - family-names: "Dinzinger"
+    given-names: "Michael"
+    affiliation: "University of Passau"
+    email: "michael.dinzinger@uni-passau.de"
+license: MIT
+repository-code: "https://github.com/AAIRE-Agents-AI-and-Retrieval/wsdm2027-s1models-lrl-crawling"
+keywords:
+  - web crawling
+  - focused crawling
+  - low-resource languages
+  - decision models
+preferred-citation:
+  type: article
+  title: "Decision Models in Web Crawling: A Case Study on Low-Resource Languages"
+  authors:
+    - family-names: "Dinzinger"
+      given-names: "Michael"
+      affiliation: "University of Passau"
+  status: submitted
+  notes: "Under review."
+  year: 2027
+references:
+  - type: dataset
+    title: "GlotCrawl-60"
+    authors:
+      - family-names: "Dinzinger"
+        given-names: "Michael"
+        affiliation: "University of Passau"
+    url: "https://huggingface.co/datasets/anonymousaccount/GlotCrawl-60"
+    notes: "Gated dataset. Access needs the form and the research-only data licence (LICENSE-data v1.0)."
+    year: 2027

@@ -1,0 +1,1556 @@
+{
+ "labels": [
+  "ast_Latn",
+  "bew_Latn",
+  "ceb_Latn",
+  "cos_Latn",
+  "dsb_Latn",
+  "hsb_Latn",
+  "lld_Latn",
+  "ltg_Latn",
+  "pfl_Latn",
+  "rmn_Latn"
+ ],
+ "per_label": {
+  "ast_Latn": {
+   "d26b": true,
+   "N_L": 76762,
+   "l_pages": 44160,
+   "pairs_before_rule": 45961,
+   "pairs_kept": 34767,
+   "positives": 1299,
+   "negatives": 33468,
+   "pos_share": 0.0374,
+   "drop_store": 7735,
+   "drop_not_train": 3459,
+   "sites_with_positives": 5,
+   "rule_after_store": false,
+   "top_neg_class": "spa_Latn",
+   "top_neg_share": 0.8581,
+   "V": {
+    "B": 6345,
+    "ORACLE": 7100,
+    "ZS": 6768,
+    "ZSL": 7040,
+    "JEV": 6964,
+    "PL": 6498
+   },
+   "PL_B": 1.0241134751773049,
+   "PL_ZS": 0.9601063829787234,
+   "PL_ZSL": 0.9230113636363636,
+   "PL_ORACLE": 0.9152112676056338,
+   "ZS_B": 1.0666666666666667
+  },
+  "bew_Latn": {
+   "d26b": true,
+   "N_L": 25846,
+   "l_pages": 4180,
+   "pairs_before_rule": 149659,
+   "pairs_kept": 142082,
+   "positives": 2069,
+   "negatives": 140013,
+   "pos_share": 0.0146,
+   "drop_store": 2861,
+   "drop_not_train": 4716,
+   "sites_with_positives": 20,
+   "rule_after_store": true,
+   "top_neg_class": "ind_Latn",
+   "top_neg_share": 0.8149,
+   "V": {
+    "B": 238,
+    "ORACLE": 409,
+    "ZS": 441,
+    "ZSL": 408,
+    "JEV": 472,
+    "PL": 278
+   },
+   "PL_B": 1.1680672268907564,
+   "PL_ZS": 0.6303854875283447,
+   "PL_ZSL": 0.6813725490196079,
+   "PL_ORACLE": 0.6797066014669927,
+   "ZS_B": 1.8529411764705883
+  },
+  "ceb_Latn": {
+   "d26b": true,
+   "N_L": 47185,
+   "l_pages": 12646,
+   "pairs_before_rule": 235151,
+   "pairs_kept": 207304,
+   "positives": 2150,
+   "negatives": 205154,
+   "pos_share": 0.0104,
+   "drop_store": 0,
+   "drop_not_train": 27847,
+   "sites_with_positives": 22,
+   "rule_after_store": true,
+   "top_neg_class": "eng_Latn",
+   "top_neg_share": 0.1747,
+   "V": {
+    "B": 3499,
+    "ORACLE": 4693,
+    "ZS": 3903,
+    "ZSL": 4633,
+    "JEV": 4671,
+    "PL": 4660
+   },
+   "PL_B": 1.331809088310946,
+   "PL_ZS": 1.193953369203177,
+   "PL_ZSL": 1.0058277573926182,
+   "PL_ORACLE": 0.9929682505859792,
+   "ZS_B": 1.1154615604458418
+  },
+  "cos_Latn": {
+   "d26b": true,
+   "N_L": 52200,
+   "l_pages": 10651,
+   "pairs_before_rule": 219176,
+   "pairs_kept": 147961,
+   "positives": 1652,
+   "negatives": 146309,
+   "pos_share": 0.0112,
+   "drop_store": 6575,
+   "drop_not_train": 64640,
+   "sites_with_positives": 25,
+   "rule_after_store": true,
+   "top_neg_class": "eng_Latn",
+   "top_neg_share": 0.2744,
+   "V": {
+    "B": 1357,
+    "ORACLE": 4781,
+    "ZS": 2615,
+    "ZSL": 2905,
+    "JEV": 3507,
+    "PL": 2625
+   },
+   "PL_B": 1.9344141488577744,
+   "PL_ZS": 1.0038240917782026,
+   "PL_ZSL": 0.9036144578313253,
+   "PL_ORACLE": 0.5490483162518301,
+   "ZS_B": 1.927044952100221
+  },
+  "dsb_Latn": {
+   "d26b": true,
+   "N_L": 57644,
+   "l_pages": 17949,
+   "pairs_before_rule": 11406,
+   "pairs_kept": 2051,
+   "positives": 595,
+   "negatives": 1456,
+   "pos_share": 0.2901,
+   "drop_store": 9355,
+   "drop_not_train": 0,
+   "sites_with_positives": 1,
+   "rule_after_store": false,
+   "top_neg_class": "eng_Latn",
+   "top_neg_share": 0.4725,
+   "V": {
+    "B": 2515,
+    "ORACLE": 5356,
+    "ZS": 3679,
+    "ZSL": 4305,
+    "JEV": 4055,
+    "PL": 2621
+   },
+   "PL_B": 1.0421471172962227,
+   "PL_ZS": 0.71242185376461,
+   "PL_ZSL": 0.6088269454123113,
+   "PL_ORACLE": 0.48935772964899177,
+   "ZS_B": 1.4628230616302187
+  },
+  "hsb_Latn": {
+   "d26b": true,
+   "N_L": 56619,
+   "l_pages": 26420,
+   "pairs_before_rule": 42699,
+   "pairs_kept": 20348,
+   "positives": 5040,
+   "negatives": 15308,
+   "pos_share": 0.2477,
+   "drop_store": 22351,
+   "drop_not_train": 0,
+   "sites_with_positives": 5,
+   "rule_after_store": false,
+   "top_neg_class": "deu_Latn",
+   "top_neg_share": 0.7014,
+   "V": {
+    "B": 2653,
+    "ORACLE": 5522,
+    "ZS": 3612,
+    "ZSL": 4093,
+    "JEV": 5328,
+    "PL": 4900
+   },
+   "PL_B": 1.8469656992084433,
+   "PL_ZS": 1.3565891472868217,
+   "PL_ZSL": 1.1971658929880284,
+   "PL_ORACLE": 0.8873596522998913,
+   "ZS_B": 1.3614775725593669
+  },
+  "lld_Latn": {
+   "d26b": true,
+   "N_L": 57786,
+   "l_pages": 6379,
+   "pairs_before_rule": 32979,
+   "pairs_kept": 24062,
+   "positives": 1565,
+   "negatives": 22497,
+   "pos_share": 0.065,
+   "drop_store": 8686,
+   "drop_not_train": 231,
+   "sites_with_positives": 7,
+   "rule_after_store": false,
+   "top_neg_class": "deu_Latn",
+   "top_neg_share": 0.4584,
+   "V": {
+    "B": 521,
+    "ORACLE": 668,
+    "ZS": 758,
+    "ZSL": 723,
+    "JEV": 1078,
+    "PL": 917
+   },
+   "PL_B": 1.7600767754318618,
+   "PL_ZS": 1.2097625329815302,
+   "PL_ZSL": 1.268326417704011,
+   "PL_ORACLE": 1.372754491017964,
+   "ZS_B": 1.45489443378119
+  },
+  "ltg_Latn": {
+   "d26b": true,
+   "N_L": 26463,
+   "l_pages": 2826,
+   "pairs_before_rule": 22526,
+   "pairs_kept": 20685,
+   "positives": 685,
+   "negatives": 20000,
+   "pos_share": 0.0331,
+   "drop_store": 1841,
+   "drop_not_train": 0,
+   "sites_with_positives": 7,
+   "rule_after_store": false,
+   "top_neg_class": "lvs_Latn",
+   "top_neg_share": 0.7687,
+   "V": {
+    "B": 960,
+    "ORACLE": 2320,
+    "ZS": 1328,
+    "ZSL": 1390,
+    "JEV": 2168,
+    "PL": 703
+   },
+   "PL_B": 0.7322916666666667,
+   "PL_ZS": 0.5293674698795181,
+   "PL_ZSL": 0.5057553956834533,
+   "PL_ORACLE": 0.30301724137931035,
+   "ZS_B": 1.3833333333333333
+  },
+  "pfl_Latn": {
+   "d26b": true,
+   "N_L": 65613,
+   "l_pages": 11683,
+   "pairs_before_rule": 34662,
+   "pairs_kept": 34596,
+   "positives": 1182,
+   "negatives": 33414,
+   "pos_share": 0.0342,
+   "drop_store": 8,
+   "drop_not_train": 58,
+   "sites_with_positives": 10,
+   "rule_after_store": true,
+   "top_neg_class": "deu_Latn",
+   "top_neg_share": 0.9475,
+   "V": {
+    "B": 1790,
+    "ORACLE": 5466,
+    "ZS": 3377,
+    "ZSL": 3642,
+    "JEV": 3246,
+    "PL": 30
+   },
+   "PL_B": 0.01675977653631285,
+   "PL_ZS": 0.008883624518803672,
+   "PL_ZSL": 0.008237232289950576,
+   "PL_ORACLE": 0.005488474204171241,
+   "ZS_B": 1.8865921787709496
+  },
+  "rmn_Latn": {
+   "d26b": false,
+   "N_L": 22012,
+   "l_pages": 80,
+   "pairs_before_rule": 62305,
+   "pairs_kept": 21787,
+   "positives": 660,
+   "negatives": 21127,
+   "pos_share": 0.0303,
+   "drop_store": 31809,
+   "drop_not_train": 8709,
+   "sites_with_positives": 7,
+   "rule_after_store": false,
+   "top_neg_class": "swe_Latn",
+   "top_neg_share": 0.4748,
+   "V": {
+    "B": 66,
+    "ORACLE": 66,
+    "ZS": 66,
+    "ZSL": 66,
+    "JEV": 68,
+    "PL": 68
+   },
+   "PL_B": 1.0303030303030303,
+   "PL_ZS": 1.0303030303030303,
+   "PL_ZSL": 1.0303030303030303,
+   "PL_ORACLE": 1.0303030303030303,
+   "ZS_B": 1.0
+  }
+ },
+ "correlations": {
+  "all10": {
+   "PL_B~positives": 0.661,
+   "PL_ZS~positives": 0.515,
+   "PL_B~pairs_kept": 0.212,
+   "PL_ZS~pairs_kept": -0.006,
+   "PL_B~pos_share": -0.115,
+   "PL_ZS~pos_share": 0.091,
+   "PL_B~sites_with_positives": 0.252,
+   "PL_ZS~sites_with_positives": -0.098,
+   "n": 10
+  },
+  "D26-B": {
+   "PL_B~positives": 0.7,
+   "PL_ZS~positives": 0.667,
+   "PL_B~pairs_kept": 0.217,
+   "PL_ZS~pairs_kept": 0.033,
+   "PL_B~pos_share": -0.1,
+   "PL_ZS~pos_share": 0.167,
+   "PL_B~sites_with_positives": 0.286,
+   "PL_ZS~sites_with_positives": -0.067,
+   "n": 9
+  }
+ },
+ "own_data": {
+  "bre_Latn": {
+   "n_pos_all": 33796,
+   "hosts_pos_all": 125,
+   "ap_all": 0.879,
+   "zs_ap": 0.857,
+   "own_beats_zs_at_all": true
+  },
+  "chv_Cyrl": {
+   "n_pos_all": 3228,
+   "hosts_pos_all": 17,
+   "ap_all": 0.785,
+   "zs_ap": 0.79,
+   "own_beats_zs_at_all": false
+  },
+  "ike_Cans": {
+   "n_pos_all": 9796,
+   "hosts_pos_all": 42,
+   "ap_all": 0.924,
+   "zs_ap": 0.894,
+   "own_beats_zs_at_all": true
+  },
+  "kbd_Cyrl": {
+   "n_pos_all": 1668,
+   "hosts_pos_all": 2,
+   "ap_all": 0.031,
+   "zs_ap": 0.302,
+   "own_beats_zs_at_all": false
+  },
+  "lug_Latn": {
+   "n_pos_all": 4435,
+   "hosts_pos_all": 6,
+   "ap_all": 0.386,
+   "zs_ap": 0.714,
+   "own_beats_zs_at_all": false
+  },
+  "sma_Latn": {
+   "n_pos_all": 1328,
+   "hosts_pos_all": 10,
+   "ap_all": 0.495,
+   "zs_ap": 0.51,
+   "own_beats_zs_at_all": false
+  }
+ },
+ "notes": [],
+ "sensitivity": {
+  "median_PL_B_D26B": 1.1680672268907564,
+  "median_PL_B_D26B_without_pfl": 1.2499381576008513,
+  "median_ZS_B_D26B": 1.45489443378119,
+  "median_ZS_B_D26B_without_pfl": 1.4191138835572616,
+  "median_PL_ZS_D26B": 0.9601063829787234,
+  "median_PL_ZS_D26B_without_pfl": 0.9819652373784631,
+  "PL_ZS_wins_ties_losses_D26B": [
+   4,
+   0,
+   5
+  ]
+ },
+ "train_vs_test": {
+  "ast_Latn": {
+   "pairs": 42330,
+   "positives": 6174,
+   "negatives": 36156,
+   "pos_share": 0.1459,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0,
+   "sites_with_pos": 10,
+   "top_site_pos_share": 0.5382,
+   "eff_sites_pos": 3.05,
+   "empty_anchor_pos": 0.1118,
+   "empty_anchor_neg": 0.1574,
+   "pair_files": 23,
+   "test_oracle_top_host": "ast.wikipedia.org",
+   "test_oracle_top_host_share_of_V": 0.7069,
+   "test_oracle_top_host_is_wiki": true
+  },
+  "bew_Latn": {
+   "pairs": 144943,
+   "positives": 2095,
+   "negatives": 142848,
+   "pos_share": 0.0145,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0,
+   "sites_with_pos": 22,
+   "top_site_pos_share": 0.6363,
+   "eff_sites_pos": 2.27,
+   "empty_anchor_pos": 0.0048,
+   "empty_anchor_neg": 0.1162,
+   "pair_files": 51,
+   "test_oracle_top_host": "arifien.com",
+   "test_oracle_top_host_share_of_V": 0.8517,
+   "test_oracle_top_host_is_wiki": false
+  },
+  "ceb_Latn": {
+   "pairs": 207304,
+   "positives": 2150,
+   "negatives": 205154,
+   "pos_share": 0.0104,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0,
+   "sites_with_pos": 22,
+   "top_site_pos_share": 0.3386,
+   "eff_sites_pos": 6.46,
+   "empty_anchor_pos": 0.0172,
+   "empty_anchor_neg": 0.0594,
+   "pair_files": 61,
+   "test_oracle_top_host": "ceb.eferrit.com",
+   "test_oracle_top_host_share_of_V": 0.9572,
+   "test_oracle_top_host_is_wiki": false
+  },
+  "cos_Latn": {
+   "pairs": 153653,
+   "positives": 1725,
+   "negatives": 151928,
+   "pos_share": 0.0112,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0,
+   "sites_with_pos": 27,
+   "top_site_pos_share": 0.2139,
+   "eff_sites_pos": 7.96,
+   "empty_anchor_pos": 0.0655,
+   "empty_anchor_neg": 0.0781,
+   "pair_files": 48,
+   "test_oracle_top_host": "co.wikipedia.org",
+   "test_oracle_top_host_share_of_V": 0.8077,
+   "test_oracle_top_host_is_wiki": true
+  },
+  "dsb_Latn": {
+   "pairs": 10636,
+   "positives": 3676,
+   "negatives": 6960,
+   "pos_share": 0.3456,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0,
+   "sites_with_pos": 10,
+   "top_site_pos_share": 0.5966,
+   "eff_sites_pos": 2.42,
+   "empty_anchor_pos": 0.0571,
+   "empty_anchor_neg": 0.0819,
+   "pair_files": 13,
+   "test_oracle_top_host": "dsb.wikipedia.org",
+   "test_oracle_top_host_share_of_V": 0.8486,
+   "test_oracle_top_host_is_wiki": true
+  },
+  "hsb_Latn": {
+   "pairs": 42699,
+   "positives": 15003,
+   "negatives": 27696,
+   "pos_share": 0.3514,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0297,
+   "sites_with_pos": 10,
+   "top_site_pos_share": 0.2577,
+   "eff_sites_pos": 5.48,
+   "empty_anchor_pos": 0.0529,
+   "empty_anchor_neg": 0.0536,
+   "pair_files": 11,
+   "test_oracle_top_host": "serbske-nowiny.de",
+   "test_oracle_top_host_share_of_V": 0.715,
+   "test_oracle_top_host_is_wiki": false
+  },
+  "lld_Latn": {
+   "pairs": 31975,
+   "positives": 2619,
+   "negatives": 29356,
+   "pos_share": 0.0819,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0,
+   "sites_with_pos": 10,
+   "top_site_pos_share": 0.4887,
+   "eff_sites_pos": 3.05,
+   "empty_anchor_pos": 0.2669,
+   "empty_anchor_neg": 0.0562,
+   "pair_files": 11,
+   "test_oracle_top_host": "chemun.urtijei.bz.it",
+   "test_oracle_top_host_share_of_V": 0.6651,
+   "test_oracle_top_host_is_wiki": false
+  },
+  "ltg_Latn": {
+   "pairs": 22526,
+   "positives": 1226,
+   "negatives": 21300,
+   "pos_share": 0.0544,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0433,
+   "sites_with_pos": 10,
+   "top_site_pos_share": 0.4568,
+   "eff_sites_pos": 2.66,
+   "empty_anchor_pos": 0.1126,
+   "empty_anchor_neg": 0.0421,
+   "pair_files": 15,
+   "test_oracle_top_host": "lgsc.lv",
+   "test_oracle_top_host_share_of_V": 0.7049,
+   "test_oracle_top_host_is_wiki": false
+  },
+  "pfl_Latn": {
+   "pairs": 34604,
+   "positives": 1190,
+   "negatives": 33414,
+   "pos_share": 0.0344,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0,
+   "sites_with_pos": 11,
+   "top_site_pos_share": 0.5479,
+   "eff_sites_pos": 2.63,
+   "empty_anchor_pos": 0.0034,
+   "empty_anchor_neg": 0.0384,
+   "pair_files": 22,
+   "test_oracle_top_host": "pfl.wikipedia.org",
+   "test_oracle_top_host_share_of_V": 0.755,
+   "test_oracle_top_host_is_wiki": true
+  },
+  "rmn_Latn": {
+   "pairs": 53596,
+   "positives": 1042,
+   "negatives": 52554,
+   "pos_share": 0.0194,
+   "in_site_share": 1.0,
+   "wiki_share": 0.0,
+   "sites_with_pos": 9,
+   "top_site_pos_share": 0.3944,
+   "eff_sites_pos": 3.81,
+   "empty_anchor_pos": 0.2985,
+   "empty_anchor_neg": 0.0322,
+   "pair_files": 15,
+   "test_oracle_top_host": "socialstyrelsen.se",
+   "test_oracle_top_host_share_of_V": 0.1143,
+   "test_oracle_top_host_is_wiki": false
+  }
+ },
+ "traces": {
+  "ast_Latn": {
+   "B": {
+    "lid_L_share": "0.9667",
+    "top_other_lid": "spa_Latn",
+    "top_other_lid_share": "0.0203",
+    "top_host": "ast.wikipedia.org",
+    "top_host_share": "0.9122",
+    "top_host_verified": "6470",
+    "V_at": [
+     "605",
+     "1410",
+     "2986",
+     "6345"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "0.9993",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0005",
+    "top_host": "ast.wikipedia.org",
+    "top_host_share": "0.7046",
+    "top_host_verified": "5408",
+    "V_at": [
+     "645",
+     "1546",
+     "3290",
+     "7100"
+    ],
+    "fetched_auc": ""
+   },
+   "ZS": {
+    "lid_L_share": "0.9826",
+    "top_other_lid": "spa_Latn",
+    "top_other_lid_share": "0.0079",
+    "top_host": "ast.wikipedia.org",
+    "top_host_share": "0.8287",
+    "top_host_verified": "6065",
+    "V_at": [
+     "578",
+     "1564",
+     "3300",
+     "6768"
+    ],
+    "fetched_auc": "0.5199"
+   },
+   "ZSL": {
+    "lid_L_share": "0.9905",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0034",
+    "top_host": "ast.wikipedia.org",
+    "top_host_share": "0.929",
+    "top_host_verified": "6941",
+    "V_at": [
+     "603",
+     "1657",
+     "3468",
+     "7040"
+    ],
+    "fetched_auc": "0.7952"
+   },
+   "JEV": {
+    "lid_L_share": "0.9885",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0062",
+    "top_host": "ast.wikipedia.org",
+    "top_host_share": "0.6483",
+    "top_host_verified": "4865",
+    "V_at": [
+     "652",
+     "1661",
+     "3430",
+     "6964"
+    ],
+    "fetched_auc": "0.741"
+   },
+   "PL": {
+    "lid_L_share": "0.9666",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0281",
+    "top_host": "ast.wikipedia.org",
+    "top_host_share": "0.9424",
+    "top_host_verified": "6595",
+    "V_at": [
+     "663",
+     "1673",
+     "3347",
+     "6498"
+    ],
+    "fetched_auc": "0.5826"
+   }
+  },
+  "bew_Latn": {
+   "B": {
+    "lid_L_share": "0.124",
+    "top_other_lid": "ind_Latn",
+    "top_other_lid_share": "0.8392",
+    "top_host": "jeparaonline.org",
+    "top_host_share": "0.4224",
+    "top_host_verified": "15",
+    "V_at": [
+     "36",
+     "91",
+     "97",
+     "238"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "0.9321",
+    "top_other_lid": "ind_Latn",
+    "top_other_lid_share": "0.0664",
+    "top_host": "arifien.com",
+    "top_host_share": "0.8043",
+    "top_host_verified": "2010",
+    "V_at": [
+     "219",
+     "350",
+     "365",
+     "409"
+    ],
+    "fetched_auc": "1.0"
+   },
+   "ZS": {
+    "lid_L_share": "0.3897",
+    "top_other_lid": "ind_Latn",
+    "top_other_lid_share": "0.5513",
+    "top_host": "arifien.com",
+    "top_host_share": "0.4387",
+    "top_host_verified": "490",
+    "V_at": [
+     "84",
+     "227",
+     "351",
+     "441"
+    ],
+    "fetched_auc": "0.6124"
+   },
+   "ZSL": {
+    "lid_L_share": "0.4164",
+    "top_other_lid": "ind_Latn",
+    "top_other_lid_share": "0.5292",
+    "top_host": "arifien.com",
+    "top_host_share": "0.5308",
+    "top_host_verified": "550",
+    "V_at": [
+     "84",
+     "219",
+     "353",
+     "408"
+    ],
+    "fetched_auc": "0.7721"
+   },
+   "JEV": {
+    "lid_L_share": "0.515",
+    "top_other_lid": "ind_Latn",
+    "top_other_lid_share": "0.3804",
+    "top_host": "arifien.com",
+    "top_host_share": "0.3269",
+    "top_host_verified": "414",
+    "V_at": [
+     "67",
+     "179",
+     "275",
+     "472"
+    ],
+    "fetched_auc": "0.7273"
+   },
+   "PL": {
+    "lid_L_share": "0.2429",
+    "top_other_lid": "ind_Latn",
+    "top_other_lid_share": "0.683",
+    "top_host": "lolobua.blogspot.com",
+    "top_host_share": "0.3083",
+    "top_host_verified": "183",
+    "V_at": [
+     "41",
+     "76",
+     "162",
+     "278"
+    ],
+    "fetched_auc": "0.6077"
+   }
+  },
+  "ceb_Latn": {
+   "B": {
+    "lid_L_share": "0.8055",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.1662",
+    "top_host": "ceb.eferrit.com",
+    "top_host_share": "0.687",
+    "top_host_verified": "3204",
+    "V_at": [
+     "304",
+     "380",
+     "1156",
+     "3499"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "0.9987",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0013",
+    "top_host": "ceb.eferrit.com",
+    "top_host_share": "0.9523",
+    "top_host_verified": "4494",
+    "V_at": [
+     "446",
+     "1154",
+     "2334",
+     "4693"
+    ],
+    "fetched_auc": ""
+   },
+   "ZS": {
+    "lid_L_share": "0.8735",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0467",
+    "top_host": "ceb.eferrit.com",
+    "top_host_share": "0.7722",
+    "top_host_verified": "3609",
+    "V_at": [
+     "407",
+     "1071",
+     "2141",
+     "3903"
+    ],
+    "fetched_auc": "0.7909"
+   },
+   "ZSL": {
+    "lid_L_share": "0.9961",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0032",
+    "top_host": "ceb.eferrit.com",
+    "top_host_share": "0.9714",
+    "top_host_verified": "4566",
+    "V_at": [
+     "407",
+     "1106",
+     "2282",
+     "4633"
+    ],
+    "fetched_auc": "0.8332"
+   },
+   "JEV": {
+    "lid_L_share": "0.9977",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0017",
+    "top_host": "ceb.eferrit.com",
+    "top_host_share": "0.9773",
+    "top_host_verified": "4590",
+    "V_at": [
+     "448",
+     "1154",
+     "2325",
+     "4671"
+    ],
+    "fetched_auc": "0.622"
+   },
+   "PL": {
+    "lid_L_share": "0.9985",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0013",
+    "top_host": "ceb.eferrit.com",
+    "top_host_share": "0.9843",
+    "top_host_verified": "4621",
+    "V_at": [
+     "445",
+     "1146",
+     "2316",
+     "4660"
+    ],
+    "fetched_auc": "0.4857"
+   }
+  },
+  "cos_Latn": {
+   "B": {
+    "lid_L_share": "0.5482",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0845",
+    "top_host": "co.wikipedia.org",
+    "top_host_share": "0.7316",
+    "top_host_verified": "1441",
+    "V_at": [
+     "232",
+     "340",
+     "714",
+     "1357"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "0.9981",
+    "top_other_lid": "eng_Latn",
+    "top_other_lid_share": "0.0019",
+    "top_host": "co.wikipedia.org",
+    "top_host_share": "0.8029",
+    "top_host_verified": "4191",
+    "V_at": [
+     "481",
+     "1236",
+     "2503",
+     "4781"
+    ],
+    "fetched_auc": ""
+   },
+   "ZS": {
+    "lid_L_share": "0.9287",
+    "top_other_lid": "scn_Latn",
+    "top_other_lid_share": "0.0366",
+    "top_host": "co.wikipedia.org",
+    "top_host_share": "0.6812",
+    "top_host_verified": "1836",
+    "V_at": [
+     "346",
+     "771",
+     "1428",
+     "2615"
+    ],
+    "fetched_auc": "0.6491"
+   },
+   "ZSL": {
+    "lid_L_share": "0.8821",
+    "top_other_lid": "scn_Latn",
+    "top_other_lid_share": "0.0248",
+    "top_host": "co.wikipedia.org",
+    "top_host_share": "0.6019",
+    "top_host_verified": "1904",
+    "V_at": [
+     "349",
+     "863",
+     "1619",
+     "2905"
+    ],
+    "fetched_auc": "0.6869"
+   },
+   "JEV": {
+    "lid_L_share": "0.9682",
+    "top_other_lid": "scn_Latn",
+    "top_other_lid_share": "0.0202",
+    "top_host": "co.wikipedia.org",
+    "top_host_share": "0.517",
+    "top_host_verified": "1945",
+    "V_at": [
+     "270",
+     "764",
+     "1641",
+     "3507"
+    ],
+    "fetched_auc": "0.6525"
+   },
+   "PL": {
+    "lid_L_share": "0.9173",
+    "top_other_lid": "ita_Latn",
+    "top_other_lid_share": "0.0296",
+    "top_host": "co.wikipedia.org",
+    "top_host_share": "0.7785",
+    "top_host_verified": "1941",
+    "V_at": [
+     "323",
+     "831",
+     "1485",
+     "2625"
+    ],
+    "fetched_auc": "0.568"
+   }
+  },
+  "dsb_Latn": {
+   "B": {
+    "lid_L_share": "0.6317",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.2662",
+    "top_host": "dsb.wikipedia.org",
+    "top_host_share": "0.6564",
+    "top_host_verified": "2388",
+    "V_at": [
+     "185",
+     "768",
+     "1401",
+     "2515"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "1.0",
+    "top_other_lid": "",
+    "top_other_lid_share": "",
+    "top_host": "dsb.wikipedia.org",
+    "top_host_share": "0.847",
+    "top_host_verified": "4883",
+    "V_at": [
+     "538",
+     "1373",
+     "2757",
+     "5356"
+    ],
+    "fetched_auc": ""
+   },
+   "ZS": {
+    "lid_L_share": "0.8493",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.1092",
+    "top_host": "dsb.wikipedia.org",
+    "top_host_share": "0.7804",
+    "top_host_verified": "3400",
+    "V_at": [
+     "295",
+     "940",
+     "1785",
+     "3679"
+    ],
+    "fetched_auc": "0.4477"
+   },
+   "ZSL": {
+    "lid_L_share": "0.9436",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.0293",
+    "top_host": "dsb.wikipedia.org",
+    "top_host_share": "0.8413",
+    "top_host_verified": "3967",
+    "V_at": [
+     "287",
+     "1004",
+     "2153",
+     "4305"
+    ],
+    "fetched_auc": "0.5211"
+   },
+   "JEV": {
+    "lid_L_share": "0.9268",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.0332",
+    "top_host": "dsb.wikipedia.org",
+    "top_host_share": "0.731",
+    "top_host_verified": "3566",
+    "V_at": [
+     "427",
+     "1049",
+     "2107",
+     "4055"
+    ],
+    "fetched_auc": "0.5705"
+   },
+   "PL": {
+    "lid_L_share": "0.5759",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.4044",
+    "top_host": "dsb.wikipedia.org",
+    "top_host_share": "0.9757",
+    "top_host_verified": "2988",
+    "V_at": [
+     "287",
+     "600",
+     "1158",
+     "2621"
+    ],
+    "fetched_auc": "0.4397"
+   }
+  },
+  "hsb_Latn": {
+   "B": {
+    "lid_L_share": "0.8327",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.0939",
+    "top_host": "serbske-nowiny.de",
+    "top_host_share": "0.4347",
+    "top_host_verified": "2214",
+    "V_at": [
+     "271",
+     "870",
+     "1465",
+     "2653"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "1.0",
+    "top_other_lid": "",
+    "top_other_lid_share": "",
+    "top_host": "serbske-nowiny.de",
+    "top_host_share": "0.7134",
+    "top_host_verified": "4039",
+    "V_at": [
+     "512",
+     "1335",
+     "2733",
+     "5522"
+    ],
+    "fetched_auc": ""
+   },
+   "ZS": {
+    "lid_L_share": "0.8851",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.0742",
+    "top_host": "serbske-nowiny.de",
+    "top_host_share": "0.4069",
+    "top_host_verified": "2266",
+    "V_at": [
+     "416",
+     "1115",
+     "2239",
+     "3612"
+    ],
+    "fetched_auc": "0.6779"
+   },
+   "ZSL": {
+    "lid_L_share": "0.9199",
+    "top_other_lid": "dsb_Latn",
+    "top_other_lid_share": "0.0461",
+    "top_host": "serbske-nowiny.de",
+    "top_host_share": "0.4942",
+    "top_host_verified": "2757",
+    "V_at": [
+     "413",
+     "1232",
+     "2507",
+     "4093"
+    ],
+    "fetched_auc": "0.8017"
+   },
+   "JEV": {
+    "lid_L_share": "0.9795",
+    "top_other_lid": "dsb_Latn",
+    "top_other_lid_share": "0.0181",
+    "top_host": "serbske-nowiny.de",
+    "top_host_share": "0.8665",
+    "top_host_verified": "4874",
+    "V_at": [
+     "542",
+     "1375",
+     "2698",
+     "5328"
+    ],
+    "fetched_auc": "0.8441"
+   },
+   "PL": {
+    "lid_L_share": "0.956",
+    "top_other_lid": "dsb_Latn",
+    "top_other_lid_share": "0.0307",
+    "top_host": "serbske-nowiny.de",
+    "top_host_share": "0.8137",
+    "top_host_verified": "4566",
+    "V_at": [
+     "459",
+     "1178",
+     "2496",
+     "4900"
+    ],
+    "fetched_auc": "0.7578"
+   }
+  },
+  "lld_Latn": {
+   "B": {
+    "lid_L_share": "0.3112",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.3049",
+    "top_host": "comune.santacristina.bz.it",
+    "top_host_share": "0.4271",
+    "top_host_verified": "144",
+    "V_at": [
+     "125",
+     "160",
+     "506",
+     "521"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "0.7119",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.1422",
+    "top_host": "chemun.urtijei.bz.it",
+    "top_host_share": "0.7501",
+    "top_host_verified": "2391",
+    "V_at": [
+     "389",
+     "447",
+     "561",
+     "668"
+    ],
+    "fetched_auc": "1.0"
+   },
+   "ZS": {
+    "lid_L_share": "0.3733",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.3355",
+    "top_host": "chemun.urtijei.bz.it",
+    "top_host_share": "0.4703",
+    "top_host_verified": "792",
+    "V_at": [
+     "237",
+     "318",
+     "519",
+     "758"
+    ],
+    "fetched_auc": "0.8557"
+   },
+   "ZSL": {
+    "lid_L_share": "0.4784",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.2565",
+    "top_host": "chemun.urtijei.bz.it",
+    "top_host_share": "0.4942",
+    "top_host_verified": "1188",
+    "V_at": [
+     "234",
+     "338",
+     "544",
+     "723"
+    ],
+    "fetched_auc": "0.8556"
+   },
+   "JEV": {
+    "lid_L_share": "0.7207",
+    "top_other_lid": "fur_Latn",
+    "top_other_lid_share": "0.146",
+    "top_host": "comune.santacristina.bz.it",
+    "top_host_share": "0.5487",
+    "top_host_verified": "253",
+    "V_at": [
+     "204",
+     "238",
+     "312",
+     "1078"
+    ],
+    "fetched_auc": "0.5826"
+   },
+   "PL": {
+    "lid_L_share": "0.6349",
+    "top_other_lid": "ita_Latn",
+    "top_other_lid_share": "0.1442",
+    "top_host": "comune.santacristina.bz.it",
+    "top_host_share": "0.3208",
+    "top_host_verified": "154",
+    "V_at": [
+     "188",
+     "272",
+     "332",
+     "917"
+    ],
+    "fetched_auc": "0.5756"
+   }
+  },
+  "ltg_Latn": {
+   "B": {
+    "lid_L_share": "0.4791",
+    "top_other_lid": "lvs_Latn",
+    "top_other_lid_share": "0.4066",
+    "top_host": "newfuels.eu",
+    "top_host_share": "0.2422",
+    "top_host_verified": "191",
+    "V_at": [
+     "146",
+     "314",
+     "514",
+     "960"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "0.9798",
+    "top_other_lid": "lvs_Latn",
+    "top_other_lid_share": "0.0195",
+    "top_host": "lgsc.lv",
+    "top_host_share": "0.6845",
+    "top_host_verified": "1808",
+    "V_at": [
+     "248",
+     "630",
+     "1275",
+     "2320"
+    ],
+    "fetched_auc": "1.0"
+   },
+   "ZS": {
+    "lid_L_share": "0.7131",
+    "top_other_lid": "lvs_Latn",
+    "top_other_lid_share": "0.1279",
+    "top_host": "lgsc.lv",
+    "top_host_share": "0.6226",
+    "top_host_verified": "1032",
+    "V_at": [
+     "246",
+     "545",
+     "990",
+     "1328"
+    ],
+    "fetched_auc": "0.8605"
+   },
+   "ZSL": {
+    "lid_L_share": "0.8086",
+    "top_other_lid": "lvs_Latn",
+    "top_other_lid_share": "0.0891",
+    "top_host": "lgsc.lv",
+    "top_host_share": "0.7061",
+    "top_host_verified": "1042",
+    "V_at": [
+     "246",
+     "524",
+     "934",
+     "1390"
+    ],
+    "fetched_auc": "0.8543"
+   },
+   "JEV": {
+    "lid_L_share": "0.8887",
+    "top_other_lid": "lvs_Latn",
+    "top_other_lid_share": "0.0741",
+    "top_host": "lgsc.lv",
+    "top_host_share": "0.6385",
+    "top_host_verified": "1583",
+    "V_at": [
+     "248",
+     "615",
+     "1233",
+     "2168"
+    ],
+    "fetched_auc": "0.7233"
+   },
+   "PL": {
+    "lid_L_share": "0.36",
+    "top_other_lid": "lvs_Latn",
+    "top_other_lid_share": "0.5975",
+    "top_host": "vieteja.lv",
+    "top_host_share": "0.2769",
+    "top_host_verified": "36",
+    "V_at": [
+     "135",
+     "380",
+     "481",
+     "703"
+    ],
+    "fetched_auc": "0.7048"
+   }
+  },
+  "pfl_Latn": {
+   "B": {
+    "lid_L_share": "0.4775",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.3229",
+    "top_host": "pfl.wikipedia.org",
+    "top_host_share": "0.3763",
+    "top_host_verified": "1160",
+    "V_at": [
+     "144",
+     "213",
+     "651",
+     "1790"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "1.0",
+    "top_other_lid": "",
+    "top_other_lid_share": "",
+    "top_host": "pfl.wikipedia.org",
+    "top_host_share": "0.7542",
+    "top_host_verified": "4949",
+    "V_at": [
+     "626",
+     "1555",
+     "3075",
+     "5466"
+    ],
+    "fetched_auc": ""
+   },
+   "ZS": {
+    "lid_L_share": "0.7992",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.1135",
+    "top_host": "pfl.wikipedia.org",
+    "top_host_share": "0.7354",
+    "top_host_verified": "2825",
+    "V_at": [
+     "322",
+     "886",
+     "1679",
+     "3377"
+    ],
+    "fetched_auc": "0.4359"
+   },
+   "ZSL": {
+    "lid_L_share": "0.8441",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.0821",
+    "top_host": "pfl.wikipedia.org",
+    "top_host_share": "0.8299",
+    "top_host_verified": "3341",
+    "V_at": [
+     "329",
+     "928",
+     "2071",
+     "3642"
+    ],
+    "fetched_auc": "0.4834"
+   },
+   "JEV": {
+    "lid_L_share": "0.8349",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.0885",
+    "top_host": "pfl.wikipedia.org",
+    "top_host_share": "0.4974",
+    "top_host_verified": "2191",
+    "V_at": [
+     "308",
+     "583",
+     "1657",
+     "3246"
+    ],
+    "fetched_auc": "0.5323"
+   },
+   "PL": {
+    "lid_L_share": "0.005",
+    "top_other_lid": "deu_Latn",
+    "top_other_lid_share": "0.9553",
+    "top_host": "frankfurt-skyliners.de",
+    "top_host_share": "0.9779",
+    "top_host_verified": "4",
+    "V_at": [
+     "28",
+     "28",
+     "29",
+     "30"
+    ],
+    "fetched_auc": "0.5196"
+   }
+  },
+  "rmn_Latn": {
+   "B": {
+    "lid_L_share": "0.0365",
+    "top_other_lid": "swe_Latn",
+    "top_other_lid_share": "0.7837",
+    "top_host": "socialstyrelsen.se",
+    "top_host_share": "0.5409",
+    "top_host_verified": "8",
+    "V_at": [
+     "33",
+     "61",
+     "66",
+     "66"
+    ],
+    "fetched_auc": ""
+   },
+   "ORACLE": {
+    "lid_L_share": "0.0365",
+    "top_other_lid": "swe_Latn",
+    "top_other_lid_share": "0.7527",
+    "top_host": "socialstyrelsen.se",
+    "top_host_share": "0.51",
+    "top_host_verified": "8",
+    "V_at": [
+     "66",
+     "66",
+     "66",
+     "66"
+    ],
+    "fetched_auc": "1.0"
+   },
+   "ZS": {
+    "lid_L_share": "0.0351",
+    "top_other_lid": "swe_Latn",
+    "top_other_lid_share": "0.7705",
+    "top_host": "socialstyrelsen.se",
+    "top_host_share": "0.6244",
+    "top_host_verified": "8",
+    "V_at": [
+     "48",
+     "66",
+     "66",
+     "66"
+    ],
+    "fetched_auc": "0.9317"
+   },
+   "ZSL": {
+    "lid_L_share": "0.0352",
+    "top_other_lid": "swe_Latn",
+    "top_other_lid_share": "0.7714",
+    "top_host": "socialstyrelsen.se",
+    "top_host_share": "0.6603",
+    "top_host_verified": "8",
+    "V_at": [
+     "48",
+     "66",
+     "66",
+     "66"
+    ],
+    "fetched_auc": "0.933"
+   },
+   "JEV": {
+    "lid_L_share": "0.0386",
+    "top_other_lid": "swe_Latn",
+    "top_other_lid_share": "0.7272",
+    "top_host": "isof.se",
+    "top_host_share": "0.594",
+    "top_host_verified": "21",
+    "V_at": [
+     "66",
+     "68",
+     "68",
+     "68"
+    ],
+    "fetched_auc": "0.987"
+   },
+   "PL": {
+    "lid_L_share": "0.0402",
+    "top_other_lid": "swe_Latn",
+    "top_other_lid_share": "0.7091",
+    "top_host": "isof.se",
+    "top_host_share": "0.5745",
+    "top_host_verified": "21",
+    "V_at": [
+     "59",
+     "63",
+     "67",
+     "68"
+    ],
+    "fetched_auc": "0.9218"
+   }
+  }
+ },
+ "PL_ZS_by_budget_share": {
+  "ast_Latn": [
+   1.147,
+   1.07,
+   1.014,
+   0.96
+  ],
+  "bew_Latn": [
+   0.488,
+   0.335,
+   0.462,
+   0.63
+  ],
+  "ceb_Latn": [
+   1.093,
+   1.07,
+   1.082,
+   1.194
+  ],
+  "cos_Latn": [
+   0.934,
+   1.078,
+   1.04,
+   1.004
+  ],
+  "dsb_Latn": [
+   0.973,
+   0.638,
+   0.649,
+   0.712
+  ],
+  "hsb_Latn": [
+   1.103,
+   1.057,
+   1.115,
+   1.357
+  ],
+  "lld_Latn": [
+   0.793,
+   0.855,
+   0.64,
+   1.21
+  ],
+  "ltg_Latn": [
+   0.549,
+   0.697,
+   0.486,
+   0.529
+  ],
+  "pfl_Latn": [
+   0.087,
+   0.032,
+   0.017,
+   0.009
+  ],
+  "rmn_Latn": [
+   1.229,
+   0.955,
+   1.015,
+   1.03
+  ]
+ },
+ "fetched_auc_median_D26B": {
+  "ZS": 0.6491,
+  "ZSL": 0.7952,
+  "JEV": 0.6525,
+  "PL": 0.5756
+ },
+ "PL_ZS_by_budget_share_median_D26B": [
+  0.934,
+  0.855,
+  0.649,
+  0.96
+ ]
+}

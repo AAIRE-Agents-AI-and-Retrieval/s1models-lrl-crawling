@@ -1,0 +1,378 @@
+{
+ "per_bin": 8,
+ "seed": 34,
+ "bins": [
+  "1-9",
+  "10-99",
+  "100+"
+ ],
+ "labels": {
+  "bre_Latn": {
+   "glotcc_urls": 13365,
+   "hosts": 330,
+   "hosts_per_bin": [
+    255,
+    62,
+    13
+   ],
+   "glotcc_urls_per_bin": [
+    611,
+    1826,
+    10928
+   ],
+   "max_host_size": 4574,
+   "median_host_size": 2,
+   "sampled": [
+    {
+     "host": "kalficher.bzh",
+     "bin": "1-9",
+     "glotcc_urls": 9
+    },
+    {
+     "host": "bretagne-et-diversite.net",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "stumdi.bzh",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "www.parkallann.bzh",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.daoulagad-breizh.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.bibliotheque.leschampslibres.fr",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "skolober.com",
+     "bin": "1-9",
+     "glotcc_urls": 7
+    },
+    {
+     "host": "sked.bzh",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.skolvreizh.com",
+     "bin": "10-99",
+     "glotcc_urls": 13
+    },
+    {
+     "host": "kdsk.bzh:8080",
+     "bin": "10-99",
+     "glotcc_urls": 17
+    },
+    {
+     "host": "www.kdsk.bzh:8080",
+     "bin": "10-99",
+     "glotcc_urls": 40
+    },
+    {
+     "host": "br.m.wikisource.org",
+     "bin": "10-99",
+     "glotcc_urls": 90
+    },
+    {
+     "host": "www.preder.net",
+     "bin": "10-99",
+     "glotcc_urls": 21
+    },
+    {
+     "host": "www.bretagne.bzh",
+     "bin": "10-99",
+     "glotcc_urls": 71
+    },
+    {
+     "host": "devri.bzh",
+     "bin": "10-99",
+     "glotcc_urls": 33
+    },
+    {
+     "host": "www.beluga-jeunesse.com",
+     "bin": "10-99",
+     "glotcc_urls": 16
+    },
+    {
+     "host": "br.m.wikipedia.org",
+     "bin": "100+",
+     "glotcc_urls": 3174
+    },
+    {
+     "host": "www.rkb.bzh",
+     "bin": "100+",
+     "glotcc_urls": 122
+    },
+    {
+     "host": "geriadur.brezhoneg.world",
+     "bin": "100+",
+     "glotcc_urls": 314
+    },
+    {
+     "host": "br.wikipedia.org",
+     "bin": "100+",
+     "glotcc_urls": 4574
+    },
+    {
+     "host": "br.m.wiktionary.org",
+     "bin": "100+",
+     "glotcc_urls": 373
+    },
+    {
+     "host": "www.brezhoneg.bzh",
+     "bin": "100+",
+     "glotcc_urls": 906
+    },
+    {
+     "host": "brezhoneg.org",
+     "bin": "100+",
+     "glotcc_urls": 131
+    },
+    {
+     "host": "www.teatr-brezhonek.bzh",
+     "bin": "100+",
+     "glotcc_urls": 195
+    }
+   ],
+   "n_seeds": 64
+  },
+  "ike_Cans": {
+   "glotcc_urls": 683,
+   "hosts": 136,
+   "hosts_per_bin": [
+    114,
+    22,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    306,
+    377,
+    0
+   ],
+   "max_host_size": 46,
+   "median_host_size": 2,
+   "sampled": [
+    {
+     "host": "www.ppsc-sppc.gc.ca",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.dfo-mpo.gc.ca",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "arnaitvideo.ca",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "nunavuthelpline.ca",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "nunamiutlodgehotel.ca",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.qiniq.com",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "www.irespectmyself.ca",
+     "bin": "1-9",
+     "glotcc_urls": 6
+    },
+    {
+     "host": "proudlyindigenouscrafts.com",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "www.nwb-oen.ca",
+     "bin": "10-99",
+     "glotcc_urls": 14
+    },
+    {
+     "host": "www.responsiblenunavut.ca",
+     "bin": "10-99",
+     "glotcc_urls": 12
+    },
+    {
+     "host": "www.rcynu.ca",
+     "bin": "10-99",
+     "glotcc_urls": 22
+    },
+    {
+     "host": "rcynu.ca",
+     "bin": "10-99",
+     "glotcc_urls": 18
+    },
+    {
+     "host": "tamaani.ca",
+     "bin": "10-99",
+     "glotcc_urls": 12
+    },
+    {
+     "host": "www.premier.gov.nu.ca",
+     "bin": "10-99",
+     "glotcc_urls": 14
+    },
+    {
+     "host": "publicationsnunavik.com",
+     "bin": "10-99",
+     "glotcc_urls": 11
+    },
+    {
+     "host": "www.nirb.ca",
+     "bin": "10-99",
+     "glotcc_urls": 13
+    }
+   ],
+   "n_seeds": 39
+  },
+  "chv_Cyrl": {
+   "glotcc_urls": 5243,
+   "hosts": 62,
+   "hosts_per_bin": [
+    40,
+    16,
+    6
+   ],
+   "glotcc_urls_per_bin": [
+    91,
+    564,
+    4588
+   ],
+   "max_host_size": 2672,
+   "median_host_size": 3,
+   "sampled": [
+    {
+     "host": "chuvbook.ru",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "creativesociety.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "culture.cap.ru",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "bat1-batyr.moy.su",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "nsportal.ru",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.cv-haval.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "samah.chv.su",
+     "bin": "1-9",
+     "glotcc_urls": 7
+    },
+    {
+     "host": "altarena.ru",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "en.chuvash.org",
+     "bin": "10-99",
+     "glotcc_urls": 14
+    },
+    {
+     "host": "xn--e1aaatdp0e.xn--p1ai",
+     "bin": "10-99",
+     "glotcc_urls": 14
+    },
+    {
+     "host": "www.nbchr.ru",
+     "bin": "10-99",
+     "glotcc_urls": 30
+    },
+    {
+     "host": "eo.chuvash.su",
+     "bin": "10-99",
+     "glotcc_urls": 26
+    },
+    {
+     "host": "xn--80ad7bbk5c.xn--p1ai",
+     "bin": "10-99",
+     "glotcc_urls": 28
+    },
+    {
+     "host": "www.cevirce.com",
+     "bin": "10-99",
+     "glotcc_urls": 27
+    },
+    {
+     "host": "ursassi.ru",
+     "bin": "10-99",
+     "glotcc_urls": 35
+    },
+    {
+     "host": "cv.m.wikipedia.org",
+     "bin": "10-99",
+     "glotcc_urls": 85
+    },
+    {
+     "host": "kasalen.ru",
+     "bin": "100+",
+     "glotcc_urls": 100
+    },
+    {
+     "host": "as.chv.su",
+     "bin": "100+",
+     "glotcc_urls": 2672
+    },
+    {
+     "host": "www.chuvash.org",
+     "bin": "100+",
+     "glotcc_urls": 103
+    },
+    {
+     "host": "chuv.cap.ru",
+     "bin": "100+",
+     "glotcc_urls": 101
+    },
+    {
+     "host": "sutasul.ru",
+     "bin": "100+",
+     "glotcc_urls": 197
+    },
+    {
+     "host": "suvargazeta.ru",
+     "bin": "100+",
+     "glotcc_urls": 1415
+    }
+   ],
+   "n_seeds": 54
+  }
+ }
+}

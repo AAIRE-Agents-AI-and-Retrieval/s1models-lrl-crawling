@@ -1,0 +1,58 @@
+date_utc,experiment,service,model,calls,input_tokens,output_tokens,usd,usd_source,output_path
+2026-11-02,jev-link-scorer-pilot,typesafe,jev-1.14.0,1,1364,89,0.000057,estimated,not shipped
+2026-11-02,jev-link-scorer-pilot,typesafe,jev-1.14.0,48,448452,32022,0.018835,estimated,not shipped
+2026-11-02,jev-link-scorer-pilot,typesafe,jev-1.14.0,77,811443,51507,0.034081,estimated,not shipped
+2026-11-02,jev-source-page-pilot,typesafe,jev-1.14.0,125,1339504,83619,0.056259,estimated,not shipped
+2026-11-02,jev-in-crawl-pilot,typesafe,jev-1.14.0,2279,3259099,185596,0.136882,estimated,runs/JEV_seed_cg_s0.1_w1_r1/ike_Cans
+2026-11-02,jev-in-crawl-pilot,typesafe,jev-1.14.0,6416,10148180,553263,0.426224,estimated,runs/JEV_seed_cg_s0.1_w1_r1/chv_Cyrl
+2026-11-02,jev-in-crawl-pilot,typesafe,jev-1.14.0,7280,18594006,1224566,0.780948,estimated,runs/JEV_seed_cg_s0.1_w1_r1/bre_Latn
+2026-11-02,jev-in-crawl-pilot,typesafe,jev-1.14.0,0,0,0,0.000000,estimated,runs/JEV_seed_cg_s0.1_w1_r2/ike_Cans
+2026-11-02,online-update-pilot,typesafe,jev-1.14.0,0,0,0,0.000000,estimated,FAILED start without cache-only flag; 0 calls
+2026-11-03,dev-set-rerun,typesafe,jev-1.14.0,20,243868,12444,0.010242,estimated,not shipped
+2026-11-03,jev-cn-pilot,typesafe,jev-1.14.0,419,436617,25885,0.018338,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/ike_Cans
+2026-11-03,jev-cn-pilot,typesafe,jev-1.14.0,1802,2663585,121782,0.111871,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/chv_Cyrl
+2026-11-03,jev-cn-pilot,typesafe,jev-1.14.0,4220,4414543,267507,0.185411,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/bre_Latn
+2026-11-03,jev-api-stability,typesafe,jev-1.14.0,2304,3353533,194633,0.140848,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r2/ike_Cans
+2026-11-05,main-runs,typesafe,jev-1.14.0,6781,24414361,1792808,1.025403,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/ast_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,4373,12530368,885674,0.526275,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/cos_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,3719,5444045,330850,0.228650,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/ceb_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,5644,10893679,690904,0.457535,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/war_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,10315,88495571,5268630,3.716814,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/yua_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,1422,3350180,223607,0.140708,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/bew_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,5864,17341483,1158186,0.728342,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/pfl_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,4364,10837250,712320,0.455165,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/dsb_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,3703,14366624,729255,0.603398,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/udm_Cyrl
+2026-11-06,main-runs,typesafe,jev-1.14.0,4408,5160596,277847,0.216745,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/hsb_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,2855,9016720,432046,0.378702,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/abk_Cyrl
+2026-11-06,main-runs,typesafe,jev-1.14.0,3268,6127983,383774,0.257375,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/lld_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,1628,2273441,145981,0.095485,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/ltg_Latn
+2026-11-05,main-runs,typesafe,jev-1.14.0,1564,5105435,330656,0.214428,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/rmn_Latn
+2026-11-05,main-runs,typesafe,jev-1.14.0,203,959889,79441,0.040315,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/gor_Latn
+2026-11-05,main-runs,typesafe,jev-1.14.0,3093,4767063,252177,0.200217,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/uzs_Arab
+2026-11-06,main-runs,typesafe,jev-1.14.0,1215,3906362,220797,0.164067,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/xal_Cyrl
+2026-11-06,main-runs,typesafe,jev-1.14.0,886,5934986,487003,0.249269,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/otw_Latn
+2026-11-06,main-runs,typesafe,jev-1.14.0,1377,8246434,335369,0.346350,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/aii_Syrc
+2026-11-06,main-runs,typesafe,jev-1.14.0,2154,2650288,165314,0.111312,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/ikt_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,0,0,0,0.000000,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/bxr_Cyrl [FAILED: HTTP 402 no TypeSafe API credits]
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,0,0,0,0.000000,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/tcy_Knda [FAILED: KeyError Knda script name]
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,0,0,0,0.000000,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/tcy_Knda [FAILED: HTTP 402 no TypeSafe API credits]
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,4780,7971364,448492,0.334797,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/tcy_Knda
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,4225,14026486,732694,0.589112,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/lez_Cyrl
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,505,2208548,149452,0.092759,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/ady_Cyrl
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,1829,7966250,347513,0.334582,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/shn_Mymr
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,2071,8476619,332697,0.356018,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/mni_Mtei
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,896,2112748,91460,0.088735,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/mnw_Mymr
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,1054,1697685,107230,0.071303,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/crk_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,1071,1882435,96807,0.079062,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/fon_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,929,6138413,497568,0.257813,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/efi_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,1171,2445974,160417,0.102731,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/zyb_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,560,2513234,174445,0.105556,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/mns_Cyrl
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,576,3451444,271884,0.144961,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/cak_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,956,2104044,143464,0.088370,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/hnj_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,99,402232,30986,0.016894,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/moh_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,89,295155,14468,0.012397,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/doi_Deva
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,25,82473,5764,0.003464,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/maz_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,4598,15457752,763962,0.649226,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/bxr_Cyrl
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,1552,4970355,268894,0.208755,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/new_Deva
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,3272,16752780,1052844,0.703617,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/ewe_Latn
+2026-11-10,jev-extra-languages,typesafe,jev-1.14.0,2865,3835839,188854,0.161105,estimated,runs/JEV-CN_seed_cg_s0.1_w1_r1/oss_Cyrl

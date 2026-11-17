@@ -1,0 +1,118 @@
+{
+ "per_bin": 8,
+ "seed": 34,
+ "bins": [
+  "1-9",
+  "10-99",
+  "100+"
+ ],
+ "labels": {
+  "mak_Latn": {
+   "glotcc_urls": 24,
+   "hosts": 5,
+   "hosts_per_bin": [
+    4,
+    1,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    13,
+    11,
+    0
+   ],
+   "max_host_size": 11,
+   "median_host_size": 3,
+   "sampled": [
+    {
+     "host": "kitabkonjo.net",
+     "bin": "1-9",
+     "glotcc_urls": 8
+    },
+    {
+     "host": "9janewpoint.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "roda2makassar.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "mediakonjo.net",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "www.kitabkonjo.net",
+     "bin": "10-99",
+     "glotcc_urls": 11
+    }
+   ],
+   "n_seeds": 11
+  },
+  "wsg_Telu": {
+   "glotcc_urls": 2,
+   "hosts": 2,
+   "hosts_per_bin": [
+    2,
+    0,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    2,
+    0,
+    0
+   ],
+   "max_host_size": 1,
+   "median_host_size": 1,
+   "sampled": [
+    {
+     "host": "chokotnakabur.in",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.koyang.in",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    }
+   ],
+   "n_seeds": 2
+  },
+  "xmf_Geor": {
+   "glotcc_urls": 998,
+   "hosts": 3,
+   "hosts_per_bin": [
+    1,
+    0,
+    2
+   ],
+   "glotcc_urls_per_bin": [
+    1,
+    0,
+    997
+   ],
+   "max_host_size": 788,
+   "median_host_size": 209,
+   "sampled": [
+    {
+     "host": "incubator.m.wikimedia.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "xmf.m.wikipedia.org",
+     "bin": "100+",
+     "glotcc_urls": 209
+    },
+    {
+     "host": "xmf.wikipedia.org",
+     "bin": "100+",
+     "glotcc_urls": 788
+    }
+   ],
+   "n_seeds": 7
+  }
+ }
+}

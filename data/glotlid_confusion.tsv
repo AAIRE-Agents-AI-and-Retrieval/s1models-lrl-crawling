@@ -1,0 +1,61 @@
+label	role	tier_P	tier_M	F1	precision	recall	most_confused	tier_J_note	risk
+mni_Beng	dev	n	n	0.996991	1.000000	0.994000			low
+ike_Cans	dev	n	n	0.999500	1.000000	0.999000			low
+ava_Cyrl	dev	n	n	0.999500	1.000000	0.999000			low
+chv_Cyrl	dev	n	n	0.993497	0.993994	0.993000			low
+kaa_Cyrl	dev	n	n	0.999000	0.999000	0.999000		kaz/uzn	low
+kbd_Cyrl	dev	n	n	0.998002	0.997006	0.999000		ady/kaz	low
+xmf_Geor	dev	n	n	0.997996	1.000000	0.996000			low
+atj_Latn	dev	n	n	0.989744	0.994845	0.984694			low
+bre_Latn	dev	n	n	0.994492	0.995988	0.993000			low
+fij_Latn	dev	n	n	0.997504	0.996012	0.999000			low
+ium_Latn	dev	n	n	0.999500	1.000000	0.999000			low
+lug_Latn	dev	n	n	0.984691	0.972683	0.997000			low
+mak_Latn	dev	n	n	0.996498	0.996997	0.996000			low
+nah_Latn	dev	n	n	0.979716	0.993827	0.966000		macro-label	low
+qxl_Latn	dev	n	n	1.000000	1.000000	1.000000			low
+rmc_Latn	dev	n	n	0.998499	0.998999	0.998000		Romani cluster	low
+sma_Latn	dev	n	n	0.996495	0.997994	0.995000			low
+smn_Latn	dev	n	n	0.996495	0.997994	0.995000		sme/fin	low
+ksw_Mymr	dev	n	n	0.999500	1.000000	0.999000			low
+wsg_Telu	dev	n	n	1.000000	1.000000	1.000000			low
+uzs_Arab	test	n	n	0.999000	0.999000	0.999000			low
+abk_Cyrl	test	n	n	0.997506	0.995025	1.000000			low
+ady_Cyrl	test	n	n	0.994965	0.997980	0.991968		kbd	low
+bxr_Cyrl	test	n	n	0.993457	1.000000	0.987000			low
+lez_Cyrl	test	n	n	0.987654	0.975610	1.000000			low
+mns_Cyrl	test	n	n	0.978166	0.982456	0.973913			low
+oss_Cyrl	test	n	n	0.999500	0.999001	1.000000			low
+udm_Cyrl	test	n	n	0.993523	0.990070	0.997000			low
+xal_Cyrl	test	n	n	0.998498	1.000000	0.997000			low
+doi_Deva	test	n	n	0.984795	0.997630	0.972286		hin	low
+new_Deva	test	n	n	0.976081	0.993782	0.959000			low
+tcy_Knda	test	n	n	0.989335	1.000000	0.978894			low
+ast_Latn	test	n	n	0.976447	0.958574	0.995000		spa/cat	low
+bew_Latn	test	n	n	0.981285	0.992835	0.970000		ind/zsm	low
+cak_Latn	test	n	n	0.996997	0.997996	0.996000		(Mayan cluster)	low
+ceb_Latn	test	n	n	0.989578	0.982266	0.997000			low
+cos_Latn	test	n	n	0.980769	0.992828	0.969000		ita	low
+crk_Latn	test	n	n	0.999314	1.000000	0.998628		(Cree cluster)	low
+dsb_Latn	test	n	n	0.977146	0.992776	0.962000		hsb/pol	low
+efi_Latn	test	n	n	0.999000	0.999000	0.999000			low
+ewe_Latn	test	n	n	0.989599	0.980373	0.999000			low
+fon_Latn	test	n	n	0.996491	0.998995	0.994000			low
+gor_Latn	test	n	n	0.999500	1.000000	0.999000			low
+hnj_Latn	test	n	n	0.999000	0.999000	0.999000			low
+hsb_Latn	test	n	n	0.981038	0.979084	0.983000			low
+ikt_Latn	test	n	n	1.000000	1.000000	1.000000		ike	low
+lld_Latn	test	n	n	0.978495	1.000000	0.957895		ita/fur	low
+ltg_Latn	test	n	n	0.984848	0.994898	0.975000		lav	low
+maz_Latn	test	n	n	1.000000	1.000000	1.000000			low
+moh_Latn	test	n	n	1.000000	1.000000	1.000000			low
+otw_Latn	test	n	n	1.000000	1.000000	1.000000		(Ojibwe cluster)	low
+pfl_Latn	test	n	n	0.974722	0.985685	0.964000		deu	low
+rmn_Latn	test	n	n	0.995511	0.993035	0.998000		Romani cluster	low
+war_Latn	test	n	n	0.994995	0.995992	0.994000		ceb/hil	low
+yua_Latn	test	n	n	0.998004	0.996016	1.000000			low
+zyb_Latn	test	n	n	1.000000	1.000000	1.000000			low
+mni_Mtei	test	n	n	0.997512	1.000000	0.995037		mni_Beng	low
+mnw_Mymr	test	n	n	0.985507	1.000000	0.971429			low
+shn_Mymr	test	n	n	1.000000	1.000000	1.000000			low
+aii_Syrc	test	n	n	1.000000	1.000000	1.000000			low

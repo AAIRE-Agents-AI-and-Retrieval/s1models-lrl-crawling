@@ -1,0 +1,1076 @@
+{
+ "per_bin": 8,
+ "seed": 34,
+ "bins": [
+  "1-9",
+  "10-99",
+  "100+"
+ ],
+ "labels": {
+  "mni_Beng": {
+   "glotcc_urls": 505,
+   "hosts": 20,
+   "hosts_per_bin": [
+    13,
+    5,
+    2
+   ],
+   "glotcc_urls_per_bin": [
+    53,
+    100,
+    352
+   ],
+   "max_host_size": 240,
+   "median_host_size": 8,
+   "sampled": [
+    {
+     "host": "www.gotquestions.org",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "yourmudra.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "ukhrul.nic.in",
+     "bin": "1-9",
+     "glotcc_urls": 7
+    },
+    {
+     "host": "kamjong.nic.in",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "tengnoupal.nic.in",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "churachandpur.nic.in",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "imphalwest.nic.in",
+     "bin": "1-9",
+     "glotcc_urls": 9
+    },
+    {
+     "host": "chandel.nic.in",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "mni.vikaspedia.in",
+     "bin": "10-99",
+     "glotcc_urls": 11
+    },
+    {
+     "host": "www.lakhipuronline.in",
+     "bin": "10-99",
+     "glotcc_urls": 38
+    },
+    {
+     "host": "bishnupur.nic.in",
+     "bin": "10-99",
+     "glotcc_urls": 10
+    },
+    {
+     "host": "tamenglong.nic.in",
+     "bin": "10-99",
+     "glotcc_urls": 13
+    },
+    {
+     "host": "www.manipurimirror.com",
+     "bin": "10-99",
+     "glotcc_urls": 28
+    },
+    {
+     "host": "manipurimirror.com",
+     "bin": "100+",
+     "glotcc_urls": 112
+    },
+    {
+     "host": "pib.gov.in",
+     "bin": "100+",
+     "glotcc_urls": 240
+    }
+   ],
+   "n_seeds": 42,
+   "host_split": null
+  },
+  "ava_Cyrl": {
+   "glotcc_urls": 521,
+   "hosts": 16,
+   "hosts_per_bin": [
+    13,
+    2,
+    1
+   ],
+   "glotcc_urls_per_bin": [
+    27,
+    28,
+    466
+   ],
+   "max_host_size": 466,
+   "median_host_size": 3,
+   "sampled": [
+    {
+     "host": "www.tsumada.ru",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "zuberkha.ru",
+     "bin": "1-9",
+     "glotcc_urls": 5
+    },
+    {
+     "host": "tryjenik.3dn.ru",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "hebda-online.ru",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "meta.m.wikimedia.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "avaruchitel.ru",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "gazavat.ru",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "alazan.moy.su",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "av.m.wikipedia.org",
+     "bin": "10-99",
+     "glotcc_urls": 11
+    },
+    {
+     "host": "cj53694.tmweb.ru",
+     "bin": "10-99",
+     "glotcc_urls": 17
+    },
+    {
+     "host": "www.radioerkenli.com",
+     "bin": "100+",
+     "glotcc_urls": 466
+    }
+   ],
+   "n_seeds": 24,
+   "host_split": null
+  },
+  "kaa_Cyrl": {
+   "glotcc_urls": 146,
+   "hosts": 21,
+   "hosts_per_bin": [
+    16,
+    5,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    29,
+    117,
+    0
+   ],
+   "max_host_size": 59,
+   "median_host_size": 2,
+   "sampled": [
+    {
+     "host": "karsu.uz",
+     "bin": "1-9",
+     "glotcc_urls": 5
+    },
+    {
+     "host": "meningkonstitutsiyam.uz",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "taxtatani.uz",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "kitapxana.com",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "nukusibc.uz",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "sa.kr.uz",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "corpora.tika.apache.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.botanix.kpr-eshop.eu",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "karakalpakstan.uz",
+     "bin": "10-99",
+     "glotcc_urls": 13
+    },
+    {
+     "host": "shomanay.uz",
+     "bin": "10-99",
+     "glotcc_urls": 59
+    },
+    {
+     "host": "jumatleu.uz",
+     "bin": "10-99",
+     "glotcc_urls": 21
+    },
+    {
+     "host": "kknews.uz",
+     "bin": "10-99",
+     "glotcc_urls": 13
+    },
+    {
+     "host": "www.karakalpakstan.uz",
+     "bin": "10-99",
+     "glotcc_urls": 11
+    }
+   ],
+   "n_seeds": 29,
+   "host_split": null
+  },
+  "kbd_Cyrl": {
+   "glotcc_urls": 468,
+   "hosts": 21,
+   "hosts_per_bin": [
+    14,
+    5,
+    2
+   ],
+   "glotcc_urls_per_bin": [
+    46,
+    181,
+    241
+   ],
+   "max_host_size": 124,
+   "median_host_size": 6,
+   "sampled": [
+    {
+     "host": "www.circassianpress.com",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "zapravakbr.ru",
+     "bin": "1-9",
+     "glotcc_urls": 8
+    },
+    {
+     "host": "www.zapravakbr.com",
+     "bin": "1-9",
+     "glotcc_urls": 8
+    },
+    {
+     "host": "kazakh-republic.ru",
+     "bin": "1-9",
+     "glotcc_urls": 6
+    },
+    {
+     "host": "www.adyglife.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "aheku.net",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "dovlet.info",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "ady.wikipedia.org",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "cherkes-haky.ru",
+     "bin": "10-99",
+     "glotcc_urls": 22
+    },
+    {
+     "host": "intercircass.org",
+     "bin": "10-99",
+     "glotcc_urls": 13
+    },
+    {
+     "host": "adyghepsale.ru",
+     "bin": "10-99",
+     "glotcc_urls": 45
+    },
+    {
+     "host": "incubator.m.wikimedia.org",
+     "bin": "10-99",
+     "glotcc_urls": 89
+    },
+    {
+     "host": "www.zapravakbr.ru",
+     "bin": "10-99",
+     "glotcc_urls": 12
+    },
+    {
+     "host": "dinri-duneiri.ru",
+     "bin": "100+",
+     "glotcc_urls": 117
+    },
+    {
+     "host": "kbd.wikipedia.org",
+     "bin": "100+",
+     "glotcc_urls": 124
+    }
+   ],
+   "n_seeds": 38,
+   "host_split": null
+  },
+  "atj_Latn": {
+   "glotcc_urls": 253,
+   "hosts": 33,
+   "hosts_per_bin": [
+    30,
+    2,
+    1
+   ],
+   "glotcc_urls_per_bin": [
+    59,
+    38,
+    156
+   ],
+   "max_host_size": 156,
+   "median_host_size": 1,
+   "sampled": [
+    {
+     "host": "www.langueatikamekw.ca",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "afogbearn.fr",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "oraprdnt.uqtr.uquebec.ca",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "presse.radio-canada.ca",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.atisokan.com",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "www.pappashop.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "leannextlevel.nl",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "www.passion-osaka.fr",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.enmarge1217.ca",
+     "bin": "10-99",
+     "glotcc_urls": 13
+    },
+    {
+     "host": "www.lafabriquedecliou.com",
+     "bin": "10-99",
+     "glotcc_urls": 25
+    },
+    {
+     "host": "atj.wikipedia.org",
+     "bin": "100+",
+     "glotcc_urls": 156
+    }
+   ],
+   "n_seeds": 23,
+   "host_split": null
+  },
+  "fij_Latn": {
+   "glotcc_urls": 132,
+   "hosts": 44,
+   "hosts_per_bin": [
+    41,
+    3,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    79,
+    53,
+    0
+   ],
+   "max_host_size": 21,
+   "median_host_size": 2,
+   "sampled": [
+    {
+     "host": "butcher-curator.com",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "dominicweb.eu",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "fijianlyrics.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "bakery-curator.com",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "recipeselected.com",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "www.njv.com.fj",
+     "bin": "1-9",
+     "glotcc_urls": 6
+    },
+    {
+     "host": "www.applicationperformancetesting.com",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "1xbetregistration.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "fj.m.wikipedia.org",
+     "bin": "10-99",
+     "glotcc_urls": 17
+    },
+    {
+     "host": "locations.familysearch.org",
+     "bin": "10-99",
+     "glotcc_urls": 15
+    },
+    {
+     "host": "www.wysluxury.com",
+     "bin": "10-99",
+     "glotcc_urls": 21
+    }
+   ],
+   "n_seeds": 25,
+   "host_split": null
+  },
+  "ium_Latn": {
+   "glotcc_urls": 89,
+   "hosts": 3,
+   "hosts_per_bin": [
+    2,
+    1,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    4,
+    85,
+    0
+   ],
+   "max_host_size": 85,
+   "median_host_size": 3,
+   "sampled": [
+    {
+     "host": "kinhthanh.cdnvn.com",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "loderi.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "kinhthanh.httlvn.org",
+     "bin": "10-99",
+     "glotcc_urls": 85
+    }
+   ],
+   "n_seeds": 7,
+   "host_split": null
+  },
+  "lug_Latn": {
+   "glotcc_urls": 1205,
+   "hosts": 53,
+   "hosts_per_bin": [
+    42,
+    6,
+    5
+   ],
+   "glotcc_urls_per_bin": [
+    84,
+    122,
+    999
+   ],
+   "max_host_size": 449,
+   "median_host_size": 2,
+   "sampled": [
+    {
+     "host": "aivideo-app.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.radiocomnetu.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.howtouseabortionpill.org",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "www.galaxyfm.co.ug",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "ugandansadopt.ug",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "help.grindr.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.divmagic.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "whereresearchbegins.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "rawaeejeddah.site",
+     "bin": "10-99",
+     "glotcc_urls": 25
+    },
+    {
+     "host": "aplusfuneralmgt.com",
+     "bin": "10-99",
+     "glotcc_urls": 15
+    },
+    {
+     "host": "lg.flightscanner.com",
+     "bin": "10-99",
+     "glotcc_urls": 17
+    },
+    {
+     "host": "777ug.net",
+     "bin": "10-99",
+     "glotcc_urls": 23
+    },
+    {
+     "host": "eliisonews.com",
+     "bin": "10-99",
+     "glotcc_urls": 30
+    },
+    {
+     "host": "lg.kasahorow.org",
+     "bin": "10-99",
+     "glotcc_urls": 12
+    },
+    {
+     "host": "paxful.com",
+     "bin": "100+",
+     "glotcc_urls": 203
+    },
+    {
+     "host": "firimbinews.com",
+     "bin": "100+",
+     "glotcc_urls": 103
+    },
+    {
+     "host": "beatradio.co.ug",
+     "bin": "100+",
+     "glotcc_urls": 101
+    },
+    {
+     "host": "ssekanolya.co.ug",
+     "bin": "100+",
+     "glotcc_urls": 143
+    },
+    {
+     "host": "www.dembefm.ug",
+     "bin": "100+",
+     "glotcc_urls": 449
+    }
+   ],
+   "n_seeds": 44,
+   "host_split": null
+  },
+  "nah_Latn": {
+   "glotcc_urls": 77,
+   "hosts": 14,
+   "hosts_per_bin": [
+    12,
+    2,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    20,
+    57,
+    0
+   ],
+   "max_host_size": 41,
+   "median_host_size": 2,
+   "sampled": [
+    {
+     "host": "www.causaciudadana.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "xrmexico.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "tonalpohualli.ch",
+     "bin": "1-9",
+     "glotcc_urls": 5
+    },
+    {
+     "host": "neobabel.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "stories.polyglotconference.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "fromthepage.lib.utexas.edu",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "incubator.m.wikimedia.org",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "flexidreams.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "nah.m.wikipedia.org",
+     "bin": "10-99",
+     "glotcc_urls": 16
+    },
+    {
+     "host": "nah.wikipedia.org",
+     "bin": "10-99",
+     "glotcc_urls": 41
+    }
+   ],
+   "n_seeds": 18,
+   "host_split": null
+  },
+  "qxl_Latn": {
+   "glotcc_urls": 3,
+   "hosts": 2,
+   "hosts_per_bin": [
+    2,
+    0,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    3,
+    0,
+    0
+   ],
+   "max_host_size": 2,
+   "median_host_size": 2,
+   "sampled": [
+    {
+     "host": "diosmundayachana.org",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "www.diosmundayachana.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    }
+   ],
+   "n_seeds": 3,
+   "host_split": null
+  },
+  "rmc_Latn": {
+   "glotcc_urls": 113,
+   "hosts": 9,
+   "hosts_per_bin": [
+    7,
+    2,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    15,
+    98,
+    0
+   ],
+   "max_host_size": 81,
+   "median_host_size": 3,
+   "sampled": [
+    {
+     "host": "www.kpr-eshop.eu",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "anglunipe.blogspot.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.kruzlovanorway.sk",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "www.filmpartizanka.eu",
+     "bin": "1-9",
+     "glotcc_urls": 2
+    },
+    {
+     "host": "romanohangos.cekit.cz",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "www.kesaj.eu",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "www.chrastava.eu",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.portalsvk.sk",
+     "bin": "10-99",
+     "glotcc_urls": 17
+    },
+    {
+     "host": "www.romanohangos.cekit.cz",
+     "bin": "10-99",
+     "glotcc_urls": 81
+    }
+   ],
+   "n_seeds": 20,
+   "host_split": null
+  },
+  "sma_Latn": {
+   "glotcc_urls": 1327,
+   "hosts": 49,
+   "hosts_per_bin": [
+    44,
+    4,
+    1
+   ],
+   "glotcc_urls_per_bin": [
+    102,
+    103,
+    1122
+   ],
+   "max_host_size": 1122,
+   "median_host_size": 2,
+   "sampled": [
+    {
+     "host": "www.abc-company.no",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "www.solumbokvennen.no",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "www.socialstyrelsen.se",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "aarjel.utsattmann.no",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "www.1177.se",
+     "bin": "1-9",
+     "glotcc_urls": 8
+    },
+    {
+     "host": "www.ludenso.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "ungdomsmagasin.no",
+     "bin": "1-9",
+     "glotcc_urls": 5
+    },
+    {
+     "host": "raastenrastah.no",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "samiskeveivisere.no",
+     "bin": "10-99",
+     "glotcc_urls": 12
+    },
+    {
+     "host": "www.statsforvalteren.no",
+     "bin": "10-99",
+     "glotcc_urls": 50
+    },
+    {
+     "host": "sametinget.no",
+     "bin": "10-99",
+     "glotcc_urls": 12
+    },
+    {
+     "host": "www.dembra.no",
+     "bin": "10-99",
+     "glotcc_urls": 29
+    },
+    {
+     "host": "www.udir.no",
+     "bin": "100+",
+     "glotcc_urls": 1122
+    }
+   ],
+   "n_seeds": 33,
+   "host_split": null
+  },
+  "smn_Latn": {
+   "glotcc_urls": 488,
+   "hosts": 42,
+   "hosts_per_bin": [
+    33,
+    7,
+    2
+   ],
+   "glotcc_urls_per_bin": [
+    63,
+    197,
+    228
+   ],
+   "max_host_size": 116,
+   "median_host_size": 1,
+   "sampled": [
+    {
+     "host": "siida.fi",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "lehti.kajo2022.fi",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "luontokeskus.loppula.fi",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "www.oulu.fi",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "virtu.fi",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "uvja.fi",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "ssn.fi",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "avi.fi",
+     "bin": "1-9",
+     "glotcc_urls": 6
+    },
+    {
+     "host": "smn.wikipedia.org",
+     "bin": "10-99",
+     "glotcc_urls": 11
+    },
+    {
+     "host": "www.aanaar.lundui.fi",
+     "bin": "10-99",
+     "glotcc_urls": 38
+    },
+    {
+     "host": "nuor.fi",
+     "bin": "10-99",
+     "glotcc_urls": 29
+    },
+    {
+     "host": "www.kela.fi",
+     "bin": "10-99",
+     "glotcc_urls": 70
+    },
+    {
+     "host": "neetainari.fi",
+     "bin": "10-99",
+     "glotcc_urls": 23
+    },
+    {
+     "host": "sdtsk.fi",
+     "bin": "10-99",
+     "glotcc_urls": 11
+    },
+    {
+     "host": "sogsakk.fi",
+     "bin": "10-99",
+     "glotcc_urls": 15
+    },
+    {
+     "host": "smn.m.wikipedia.org",
+     "bin": "100+",
+     "glotcc_urls": 112
+    },
+    {
+     "host": "www.anarasaavis.fi",
+     "bin": "100+",
+     "glotcc_urls": 116
+    }
+   ],
+   "n_seeds": 37,
+   "host_split": null
+  },
+  "ksw_Mymr": {
+   "glotcc_urls": 40,
+   "hosts": 8,
+   "hosts_per_bin": [
+    6,
+    2,
+    0
+   ],
+   "glotcc_urls_per_bin": [
+    13,
+    27,
+    0
+   ],
+   "max_host_size": 14,
+   "median_host_size": 3,
+   "sampled": [
+    {
+     "host": "familyservicelincoln.org",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "msptravelstudy.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "secure.ethicspoint.com",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "harmonyvotes.org.au",
+     "bin": "1-9",
+     "glotcc_urls": 4
+    },
+    {
+     "host": "principles-of-humanity.org",
+     "bin": "1-9",
+     "glotcc_urls": 3
+    },
+    {
+     "host": "kayin-odb.org",
+     "bin": "1-9",
+     "glotcc_urls": 1
+    },
+    {
+     "host": "kbcm1913.org",
+     "bin": "10-99",
+     "glotcc_urls": 13
+    },
+    {
+     "host": "kbcusadd.org",
+     "bin": "10-99",
+     "glotcc_urls": 14
+    }
+   ],
+   "n_seeds": 18,
+   "host_split": null
+  }
+ }
+}

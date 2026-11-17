@@ -1,0 +1,208 @@
+{
+ "labels": {
+  "mak_Latn": {
+   "sampled_sites": 5,
+   "glotcc_hosts": 5,
+   "seeds": 11,
+   "site_phase": {
+    "seconds": 108.5
+   },
+   "onehop_phase": {
+    "candidates": 315,
+    "taken": 153,
+    "capped": 162,
+    "netlocs": 9,
+    "netlocs_at_cap": 6
+   },
+   "label_phase": [
+    {
+     "rows": 242,
+     "labeled_now": 168,
+     "seconds": 2.0
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 165,
+     "status_2xx": 144,
+     "status_3xx": 0,
+     "status_4xx_5xx": 19,
+     "network_error": 2,
+     "with_body": 118,
+     "body_gz_bytes": 1231637,
+     "raw_bytes": 4742966,
+     "reduced": 0,
+     "hosts": 5,
+     "lid_L": 92,
+     "verified_L": 90,
+     "verified_L_unique_text": 40
+    },
+    "onehop": {
+     "rows": 77,
+     "status_2xx": 50,
+     "status_3xx": 25,
+     "status_4xx_5xx": 0,
+     "network_error": 2,
+     "with_body": 50,
+     "body_gz_bytes": 934413,
+     "raw_bytes": 3185755,
+     "reduced": 0,
+     "hosts": 3,
+     "lid_L": 13,
+     "verified_L": 4,
+     "verified_L_unique_text": 4,
+     "netlocs": 5
+    },
+    "robots_rows": 15,
+    "file_bytes": 2801664
+   },
+   "stored_pages": 242,
+   "N_L": 144,
+   "budget": 15,
+   "B": {
+    "fetches": 15,
+    "boundary_rate": 0.0,
+    "V_final": 9,
+    "seconds": 1.3,
+    "digest": "0be5de9726920bce6051b3c73b4262c126821b60"
+   },
+   "V_B": 9
+  },
+  "wsg_Telu": {
+   "sampled_sites": 2,
+   "glotcc_hosts": 2,
+   "seeds": 2,
+   "site_phase": {
+    "seconds": 467.5
+   },
+   "onehop_phase": {
+    "candidates": 328,
+    "taken": 108,
+    "capped": 220,
+    "netlocs": 8,
+    "netlocs_at_cap": 4
+   },
+   "label_phase": [
+    {
+     "rows": 622,
+     "labeled_now": 171,
+     "seconds": 3.4
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 589,
+     "status_2xx": 360,
+     "status_3xx": 205,
+     "status_4xx_5xx": 24,
+     "network_error": 0,
+     "with_body": 142,
+     "body_gz_bytes": 2234866,
+     "raw_bytes": 11509223,
+     "reduced": 0,
+     "hosts": 2,
+     "lid_L": 116,
+     "verified_L": 116,
+     "verified_L_unique_text": 38
+    },
+    "onehop": {
+     "rows": 33,
+     "status_2xx": 29,
+     "status_3xx": 0,
+     "status_4xx_5xx": 1,
+     "network_error": 3,
+     "with_body": 29,
+     "body_gz_bytes": 738848,
+     "raw_bytes": 5262422,
+     "reduced": 4,
+     "hosts": 2,
+     "lid_L": 0,
+     "verified_L": 0,
+     "verified_L_unique_text": 0,
+     "netlocs": 5
+    },
+    "robots_rows": 11,
+    "file_bytes": 4333568
+   },
+   "stored_pages": 622,
+   "N_L": 360,
+   "budget": 36,
+   "B": {
+    "fetches": 36,
+    "boundary_rate": 0.0,
+    "V_final": 29,
+    "seconds": 5.6,
+    "digest": "1d508edf03bd8cb9310da14ba1db67a84b23f2db"
+   },
+   "V_B": 29
+  },
+  "xmf_Geor": {
+   "sampled_sites": 3,
+   "glotcc_hosts": 3,
+   "seeds": 7,
+   "site_phase": {
+    "seconds": 19136.6
+   },
+   "onehop_phase": {
+    "candidates": 1104503,
+    "taken": 45484,
+    "capped": 1056815,
+    "netlocs": 14271,
+    "netlocs_at_cap": 1001
+   },
+   "label_phase": [
+    {
+     "rows": 97806,
+     "labeled_now": 34353,
+     "seconds": 886.6
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 48956,
+     "status_2xx": 27514,
+     "status_3xx": 20219,
+     "status_4xx_5xx": 1222,
+     "network_error": 1,
+     "with_body": 27512,
+     "body_gz_bytes": 519031924,
+     "raw_bytes": 2877463545,
+     "reduced": 0,
+     "hosts": 3,
+     "lid_L": 15381,
+     "verified_L": 15079,
+     "verified_L_unique_text": 13660
+    },
+    "onehop": {
+     "rows": 48850,
+     "status_2xx": 7126,
+     "status_3xx": 10552,
+     "status_4xx_5xx": 21860,
+     "network_error": 9312,
+     "with_body": 6841,
+     "body_gz_bytes": 221843903,
+     "raw_bytes": 1207024735,
+     "reduced": 263,
+     "hosts": 3,
+     "lid_L": 1,
+     "verified_L": 1,
+     "verified_L_unique_text": 1,
+     "netlocs": 15134
+    },
+    "robots_rows": 19114,
+    "file_bytes": 945053696
+   },
+   "stored_pages": 97806,
+   "N_L": 27514,
+   "budget": 2752,
+   "B": {
+    "fetches": 2752,
+    "boundary_rate": 0.00944767441860465,
+    "V_final": 2183,
+    "seconds": 754.8,
+    "digest": "06a75fc07e0a641811581022f3f500671b321053"
+   },
+   "V_B": 2183
+  }
+ }
+}

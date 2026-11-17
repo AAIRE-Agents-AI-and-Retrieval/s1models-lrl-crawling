@@ -1,0 +1,1509 @@
+{
+ "sample": {
+  "seed": 34,
+  "per_bin": 8,
+  "bins": [
+   "1-9",
+   "10-99",
+   "100+"
+  ]
+ },
+ "labels": {
+  "bre_Latn": {
+   "sample": {
+    "glotcc_urls": 13365,
+    "hosts": 330,
+    "hosts_per_bin": [
+     255,
+     62,
+     13
+    ],
+    "glotcc_urls_per_bin": [
+     611,
+     1826,
+     10928
+    ],
+    "max_host_size": 4574,
+    "median_host_size": 2,
+    "n_seeds": 64
+   },
+   "sampled_hosts": 24,
+   "sampled_per_bin": {
+    "1-9": 8,
+    "10-99": 8,
+    "100+": 8
+   },
+   "site_phase": {
+    "cap": 2000,
+    "hit_cap": [
+     "br.m.wikipedia.org",
+     "br.m.wikisource.org",
+     "br.m.wiktionary.org",
+     "br.wikipedia.org",
+     "bretagne-et-diversite.net",
+     "brezhoneg.org",
+     "devri.bzh",
+     "www.brezhoneg.bzh",
+     "www.preder.net",
+     "www.rkb.bzh",
+     "www.teatr-brezhonek.bzh"
+    ],
+    "seconds": 4062.3,
+    "stats": {
+     "requests": 31753,
+     "robots_blocked": 2795,
+     "errors": 11
+    },
+    "robots_requests": 61,
+    "onehop_candidates": 171493,
+    "fetched_per_owner_min_median_max": [
+     1,
+     1690,
+     2000
+    ],
+    "owners_lt_10": 4,
+    "overflow_hit_cap": {
+     "br.m.wikipedia.org": 28292,
+     "br.m.wikisource.org": 24697,
+     "br.m.wiktionary.org": 26710,
+     "br.wikipedia.org": 85264,
+     "bretagne-et-diversite.net": 5749,
+     "brezhoneg.org": 38279,
+     "devri.bzh": 15916,
+     "www.brezhoneg.bzh": 3309,
+     "www.preder.net": 1494,
+     "www.rkb.bzh": 869,
+     "www.teatr-brezhonek.bzh": 13213
+    }
+   },
+   "onehop_phase": {
+    "candidates": 171493,
+    "taken": 20954,
+    "capped": 149704,
+    "netlocs": 5475,
+    "netlocs_at_cap": 492
+   },
+   "store": {
+    "site": {
+     "rows": 31749,
+     "status_2xx": 22265,
+     "status_3xx": 9248,
+     "status_4xx_5xx": 225,
+     "network_error": 11,
+     "with_body": 21167,
+     "body_gz_bytes": 412502050,
+     "raw_bytes": 2357859418,
+     "reduced": 387,
+     "hosts": 23,
+     "lid_L": 11376,
+     "verified_L": 10289,
+     "verified_L_unique_text": 7344
+    },
+    "onehop": {
+     "rows": 22276,
+     "status_2xx": 4397,
+     "status_3xx": 2448,
+     "status_4xx_5xx": 15067,
+     "network_error": 364,
+     "with_body": 4237,
+     "body_gz_bytes": 127009176,
+     "raw_bytes": 709045758,
+     "reduced": 197,
+     "hosts": 19,
+     "lid_L": 208,
+     "verified_L": 176,
+     "verified_L_unique_text": 158,
+     "netlocs": 5629
+    },
+    "robots_rows": 6596,
+    "file_bytes": 623296512
+   }
+  },
+  "chv_Cyrl": {
+   "sample": {
+    "glotcc_urls": 5243,
+    "hosts": 62,
+    "hosts_per_bin": [
+     40,
+     16,
+     6
+    ],
+    "glotcc_urls_per_bin": [
+     91,
+     564,
+     4588
+    ],
+    "max_host_size": 2672,
+    "median_host_size": 3,
+    "n_seeds": 54
+   },
+   "sampled_hosts": 22,
+   "sampled_per_bin": {
+    "1-9": 8,
+    "10-99": 8,
+    "100+": 6
+   },
+   "site_phase": {
+    "cap": 2000,
+    "hit_cap": [
+     "as.chv.su",
+     "bat1-batyr.moy.su",
+     "chuv.cap.ru",
+     "creativesociety.com",
+     "cv.m.wikipedia.org",
+     "en.chuvash.org",
+     "eo.chuvash.su",
+     "kasalen.ru",
+     "nsportal.ru",
+     "samah.chv.su",
+     "suvargazeta.ru",
+     "www.chuvash.org",
+     "www.nbchr.ru",
+     "xn--80ad7bbk5c.xn--p1ai",
+     "xn--e1aaatdp0e.xn--p1ai"
+    ],
+    "seconds": 4950.5,
+    "stats": {
+     "requests": 34943,
+     "robots_blocked": 1580,
+     "errors": 258
+    },
+    "robots_requests": 44,
+    "onehop_candidates": 84936,
+    "fetched_per_owner_min_median_max": [
+     1,
+     2000,
+     2000
+    ],
+    "owners_lt_10": 5,
+    "overflow_hit_cap": {
+     "as.chv.su": 9155,
+     "bat1-batyr.moy.su": 10999,
+     "chuv.cap.ru": 294,
+     "creativesociety.com": 1440,
+     "cv.m.wikipedia.org": 17859,
+     "en.chuvash.org": 5270,
+     "eo.chuvash.su": 5793,
+     "kasalen.ru": 3089,
+     "nsportal.ru": 36647,
+     "samah.chv.su": 23969,
+     "suvargazeta.ru": 2790,
+     "www.chuvash.org": 17080,
+     "www.nbchr.ru": 7863,
+     "xn--80ad7bbk5c.xn--p1ai": 4332,
+     "xn--e1aaatdp0e.xn--p1ai": 6354
+    }
+   },
+   "onehop_phase": {
+    "candidates": 84936,
+    "taken": 15492,
+    "capped": 69396,
+    "netlocs": 3948,
+    "netlocs_at_cap": 290
+   },
+   "store": {
+    "site": {
+     "rows": 34943,
+     "status_2xx": 27698,
+     "status_3xx": 5387,
+     "status_4xx_5xx": 1604,
+     "network_error": 254,
+     "with_body": 26828,
+     "body_gz_bytes": 607577259,
+     "raw_bytes": 10865664763,
+     "reduced": 3648,
+     "hosts": 20,
+     "lid_L": 13354,
+     "verified_L": 13271,
+     "verified_L_unique_text": 11437
+    },
+    "onehop": {
+     "rows": 17334,
+     "status_2xx": 4087,
+     "status_3xx": 3093,
+     "status_4xx_5xx": 8421,
+     "network_error": 1733,
+     "with_body": 3926,
+     "body_gz_bytes": 151511530,
+     "raw_bytes": 792980171,
+     "reduced": 350,
+     "hosts": 22,
+     "lid_L": 105,
+     "verified_L": 97,
+     "verified_L_unique_text": 92,
+     "netlocs": 4096
+    },
+    "robots_rows": 5277,
+    "file_bytes": 854413312
+   }
+  },
+  "ike_Cans": {
+   "sample": {
+    "glotcc_urls": 683,
+    "hosts": 136,
+    "hosts_per_bin": [
+     114,
+     22,
+     0
+    ],
+    "glotcc_urls_per_bin": [
+     306,
+     377,
+     0
+    ],
+    "max_host_size": 46,
+    "median_host_size": 2,
+    "n_seeds": 39
+   },
+   "sampled_hosts": 16,
+   "sampled_per_bin": {
+    "1-9": 8,
+    "10-99": 8,
+    "100+": 0
+   },
+   "site_phase": {
+    "cap": 2000,
+    "hit_cap": [
+     "proudlyindigenouscrafts.com",
+     "www.dfo-mpo.gc.ca",
+     "www.nwb-oen.ca"
+    ],
+    "seconds": 5528.3,
+    "stats": {
+     "requests": 10610,
+     "robots_blocked": 1,
+     "errors": 18
+    },
+    "robots_requests": 29,
+    "onehop_candidates": 9740,
+    "fetched_per_owner_min_median_max": [
+     3,
+     522,
+     2000
+    ],
+    "owners_lt_10": 2,
+    "overflow_hit_cap": {
+     "proudlyindigenouscrafts.com": 299,
+     "www.dfo-mpo.gc.ca": 6049,
+     "www.nwb-oen.ca": 2193
+    }
+   },
+   "onehop_phase": {
+    "candidates": 9740,
+    "taken": 4053,
+    "capped": 5676,
+    "netlocs": 1367,
+    "netlocs_at_cap": 37
+   },
+   "store": {
+    "site": {
+     "rows": 10610,
+     "status_2xx": 9923,
+     "status_3xx": 210,
+     "status_4xx_5xx": 459,
+     "network_error": 18,
+     "with_body": 8505,
+     "body_gz_bytes": 139204096,
+     "raw_bytes": 467899078,
+     "reduced": 0,
+     "hosts": 16,
+     "lid_L": 833,
+     "verified_L": 803,
+     "verified_L_unique_text": 424
+    },
+    "onehop": {
+     "rows": 5031,
+     "status_2xx": 2337,
+     "status_3xx": 1680,
+     "status_4xx_5xx": 549,
+     "network_error": 465,
+     "with_body": 2082,
+     "body_gz_bytes": 56035793,
+     "raw_bytes": 316650865,
+     "reduced": 91,
+     "hosts": 14,
+     "lid_L": 2,
+     "verified_L": 2,
+     "verified_L_unique_text": 2,
+     "netlocs": 1412
+    },
+    "robots_rows": 1847,
+    "file_bytes": 232206336
+   }
+  }
+ },
+ "onehop_phase": {
+  "per_host": 25,
+  "onehop_urls": 39572,
+  "netlocs": 10217,
+  "stats": {
+   "requests": 43740,
+   "robots_blocked": 2502,
+   "errors": 2564
+  },
+  "robots_requests": 12981,
+  "seconds": 2129.4,
+  "ended": "2026-11-01T21:41:21+00:00"
+ },
+ "label_phase": {
+  "bre_Latn": [
+   {
+    "rows": 31749,
+    "labeled_now": 21167,
+    "seconds": 419.5
+   },
+   {
+    "rows": 54025,
+    "labeled_now": 4237,
+    "seconds": 145.7
+   }
+  ],
+  "chv_Cyrl": [
+   {
+    "rows": 34943,
+    "labeled_now": 26828,
+    "seconds": 420.4
+   },
+   {
+    "rows": 52277,
+    "labeled_now": 3926,
+    "seconds": 119.9
+   }
+  ],
+  "ike_Cans": [
+   {
+    "rows": 10610,
+    "labeled_now": 8505,
+    "seconds": 88.5
+   },
+   {
+    "rows": 15641,
+    "labeled_now": 2082,
+    "seconds": 42.6
+   }
+  ]
+ },
+ "runs": [
+  {
+   "run": "B_seed_s0.1_w1_r1/ike_Cans/summary.json",
+   "boundary_detail": {
+    "misses": 0,
+    "misses_on_capped_hosts": 0,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0
+    },
+    "top_hosts": [
+     [
+      "www.rcynu.ca",
+      246,
+      0
+     ],
+     [
+      "publicationsnunavik.com",
+      195,
+      0
+     ],
+     [
+      "www.irespectmyself.ca",
+      167,
+      0
+     ],
+     [
+      "www.nwb-oen.ca",
+      102,
+      0
+     ],
+     [
+      "www.dfo-mpo.gc.ca",
+      59,
+      0
+     ]
+    ]
+   },
+   "lang": "ike_Cans",
+   "arm": "B",
+   "crawler": "B",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.1,
+   "N_L": 9923,
+   "budget": 993,
+   "fetches": 993,
+   "boundary": 0,
+   "boundary_rate": 0.0,
+   "replay_robots_miss": 1,
+   "V_at_share": {
+    "0.1": 246
+   },
+   "V_final": 246,
+   "verified_rows": 418,
+   "seconds": 59.5,
+   "digest": "6ae8e0b48948eff28161ae877ee08201a20f50d6",
+   "curve_points": {
+    "99": 47,
+    "199": 106,
+    "248": 136,
+    "397": 162,
+    "496": 172,
+    "596": 200,
+    "794": 231,
+    "993": 246
+   }
+  },
+  {
+   "run": "B_seed_s0.5_w1_r1/bre_Latn/summary.json",
+   "boundary_detail": {
+    "misses": 7290,
+    "misses_on_capped_hosts": 7290,
+    "boundary_rate_at_share": {
+     "0.05": 0.1445,
+     "0.1": 0.388,
+     "0.25": 0.6564,
+     "0.5": 0.6548
+    },
+    "top_hosts": [
+     [
+      "br.wikipedia.org",
+      8232,
+      6808
+     ],
+     [
+      "br.m.wikipedia.org",
+      1448,
+      458
+     ],
+     [
+      "www.brezhoneg.bzh",
+      661,
+      0
+     ],
+     [
+      "br.m.wiktionary.org",
+      299,
+      24
+     ],
+     [
+      "www.teatr-brezhonek.bzh",
+      105,
+      0
+     ]
+    ]
+   },
+   "lang": "bre_Latn",
+   "arm": "B",
+   "crawler": "B",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 22265,
+   "budget": 11133,
+   "fetches": 11133,
+   "boundary": 7290,
+   "boundary_rate": 0.6548100242522231,
+   "replay_robots_miss": 4,
+   "V_at_share": {
+    "0.1": 785,
+    "0.25": 1180,
+    "0.5": 1983
+   },
+   "V_final": 1983,
+   "verified_rows": 2601,
+   "seconds": 970.1,
+   "digest": "c63d99b198c917f7e04209d5c23c28188845b224",
+   "curve_points": {
+    "1113": 487,
+    "2227": 785,
+    "2783": 800,
+    "4453": 1022,
+    "5566": 1180,
+    "6680": 1186,
+    "8906": 1535,
+    "11133": 1983
+   }
+  },
+  {
+   "run": "B_seed_s0.5_w1_r1/chv_Cyrl/summary.json",
+   "boundary_detail": {
+    "misses": 3252,
+    "misses_on_capped_hosts": 3252,
+    "boundary_rate_at_share": {
+     "0.05": 0.0022,
+     "0.1": 0.0011,
+     "0.25": 0.2404,
+     "0.5": 0.2348
+    },
+    "top_hosts": [
+     [
+      "as.chv.su",
+      3663,
+      1663
+     ],
+     [
+      "www.chuvash.org",
+      3490,
+      1482
+     ],
+     [
+      "samah.chv.su",
+      1987,
+      104
+     ],
+     [
+      "kasalen.ru",
+      1298,
+      0
+     ],
+     [
+      "cv.m.wikipedia.org",
+      705,
+      1
+     ]
+    ]
+   },
+   "lang": "chv_Cyrl",
+   "arm": "B",
+   "crawler": "B",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 27698,
+   "budget": 13849,
+   "fetches": 13849,
+   "boundary": 3252,
+   "boundary_rate": 0.2348183984403206,
+   "replay_robots_miss": 2,
+   "V_at_share": {
+    "0.1": 2089,
+    "0.25": 3951,
+    "0.5": 7378
+   },
+   "V_final": 7378,
+   "verified_rows": 7956,
+   "seconds": 1288.7,
+   "digest": "19c955ceb5f401ed1d20c1fca34be39b993d4d37",
+   "curve_points": {
+    "1385": 706,
+    "2770": 2089,
+    "3462": 2484,
+    "5540": 2870,
+    "6924": 3950,
+    "8309": 5137,
+    "11079": 5723,
+    "13849": 7378
+   }
+  },
+  {
+   "run": "B_seed_s0.5_w1_r1/ike_Cans/summary.json",
+   "boundary_detail": {
+    "misses": 9,
+    "misses_on_capped_hosts": 9,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0,
+     "0.25": 0.0,
+     "0.5": 0.0018
+    },
+    "top_hosts": [
+     [
+      "www.rcynu.ca",
+      779,
+      0
+     ],
+     [
+      "proudlyindigenouscrafts.com",
+      724,
+      0
+     ],
+     [
+      "www.irespectmyself.ca",
+      686,
+      0
+     ],
+     [
+      "www.ppsc-sppc.gc.ca",
+      588,
+      0
+     ],
+     [
+      "publicationsnunavik.com",
+      514,
+      0
+     ]
+    ]
+   },
+   "lang": "ike_Cans",
+   "arm": "B",
+   "crawler": "B",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 9923,
+   "budget": 4962,
+   "fetches": 4962,
+   "boundary": 9,
+   "boundary_rate": 0.0018137847642079807,
+   "replay_robots_miss": 2,
+   "V_at_share": {
+    "0.1": 246,
+    "0.25": 321,
+    "0.5": 414
+   },
+   "V_final": 414,
+   "verified_rows": 715,
+   "seconds": 456.1,
+   "digest": "fb2753f2dc2a383880cd385d9667a1e6c94bfb29",
+   "curve_points": {
+    "496": 172,
+    "992": 246,
+    "1240": 296,
+    "1985": 310,
+    "2481": 321,
+    "2977": 379,
+    "3970": 404,
+    "4962": 414
+   }
+  },
+  {
+   "run": "B_seed_s0.5_w1_r2/ike_Cans/summary.json",
+   "boundary_detail": {
+    "misses": 9,
+    "misses_on_capped_hosts": 9,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0,
+     "0.25": 0.0,
+     "0.5": 0.0018
+    },
+    "top_hosts": [
+     [
+      "www.rcynu.ca",
+      779,
+      0
+     ],
+     [
+      "proudlyindigenouscrafts.com",
+      724,
+      0
+     ],
+     [
+      "www.irespectmyself.ca",
+      686,
+      0
+     ],
+     [
+      "www.ppsc-sppc.gc.ca",
+      588,
+      0
+     ],
+     [
+      "publicationsnunavik.com",
+      514,
+      0
+     ]
+    ]
+   },
+   "lang": "ike_Cans",
+   "arm": "B",
+   "crawler": "B",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 9923,
+   "budget": 4962,
+   "fetches": 4962,
+   "boundary": 9,
+   "boundary_rate": 0.0018137847642079807,
+   "replay_robots_miss": 2,
+   "V_at_share": {
+    "0.1": 246,
+    "0.25": 321,
+    "0.5": 414
+   },
+   "V_final": 414,
+   "verified_rows": 715,
+   "seconds": 402.8,
+   "digest": "fb2753f2dc2a383880cd385d9667a1e6c94bfb29",
+   "curve_points": {
+    "496": 172,
+    "992": 246,
+    "1240": 296,
+    "1985": 310,
+    "2481": 321,
+    "2977": 379,
+    "3970": 404,
+    "4962": 414
+   }
+  },
+  {
+   "run": "CN_seed_s0.1_w1_r1/ike_Cans/summary.json",
+   "boundary_detail": {
+    "misses": 0,
+    "misses_on_capped_hosts": 0,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0
+    },
+    "top_hosts": [
+     [
+      "www.rcynu.ca",
+      406,
+      0
+     ],
+     [
+      "publicationsnunavik.com",
+      157,
+      0
+     ],
+     [
+      "www.irespectmyself.ca",
+      145,
+      0
+     ],
+     [
+      "www.responsiblenunavut.ca",
+      104,
+      0
+     ],
+     [
+      "tamaani.ca",
+      49,
+      0
+     ]
+    ]
+   },
+   "lang": "ike_Cans",
+   "arm": "CN",
+   "crawler": "CN",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.1,
+   "N_L": 9923,
+   "budget": 993,
+   "fetches": 993,
+   "boundary": 0,
+   "boundary_rate": 0.0,
+   "replay_robots_miss": 1,
+   "V_at_share": {
+    "0.1": 336
+   },
+   "V_final": 336,
+   "verified_rows": 613,
+   "seconds": 64.3,
+   "digest": "fd1d10e76146a4518352343a289b4b6e7cb6550d",
+   "curve_points": {
+    "99": 65,
+    "199": 139,
+    "248": 169,
+    "397": 266,
+    "496": 288,
+    "596": 297,
+    "794": 322,
+    "993": 336
+   }
+  },
+  {
+   "run": "CN_seed_s0.5_w1_r1/bre_Latn/summary.json",
+   "boundary_detail": {
+    "misses": 8942,
+    "misses_on_capped_hosts": 8942,
+    "boundary_rate_at_share": {
+     "0.05": 0.5332,
+     "0.1": 0.6376,
+     "0.25": 0.7196,
+     "0.5": 0.8032
+    },
+    "top_hosts": [
+     [
+      "br.wikipedia.org",
+      5072,
+      4464
+     ],
+     [
+      "brezhoneg.org",
+      2373,
+      2171
+     ],
+     [
+      "br.m.wikisource.org",
+      1450,
+      1198
+     ],
+     [
+      "devri.bzh",
+      1138,
+      766
+     ],
+     [
+      "br.m.wiktionary.org",
+      413,
+      305
+     ]
+    ]
+   },
+   "lang": "bre_Latn",
+   "arm": "CN",
+   "crawler": "CN",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 22265,
+   "budget": 11133,
+   "fetches": 11133,
+   "boundary": 8942,
+   "boundary_rate": 0.803197700529956,
+   "replay_robots_miss": 4,
+   "V_at_share": {
+    "0.1": 534,
+    "0.25": 1002,
+    "0.5": 1335
+   },
+   "V_final": 1335,
+   "verified_rows": 1411,
+   "seconds": 377.6,
+   "digest": "ba9fd8c4890d52535a71a2968efa12c8e7371591",
+   "curve_points": {
+    "1113": 341,
+    "2227": 534,
+    "2783": 602,
+    "4453": 859,
+    "5566": 1002,
+    "6680": 1139,
+    "8906": 1269,
+    "11133": 1335
+   }
+  },
+  {
+   "run": "CN_seed_s0.5_w1_r1/chv_Cyrl/summary.json",
+   "boundary_detail": {
+    "misses": 11097,
+    "misses_on_capped_hosts": 11097,
+    "boundary_rate_at_share": {
+     "0.05": 0.7032,
+     "0.1": 0.7599,
+     "0.25": 0.7847,
+     "0.5": 0.8013
+    },
+    "top_hosts": [
+     [
+      "as.chv.su",
+      9730,
+      7923
+     ],
+     [
+      "cv.m.wikipedia.org",
+      3187,
+      2581
+     ],
+     [
+      "samah.chv.su",
+      726,
+      556
+     ],
+     [
+      "eo.chuvash.su",
+      65,
+      11
+     ],
+     [
+      "kasalen.ru",
+      61,
+      18
+     ]
+    ]
+   },
+   "lang": "chv_Cyrl",
+   "arm": "CN",
+   "crawler": "CN",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 27698,
+   "budget": 13849,
+   "fetches": 13849,
+   "boundary": 11097,
+   "boundary_rate": 0.8012852913567766,
+   "replay_robots_miss": 2,
+   "V_at_share": {
+    "0.1": 644,
+    "0.25": 1451,
+    "0.5": 2571
+   },
+   "V_final": 2571,
+   "verified_rows": 2618,
+   "seconds": 481.6,
+   "digest": "7c2e904504496fe443462c41702b2c7ce559ebde",
+   "curve_points": {
+    "1385": 394,
+    "2770": 644,
+    "3462": 759,
+    "5540": 1172,
+    "6924": 1451,
+    "8309": 1701,
+    "11079": 2168,
+    "13849": 2571
+   }
+  },
+  {
+   "run": "CN_seed_s0.5_w1_r1/ike_Cans/summary.json",
+   "boundary_detail": {
+    "misses": 2092,
+    "misses_on_capped_hosts": 2092,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0,
+     "0.25": 0.1931,
+     "0.5": 0.4216
+    },
+    "top_hosts": [
+     [
+      "www.dfo-mpo.gc.ca",
+      2461,
+      1929
+     ],
+     [
+      "www.rcynu.ca",
+      697,
+      0
+     ],
+     [
+      "www.irespectmyself.ca",
+      443,
+      0
+     ],
+     [
+      "www.nwb-oen.ca",
+      413,
+      161
+     ],
+     [
+      "www.responsiblenunavut.ca",
+      271,
+      0
+     ]
+    ]
+   },
+   "lang": "ike_Cans",
+   "arm": "CN",
+   "crawler": "CN",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 9923,
+   "budget": 4962,
+   "fetches": 4962,
+   "boundary": 2092,
+   "boundary_rate": 0.4216041918581217,
+   "replay_robots_miss": 1,
+   "V_at_share": {
+    "0.1": 336,
+    "0.25": 400,
+    "0.5": 403
+   },
+   "V_final": 403,
+   "verified_rows": 730,
+   "seconds": 224.0,
+   "digest": "b0b9ff26a9b01b59b0c950a1af9f7063bc5cfa5b",
+   "curve_points": {
+    "496": 288,
+    "992": 336,
+    "1240": 371,
+    "1985": 400,
+    "2481": 400,
+    "2977": 401,
+    "3970": 401,
+    "4962": 403
+   }
+  },
+  {
+   "run": "CN_seed_s0.5_w1_r2/bre_Latn/summary.json",
+   "boundary_detail": {
+    "misses": 8942,
+    "misses_on_capped_hosts": 8942,
+    "boundary_rate_at_share": {
+     "0.05": 0.5332,
+     "0.1": 0.6376,
+     "0.25": 0.7196,
+     "0.5": 0.8032
+    },
+    "top_hosts": [
+     [
+      "br.wikipedia.org",
+      5072,
+      4464
+     ],
+     [
+      "brezhoneg.org",
+      2373,
+      2171
+     ],
+     [
+      "br.m.wikisource.org",
+      1450,
+      1198
+     ],
+     [
+      "devri.bzh",
+      1138,
+      766
+     ],
+     [
+      "br.m.wiktionary.org",
+      413,
+      305
+     ]
+    ]
+   },
+   "lang": "bre_Latn",
+   "arm": "CN",
+   "crawler": "CN",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 22265,
+   "budget": 11133,
+   "fetches": 11133,
+   "boundary": 8942,
+   "boundary_rate": 0.803197700529956,
+   "replay_robots_miss": 4,
+   "V_at_share": {
+    "0.1": 534,
+    "0.25": 1002,
+    "0.5": 1335
+   },
+   "V_final": 1335,
+   "verified_rows": 1411,
+   "seconds": 421.6,
+   "digest": "ba9fd8c4890d52535a71a2968efa12c8e7371591",
+   "curve_points": {
+    "1113": 341,
+    "2227": 534,
+    "2783": 602,
+    "4453": 859,
+    "5566": 1002,
+    "6680": 1139,
+    "8906": 1269,
+    "11133": 1335
+   }
+  },
+  {
+   "run": "CN_seed_s0.5_w1_r2/chv_Cyrl/summary.json",
+   "boundary_detail": {
+    "misses": 11097,
+    "misses_on_capped_hosts": 11097,
+    "boundary_rate_at_share": {
+     "0.05": 0.7032,
+     "0.1": 0.7599,
+     "0.25": 0.7847,
+     "0.5": 0.8013
+    },
+    "top_hosts": [
+     [
+      "as.chv.su",
+      9730,
+      7923
+     ],
+     [
+      "cv.m.wikipedia.org",
+      3187,
+      2581
+     ],
+     [
+      "samah.chv.su",
+      726,
+      556
+     ],
+     [
+      "eo.chuvash.su",
+      65,
+      11
+     ],
+     [
+      "kasalen.ru",
+      61,
+      18
+     ]
+    ]
+   },
+   "lang": "chv_Cyrl",
+   "arm": "CN",
+   "crawler": "CN",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 27698,
+   "budget": 13849,
+   "fetches": 13849,
+   "boundary": 11097,
+   "boundary_rate": 0.8012852913567766,
+   "replay_robots_miss": 2,
+   "V_at_share": {
+    "0.1": 644,
+    "0.25": 1451,
+    "0.5": 2571
+   },
+   "V_final": 2571,
+   "verified_rows": 2618,
+   "seconds": 457.8,
+   "digest": "7c2e904504496fe443462c41702b2c7ce559ebde",
+   "curve_points": {
+    "1385": 394,
+    "2770": 644,
+    "3462": 759,
+    "5540": 1172,
+    "6924": 1451,
+    "8309": 1701,
+    "11079": 2168,
+    "13849": 2571
+   }
+  },
+  {
+   "run": "ORACLE_seed_s0.5_w1_r1/bre_Latn/summary.json",
+   "boundary_detail": {
+    "misses": 412,
+    "misses_on_capped_hosts": 412,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0,
+     "0.25": 0.0,
+     "0.5": 0.037
+    },
+    "top_hosts": [
+     [
+      "br.wikipedia.org",
+      1726,
+      299
+     ],
+     [
+      "www.teatr-brezhonek.bzh",
+      1522,
+      0
+     ],
+     [
+      "br.m.wikisource.org",
+      1294,
+      0
+     ],
+     [
+      "www.brezhoneg.bzh",
+      1281,
+      0
+     ],
+     [
+      "br.m.wiktionary.org",
+      1219,
+      0
+     ]
+    ]
+   },
+   "lang": "bre_Latn",
+   "arm": "ORACLE",
+   "crawler": "C",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 22265,
+   "budget": 11133,
+   "fetches": 11133,
+   "boundary": 412,
+   "boundary_rate": 0.037007096020838945,
+   "replay_robots_miss": 4,
+   "V_at_share": {
+    "0.1": 1621,
+    "0.25": 3806,
+    "0.5": 7221
+   },
+   "V_final": 7221,
+   "verified_rows": 10252,
+   "seconds": 2061.4,
+   "digest": "22194e316627cdc652e54244d4be8103efc82628",
+   "curve_points": {
+    "1113": 935,
+    "2227": 1621,
+    "2783": 1965,
+    "4453": 3100,
+    "5566": 3806,
+    "6680": 4602,
+    "8906": 6271,
+    "11133": 7221
+   }
+  },
+  {
+   "run": "ORACLE_seed_s0.5_w1_r1/chv_Cyrl/summary.json",
+   "boundary_detail": {
+    "misses": 680,
+    "misses_on_capped_hosts": 680,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0,
+     "0.25": 0.0,
+     "0.5": 0.0491
+    },
+    "top_hosts": [
+     [
+      "as.chv.su",
+      2677,
+      677
+     ],
+     [
+      "chuv.cap.ru",
+      1987,
+      0
+     ],
+     [
+      "samah.chv.su",
+      1877,
+      0
+     ],
+     [
+      "www.chuvash.org",
+      1826,
+      1
+     ],
+     [
+      "suvargazeta.ru",
+      1549,
+      0
+     ]
+    ]
+   },
+   "lang": "chv_Cyrl",
+   "arm": "ORACLE",
+   "crawler": "C",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 27698,
+   "budget": 13849,
+   "fetches": 13849,
+   "boundary": 680,
+   "boundary_rate": 0.04910101812405228,
+   "replay_robots_miss": 2,
+   "V_at_share": {
+    "0.1": 2620,
+    "0.25": 6428,
+    "0.5": 10823
+   },
+   "V_final": 10823,
+   "verified_rows": 12602,
+   "seconds": 1756.7,
+   "digest": "a588eb981c2418c82829424619ec7aa3a23c3352",
+   "curve_points": {
+    "1385": 1259,
+    "2770": 2620,
+    "3462": 3307,
+    "5540": 5233,
+    "6924": 6427,
+    "8309": 7552,
+    "11079": 9533,
+    "13849": 10823
+   }
+  },
+  {
+   "run": "ORACLE_seed_s0.5_w1_r1/ike_Cans/summary.json",
+   "boundary_detail": {
+    "misses": 0,
+    "misses_on_capped_hosts": 0,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0,
+     "0.25": 0.0,
+     "0.5": 0.0
+    },
+    "top_hosts": [
+     [
+      "www.rcynu.ca",
+      1318,
+      0
+     ],
+     [
+      "www.irespectmyself.ca",
+      724,
+      0
+     ],
+     [
+      "www.ppsc-sppc.gc.ca",
+      588,
+      0
+     ],
+     [
+      "publicationsnunavik.com",
+      522,
+      0
+     ],
+     [
+      "www.dfo-mpo.gc.ca",
+      449,
+      0
+     ]
+    ]
+   },
+   "lang": "ike_Cans",
+   "arm": "ORACLE",
+   "crawler": "C",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 9923,
+   "budget": 4962,
+   "fetches": 4962,
+   "boundary": 0,
+   "boundary_rate": 0.0,
+   "replay_robots_miss": 2,
+   "V_at_share": {
+    "0.1": 382,
+    "0.25": 399,
+    "0.5": 423
+   },
+   "V_final": 423,
+   "verified_rows": 803,
+   "seconds": 345.6,
+   "digest": "f369dfe1aa04182a318aa36d84fbead8de464751",
+   "curve_points": {
+    "496": 300,
+    "992": 382,
+    "1240": 382,
+    "1985": 382,
+    "2481": 399,
+    "2977": 408,
+    "3970": 423,
+    "4962": 423
+   }
+  },
+  {
+   "run": "ORACLE_seed_s0.5_w1_r2/ike_Cans/summary.json",
+   "boundary_detail": {
+    "misses": 0,
+    "misses_on_capped_hosts": 0,
+    "boundary_rate_at_share": {
+     "0.05": 0.0,
+     "0.1": 0.0,
+     "0.25": 0.0,
+     "0.5": 0.0
+    },
+    "top_hosts": [
+     [
+      "www.rcynu.ca",
+      1318,
+      0
+     ],
+     [
+      "www.irespectmyself.ca",
+      724,
+      0
+     ],
+     [
+      "www.ppsc-sppc.gc.ca",
+      588,
+      0
+     ],
+     [
+      "publicationsnunavik.com",
+      522,
+      0
+     ],
+     [
+      "www.dfo-mpo.gc.ca",
+      449,
+      0
+     ]
+    ]
+   },
+   "lang": "ike_Cans",
+   "arm": "ORACLE",
+   "crawler": "C",
+   "scope": "seed",
+   "workers": 1,
+   "share": 0.5,
+   "N_L": 9923,
+   "budget": 4962,
+   "fetches": 4962,
+   "boundary": 0,
+   "boundary_rate": 0.0,
+   "replay_robots_miss": 2,
+   "V_at_share": {
+    "0.1": 382,
+    "0.25": 399,
+    "0.5": 423
+   },
+   "V_final": 423,
+   "verified_rows": 803,
+   "seconds": 332.8,
+   "digest": "f369dfe1aa04182a318aa36d84fbead8de464751",
+   "curve_points": {
+    "496": 300,
+    "992": 382,
+    "1240": 382,
+    "1985": 382,
+    "2481": 399,
+    "2977": 408,
+    "3970": 423,
+    "4962": 423
+   }
+  }
+ ],
+ "determinism_checks": [
+  {
+   "kind": "prefix",
+   "a": "B_seed_s0.1_w1_r1/ike_Cans/summary.json",
+   "b": "B_seed_s0.5_w1_r1/ike_Cans/summary.json",
+   "n": 993,
+   "equal": true
+  },
+  {
+   "kind": "prefix",
+   "a": "B_seed_s0.1_w1_r1/ike_Cans/summary.json",
+   "b": "B_seed_s0.5_w1_r2/ike_Cans/summary.json",
+   "n": 993,
+   "equal": true
+  },
+  {
+   "kind": "repeat",
+   "a": "B_seed_s0.5_w1_r1/ike_Cans/summary.json",
+   "b": "B_seed_s0.5_w1_r2/ike_Cans/summary.json",
+   "equal": true
+  },
+  {
+   "kind": "prefix",
+   "a": "CN_seed_s0.1_w1_r1/ike_Cans/summary.json",
+   "b": "CN_seed_s0.5_w1_r1/ike_Cans/summary.json",
+   "n": 993,
+   "equal": true
+  },
+  {
+   "kind": "repeat",
+   "a": "CN_seed_s0.5_w1_r1/bre_Latn/summary.json",
+   "b": "CN_seed_s0.5_w1_r2/bre_Latn/summary.json",
+   "equal": true
+  },
+  {
+   "kind": "repeat",
+   "a": "CN_seed_s0.5_w1_r1/chv_Cyrl/summary.json",
+   "b": "CN_seed_s0.5_w1_r2/chv_Cyrl/summary.json",
+   "equal": true
+  },
+  {
+   "kind": "repeat",
+   "a": "ORACLE_seed_s0.5_w1_r1/ike_Cans/summary.json",
+   "b": "ORACLE_seed_s0.5_w1_r2/ike_Cans/summary.json",
+   "equal": true
+  }
+ ],
+ "totals": {
+  "rows": 121943,
+  "site_rows": 77302,
+  "onehop_rows": 44641,
+  "file_bytes": 1709916160,
+  "site_seconds_max": 5528.3,
+  "requests": 134161,
+  "label_seconds": 1236.6,
+  "onehop_seconds": 2129.4,
+  "build_seconds_sequential": 8894.300000000001,
+  "extrapolation_50_labels": {
+   "rows": 2032383,
+   "GB": 28.5,
+   "requests": 2236017,
+   "note": "mean of the 3 pilot labels x 50; one label at a time = 50 x the per-label wall time"
+  }
+ }
+}

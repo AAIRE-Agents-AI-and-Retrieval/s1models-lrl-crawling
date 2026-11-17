@@ -1,0 +1,3 @@
+# Figures (scripts/figure_data.py). Install on top of requirements.txt.
+matplotlib
+numpy==1.26.4

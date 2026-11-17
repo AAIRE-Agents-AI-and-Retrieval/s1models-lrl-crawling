@@ -1,0 +1,208 @@
+{
+ "labels": {
+  "bre_Latn": {
+   "sampled_sites": 24,
+   "glotcc_hosts": 330,
+   "seeds": 64,
+   "site_phase": {
+    "seconds": 19996.4
+   },
+   "onehop_phase": {
+    "candidates": 968058,
+    "taken": 33969,
+    "capped": 929938,
+    "netlocs": 9934,
+    "netlocs_at_cap": 717
+   },
+   "label_phase": [
+    {
+     "rows": 193086,
+     "labeled_now": 106160,
+     "seconds": 2207.5
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 156296,
+     "status_2xx": 102056,
+     "status_3xx": 51189,
+     "status_4xx_5xx": 3003,
+     "network_error": 48,
+     "with_body": 99852,
+     "body_gz_bytes": 1418248474,
+     "raw_bytes": 8384078837,
+     "reduced": 387,
+     "hosts": 23,
+     "lid_L": 61114,
+     "verified_L": 55193,
+     "verified_L_unique_text": 33312
+    },
+    "onehop": {
+     "rows": 36790,
+     "status_2xx": 6535,
+     "status_3xx": 5282,
+     "status_4xx_5xx": 17443,
+     "network_error": 7530,
+     "with_body": 6308,
+     "body_gz_bytes": 242007234,
+     "raw_bytes": 1313009514,
+     "reduced": 325,
+     "hosts": 19,
+     "lid_L": 248,
+     "verified_L": 206,
+     "verified_L_unique_text": 188,
+     "netlocs": 10312
+    },
+    "robots_rows": 12329,
+    "file_bytes": 1902379008
+   },
+   "stored_pages": 193086,
+   "N_L": 102056,
+   "budget": 10206,
+   "B": {
+    "fetches": 10206,
+    "boundary_rate": 0.008034489515970997,
+    "V_final": 6337,
+    "seconds": 2320.4,
+    "digest": "19c97acfbe596d03e6df48703ae379c8bc86ce3b"
+   },
+   "V_B": 6337
+  },
+  "chv_Cyrl": {
+   "sampled_sites": 22,
+   "glotcc_hosts": 62,
+   "seeds": 54,
+   "site_phase": {
+    "seconds": 20056.3
+   },
+   "onehop_phase": {
+    "candidates": 633830,
+    "taken": 42589,
+    "capped": 590661,
+    "netlocs": 12162,
+    "netlocs_at_cap": 629
+   },
+   "label_phase": [
+    {
+     "rows": 222789,
+     "labeled_now": 137624,
+     "seconds": 1836.2
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 175676,
+     "status_2xx": 133792,
+     "status_3xx": 30886,
+     "status_4xx_5xx": 10666,
+     "network_error": 332,
+     "with_body": 128622,
+     "body_gz_bytes": 2176234406,
+     "raw_bytes": 26609217954,
+     "reduced": 13118,
+     "hosts": 20,
+     "lid_L": 72554,
+     "verified_L": 72006,
+     "verified_L_unique_text": 60090
+    },
+    "onehop": {
+     "rows": 47113,
+     "status_2xx": 9312,
+     "status_3xx": 9907,
+     "status_4xx_5xx": 14337,
+     "network_error": 13557,
+     "with_body": 9002,
+     "body_gz_bytes": 284019730,
+     "raw_bytes": 1448846478,
+     "reduced": 522,
+     "hosts": 22,
+     "lid_L": 181,
+     "verified_L": 173,
+     "verified_L_unique_text": 169,
+     "netlocs": 12688
+    },
+    "robots_rows": 15888,
+    "file_bytes": 2796191744
+   },
+   "stored_pages": 222789,
+   "N_L": 133792,
+   "budget": 13380,
+   "B": {
+    "fetches": 13380,
+    "boundary_rate": 0.00029895366218236175,
+    "V_final": 10002,
+    "seconds": 1422.9,
+    "digest": "4aaed5ed7b5516a1b484f2426da38f4344de37b8"
+   },
+   "V_B": 10002
+  },
+  "ike_Cans": {
+   "sampled_sites": 16,
+   "glotcc_hosts": 136,
+   "seeds": 39,
+   "site_phase": {
+    "seconds": 10060.4
+   },
+   "onehop_phase": {
+    "candidates": 16265,
+    "taken": 5995,
+    "capped": 10242,
+    "netlocs": 1828,
+    "netlocs_at_cap": 72
+   },
+   "label_phase": [
+    {
+     "rows": 34520,
+     "labeled_now": 24116,
+     "seconds": 338.7
+    }
+   ],
+   "store": {
+    "site": {
+     "rows": 27214,
+     "status_2xx": 26413,
+     "status_3xx": 308,
+     "status_4xx_5xx": 475,
+     "network_error": 18,
+     "with_body": 21987,
+     "body_gz_bytes": 242514356,
+     "raw_bytes": 1005727303,
+     "reduced": 0,
+     "hosts": 16,
+     "lid_L": 1944,
+     "verified_L": 803,
+     "verified_L_unique_text": 424
+    },
+    "onehop": {
+     "rows": 7306,
+     "status_2xx": 2389,
+     "status_3xx": 2043,
+     "status_4xx_5xx": 562,
+     "network_error": 2312,
+     "with_body": 2129,
+     "body_gz_bytes": 60161431,
+     "raw_bytes": 319595602,
+     "reduced": 93,
+     "hosts": 15,
+     "lid_L": 0,
+     "verified_L": 0,
+     "verified_L_unique_text": 0,
+     "netlocs": 1895
+    },
+    "robots_rows": 2383,
+    "file_bytes": 346984448
+   },
+   "stored_pages": 34520,
+   "N_L": 26413,
+   "budget": 2642,
+   "B": {
+    "fetches": 2642,
+    "boundary_rate": 0.0,
+    "V_final": 379,
+    "seconds": 159.4,
+    "digest": "697e840125ee611294aa06484c5382be33bca2bd"
+   },
+   "V_B": 379
+  }
+ }
+}

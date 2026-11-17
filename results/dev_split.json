@@ -1,0 +1,832 @@
+{
+ "labels": {
+  "atj_Latn": {
+   "label": "atj_Latn",
+   "source": "batch3",
+   "sampled_hosts": 11,
+   "seeds": 23,
+   "glotcc_hosts": 33,
+   "site_pages": 31881,
+   "onehop_pages": 27971,
+   "stored_pages": 59852,
+   "N_L": 22106,
+   "B_L": 2211,
+   "V_B": 1105,
+   "digest": "6339d839c18c7cca1dadde2afceeeb95ed6513c7",
+   "store_gb": 0.52,
+   "site_h": 4.33,
+   "label_min": 5.3,
+   "replay_min": 4.7,
+   "wall_h": 8.78,
+   "onehop_selected": 30044,
+   "onehop_missing": 4113,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "ava_Cyrl": {
+   "label": "ava_Cyrl",
+   "source": "batch3",
+   "sampled_hosts": 11,
+   "seeds": 24,
+   "glotcc_hosts": 16,
+   "site_pages": 90104,
+   "onehop_pages": 52473,
+   "stored_pages": 142577,
+   "N_L": 48828,
+   "B_L": 4883,
+   "V_B": 526,
+   "digest": "98542068dfa0998d2796ea2bdc874051f0abf208",
+   "store_gb": 1.614,
+   "site_h": 3.45,
+   "label_min": 28.2,
+   "replay_min": 16.1,
+   "wall_h": 10.59,
+   "onehop_selected": 54475,
+   "onehop_missing": 12437,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "bre_Latn": {
+   "label": "bre_Latn",
+   "source": "batch1",
+   "sampled_hosts": 24,
+   "seeds": 64,
+   "glotcc_hosts": 330,
+   "site_pages": 156296,
+   "onehop_pages": 36790,
+   "stored_pages": 193086,
+   "N_L": 102056,
+   "B_L": 10206,
+   "V_B": 6337,
+   "digest": "19c97acfbe596d03e6df48703ae379c8bc86ce3b",
+   "store_gb": 1.902,
+   "site_h": 5.55,
+   "label_min": 36.8,
+   "replay_min": 38.7,
+   "wall_h": null,
+   "onehop_selected": 33969,
+   "onehop_missing": 2022,
+   "onehop_lost": 79,
+   "onehop_lost_netlocs": 49,
+   "onehop_error_lines": 103
+  },
+  "chv_Cyrl": {
+   "label": "chv_Cyrl",
+   "source": "batch1",
+   "sampled_hosts": 22,
+   "seeds": 54,
+   "glotcc_hosts": 62,
+   "site_pages": 175676,
+   "onehop_pages": 47113,
+   "stored_pages": 222789,
+   "N_L": 133792,
+   "B_L": 13380,
+   "V_B": 10002,
+   "digest": "4aaed5ed7b5516a1b484f2426da38f4344de37b8",
+   "store_gb": 2.796,
+   "site_h": 5.57,
+   "label_min": 30.6,
+   "replay_min": 23.7,
+   "wall_h": null,
+   "onehop_selected": 42589,
+   "onehop_missing": 4804,
+   "onehop_lost": 87,
+   "onehop_lost_netlocs": 46,
+   "onehop_error_lines": 75
+  },
+  "fij_Latn": {
+   "label": "fij_Latn",
+   "source": "batch3",
+   "sampled_hosts": 11,
+   "seeds": 25,
+   "glotcc_hosts": 44,
+   "site_pages": 14850,
+   "onehop_pages": 12919,
+   "stored_pages": 27769,
+   "N_L": 5513,
+   "B_L": 552,
+   "V_B": 333,
+   "digest": "9d562300f0d655c80759e4068e08ef430acc1fb1",
+   "store_gb": 0.221,
+   "site_h": 1.74,
+   "label_min": 3.0,
+   "replay_min": 2.0,
+   "wall_h": 7.42,
+   "onehop_selected": 12773,
+   "onehop_missing": 610,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "ike_Cans": {
+   "label": "ike_Cans",
+   "source": "batch1",
+   "sampled_hosts": 16,
+   "seeds": 39,
+   "glotcc_hosts": 136,
+   "site_pages": 27214,
+   "onehop_pages": 7306,
+   "stored_pages": 34520,
+   "N_L": 26413,
+   "B_L": 2642,
+   "V_B": 379,
+   "digest": "697e840125ee611294aa06484c5382be33bca2bd",
+   "store_gb": 0.347,
+   "site_h": 2.79,
+   "label_min": 5.6,
+   "replay_min": 2.7,
+   "wall_h": null,
+   "onehop_selected": 5995,
+   "onehop_missing": 555,
+   "onehop_lost": 17,
+   "onehop_lost_netlocs": 14,
+   "onehop_error_lines": 22
+  },
+  "ium_Latn": {
+   "label": "ium_Latn",
+   "source": "batch3",
+   "sampled_hosts": 3,
+   "seeds": 7,
+   "glotcc_hosts": 3,
+   "site_pages": 10191,
+   "onehop_pages": 0,
+   "stored_pages": 10191,
+   "N_L": 6676,
+   "B_L": 668,
+   "V_B": 529,
+   "digest": "df132deb5495b533a505cb6f4d80c77e19e22141",
+   "store_gb": 0.076,
+   "site_h": 2.83,
+   "label_min": 1.3,
+   "replay_min": 1.8,
+   "wall_h": 2.96,
+   "onehop_selected": 0,
+   "onehop_missing": 0,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "kaa_Cyrl": {
+   "label": "kaa_Cyrl",
+   "source": "batch3",
+   "sampled_hosts": 13,
+   "seeds": 29,
+   "glotcc_hosts": 21,
+   "site_pages": 15667,
+   "onehop_pages": 133,
+   "stored_pages": 15800,
+   "N_L": 3869,
+   "B_L": 387,
+   "V_B": 113,
+   "digest": "f8fbb5b7377ed063b3c9bc1c55b73a6f50fed000",
+   "store_gb": 0.032,
+   "site_h": 4.14,
+   "label_min": 0.3,
+   "replay_min": 0.3,
+   "wall_h": 5.67,
+   "onehop_selected": 103,
+   "onehop_missing": 5,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "kbd_Cyrl": {
+   "label": "kbd_Cyrl",
+   "source": "batch3",
+   "sampled_hosts": 15,
+   "seeds": 38,
+   "glotcc_hosts": 21,
+   "site_pages": 53897,
+   "onehop_pages": 19525,
+   "stored_pages": 73422,
+   "N_L": 38459,
+   "B_L": 3846,
+   "V_B": 540,
+   "digest": "9cbbf9ca202d483ebc5be1db32e5317b54d3d648",
+   "store_gb": 0.83,
+   "site_h": 2.83,
+   "label_min": 14.4,
+   "replay_min": 6.7,
+   "wall_h": 12.72,
+   "onehop_selected": 17967,
+   "onehop_missing": 1166,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "ksw_Mymr": {
+   "label": "ksw_Mymr",
+   "source": "batch3",
+   "sampled_hosts": 8,
+   "seeds": 18,
+   "glotcc_hosts": 8,
+   "site_pages": 15113,
+   "onehop_pages": 262,
+   "stored_pages": 15375,
+   "N_L": 9503,
+   "B_L": 951,
+   "V_B": 530,
+   "digest": "1518acb60a95fccec1e91032a64a6dcf2568a6c7",
+   "store_gb": 0.236,
+   "site_h": 8.68,
+   "label_min": 1.4,
+   "replay_min": 1.3,
+   "wall_h": 8.79,
+   "onehop_selected": 320,
+   "onehop_missing": 102,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "lug_Latn": {
+   "label": "lug_Latn",
+   "source": "batch3",
+   "sampled_hosts": 19,
+   "seeds": 44,
+   "glotcc_hosts": 53,
+   "site_pages": 12831,
+   "onehop_pages": 373,
+   "stored_pages": 13204,
+   "N_L": 4195,
+   "B_L": 420,
+   "V_B": 19,
+   "digest": "8856fc0cd216c8ae27947997e45f33c47bff1c81",
+   "store_gb": 0.246,
+   "site_h": 5.21,
+   "label_min": 1.7,
+   "replay_min": 0.5,
+   "wall_h": 5.3,
+   "onehop_selected": 460,
+   "onehop_missing": 191,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "mak_Latn": {
+   "label": "mak_Latn",
+   "source": "batch2",
+   "sampled_hosts": 5,
+   "seeds": 11,
+   "glotcc_hosts": 5,
+   "site_pages": 165,
+   "onehop_pages": 77,
+   "stored_pages": 242,
+   "N_L": 144,
+   "B_L": 15,
+   "V_B": 9,
+   "digest": "0be5de9726920bce6051b3c73b4262c126821b60",
+   "store_gb": 0.003,
+   "site_h": 0.03,
+   "label_min": 0.0,
+   "replay_min": 0.0,
+   "wall_h": null,
+   "onehop_selected": 153,
+   "onehop_missing": 101,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "mni_Beng": {
+   "label": "mni_Beng",
+   "source": "batch3",
+   "sampled_hosts": 15,
+   "seeds": 42,
+   "glotcc_hosts": 20,
+   "site_pages": 18482,
+   "onehop_pages": 924,
+   "stored_pages": 19406,
+   "N_L": 17638,
+   "B_L": 1764,
+   "V_B": 315,
+   "digest": "d5b43db0e7f2469b31e7c20f302b68b9d93eda02",
+   "store_gb": 0.316,
+   "site_h": 2.91,
+   "label_min": 2.7,
+   "replay_min": 3.2,
+   "wall_h": 3.09,
+   "onehop_selected": 765,
+   "onehop_missing": 164,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "nah_Latn": {
+   "label": "nah_Latn",
+   "source": "batch3",
+   "sampled_hosts": 10,
+   "seeds": 18,
+   "glotcc_hosts": 14,
+   "site_pages": 62195,
+   "onehop_pages": 33689,
+   "stored_pages": 95884,
+   "N_L": 36139,
+   "B_L": 3614,
+   "V_B": 360,
+   "digest": "76c693747bc5764b642a5c626d011ccb099f6e67",
+   "store_gb": 0.848,
+   "site_h": 5.54,
+   "label_min": 15.2,
+   "replay_min": 9.6,
+   "wall_h": 8.76,
+   "onehop_selected": 36652,
+   "onehop_missing": 7132,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "qxl_Latn": {
+   "label": "qxl_Latn",
+   "source": "batch3",
+   "sampled_hosts": 2,
+   "seeds": 3,
+   "glotcc_hosts": 2,
+   "site_pages": 152,
+   "onehop_pages": 37,
+   "stored_pages": 189,
+   "N_L": 146,
+   "B_L": 15,
+   "V_B": 1,
+   "digest": "7e2527bc2d3d591dab23f3f6428fa14272e775a2",
+   "store_gb": 0.003,
+   "site_h": 0.04,
+   "label_min": 0.1,
+   "replay_min": 0.0,
+   "wall_h": 0.14,
+   "onehop_selected": 84,
+   "onehop_missing": 50,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "rmc_Latn": {
+   "label": "rmc_Latn",
+   "source": "batch3",
+   "sampled_hosts": 9,
+   "seeds": 20,
+   "glotcc_hosts": 9,
+   "site_pages": 16277,
+   "onehop_pages": 2849,
+   "stored_pages": 19126,
+   "N_L": 10650,
+   "B_L": 1065,
+   "V_B": 40,
+   "digest": "0bedd4376983a9c3c456cf1172a6883a24299358",
+   "store_gb": 0.143,
+   "site_h": 2.78,
+   "label_min": 1.7,
+   "replay_min": 4.8,
+   "wall_h": 2.98,
+   "onehop_selected": 1901,
+   "onehop_missing": 257,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "sma_Latn": {
+   "label": "sma_Latn",
+   "source": "batch3",
+   "sampled_hosts": 13,
+   "seeds": 33,
+   "glotcc_hosts": 49,
+   "site_pages": 45977,
+   "onehop_pages": 9730,
+   "stored_pages": 55707,
+   "N_L": 36682,
+   "B_L": 3669,
+   "V_B": 299,
+   "digest": "9f21f5a295aef6fd8e029ab927c3f6e36a3f08a4",
+   "store_gb": 2.058,
+   "site_h": 3.17,
+   "label_min": 10.3,
+   "replay_min": 4.5,
+   "wall_h": 3.58,
+   "onehop_selected": 8779,
+   "onehop_missing": 1027,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "smn_Latn": {
+   "label": "smn_Latn",
+   "source": "batch3",
+   "sampled_hosts": 17,
+   "seeds": 37,
+   "glotcc_hosts": 42,
+   "site_pages": 63765,
+   "onehop_pages": 41091,
+   "stored_pages": 104856,
+   "N_L": 42377,
+   "B_L": 4238,
+   "V_B": 2950,
+   "digest": "1f09703a30050970488e4d3d70658f13f58661ab",
+   "store_gb": 1.615,
+   "site_h": 6.87,
+   "label_min": 23.8,
+   "replay_min": 19.4,
+   "wall_h": 13.34,
+   "onehop_selected": 43492,
+   "onehop_missing": 7344,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "wsg_Telu": {
+   "label": "wsg_Telu",
+   "source": "batch2",
+   "sampled_hosts": 2,
+   "seeds": 2,
+   "glotcc_hosts": 2,
+   "site_pages": 589,
+   "onehop_pages": 33,
+   "stored_pages": 622,
+   "N_L": 360,
+   "B_L": 36,
+   "V_B": 29,
+   "digest": "1d508edf03bd8cb9310da14ba1db67a84b23f2db",
+   "store_gb": 0.004,
+   "site_h": 0.13,
+   "label_min": 0.1,
+   "replay_min": 0.1,
+   "wall_h": null,
+   "onehop_selected": 108,
+   "onehop_missing": 75,
+   "onehop_lost": 0,
+   "onehop_lost_netlocs": 0,
+   "onehop_error_lines": 0
+  },
+  "xmf_Geor": {
+   "label": "xmf_Geor",
+   "source": "batch2",
+   "sampled_hosts": 3,
+   "seeds": 7,
+   "glotcc_hosts": 3,
+   "site_pages": 48956,
+   "onehop_pages": 48850,
+   "stored_pages": 97806,
+   "N_L": 27514,
+   "B_L": 2752,
+   "V_B": 2183,
+   "digest": "06a75fc07e0a641811581022f3f500671b321053",
+   "store_gb": 0.945,
+   "site_h": 5.32,
+   "label_min": 14.8,
+   "replay_min": 12.6,
+   "wall_h": null,
+   "onehop_selected": 45484,
+   "onehop_missing": 6370,
+   "onehop_lost": 43,
+   "onehop_lost_netlocs": 24,
+   "onehop_error_lines": 54
+  }
+ },
+ "totals": {
+  "labels": 20,
+  "N_L": 573060,
+  "stored_pages": 1202423,
+  "store_gb": 14.76,
+  "new_store_gb": 8.76,
+  "new_wall_h": 13.99
+ },
+ "onehop_overlap": {
+  "atj_Latn": {
+   "netlocs": 3438,
+   "shared": 1631,
+   "share": 0.4744,
+   "test_labels": 40
+  },
+  "ava_Cyrl": {
+   "netlocs": 13614,
+   "shared": 6237,
+   "share": 0.4581,
+   "test_labels": 40
+  },
+  "bre_Latn": {
+   "netlocs": 9880,
+   "shared": 5394,
+   "share": 0.546,
+   "test_labels": 40
+  },
+  "chv_Cyrl": {
+   "netlocs": 11780,
+   "shared": 3753,
+   "share": 0.3186,
+   "test_labels": 40
+  },
+  "fij_Latn": {
+   "netlocs": 1430,
+   "shared": 1257,
+   "share": 0.879,
+   "test_labels": 39
+  },
+  "ike_Cans": {
+   "netlocs": 1744,
+   "shared": 677,
+   "share": 0.3882,
+   "test_labels": 40
+  },
+  "ium_Latn": {
+   "netlocs": 0,
+   "shared": 0,
+   "share": 0.0,
+   "test_labels": 0
+  },
+  "kaa_Cyrl": {
+   "netlocs": 28,
+   "shared": 12,
+   "share": 0.4286,
+   "test_labels": 38
+  },
+  "kbd_Cyrl": {
+   "netlocs": 3580,
+   "shared": 2315,
+   "share": 0.6466,
+   "test_labels": 40
+  },
+  "ksw_Mymr": {
+   "netlocs": 75,
+   "shared": 16,
+   "share": 0.2133,
+   "test_labels": 39
+  },
+  "lug_Latn": {
+   "netlocs": 181,
+   "shared": 85,
+   "share": 0.4696,
+   "test_labels": 40
+  },
+  "mak_Latn": {
+   "netlocs": 4,
+   "shared": 4,
+   "share": 1.0,
+   "test_labels": 22
+  },
+  "mni_Beng": {
+   "netlocs": 296,
+   "shared": 57,
+   "share": 0.1926,
+   "test_labels": 40
+  },
+  "nah_Latn": {
+   "netlocs": 6908,
+   "shared": 6282,
+   "share": 0.9094,
+   "test_labels": 40
+  },
+  "qxl_Latn": {
+   "netlocs": 9,
+   "shared": 3,
+   "share": 0.3333,
+   "test_labels": 6
+  },
+  "rmc_Latn": {
+   "netlocs": 739,
+   "shared": 127,
+   "share": 0.1719,
+   "test_labels": 40
+  },
+  "sma_Latn": {
+   "netlocs": 2982,
+   "shared": 1480,
+   "share": 0.4963,
+   "test_labels": 40
+  },
+  "smn_Latn": {
+   "netlocs": 8631,
+   "shared": 4676,
+   "share": 0.5418,
+   "test_labels": 40
+  },
+  "wsg_Telu": {
+   "netlocs": 5,
+   "shared": 4,
+   "share": 0.8,
+   "test_labels": 36
+  },
+  "xmf_Geor": {
+   "netlocs": 14153,
+   "shared": 8578,
+   "share": 0.6061,
+   "test_labels": 40
+  }
+ },
+ "onehop_overlap_total": {
+  "dev_netlocs": 54181,
+  "shared": 18432,
+  "share": 0.3402
+ },
+ "old_error_lines_total": {
+  "batch1": 155,
+  "batch2": 54
+ },
+ "shared_hosts": [
+  {
+   "dev_label": "fij_Latn",
+   "dev_host": "dominicweb.eu",
+   "test_labels": [
+    "ewe_Latn"
+   ],
+   "test_hosts": [
+    "dominicweb.eu"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "fij_Latn",
+   "dev_host": "recipeselected.com",
+   "test_labels": [
+    "yua_Latn"
+   ],
+   "test_hosts": [
+    "recipeselected.com"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "ike_Cans",
+   "dev_host": "www.nwb-oen.ca",
+   "test_labels": [
+    "ikt_Latn"
+   ],
+   "test_hosts": [
+    "nwb-oen.ca",
+    "www.nwb-oen.ca"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "ium_Latn",
+   "dev_host": "kinhthanh.cdnvn.com",
+   "test_labels": [
+    "hnj_Latn"
+   ],
+   "test_hosts": [
+    "kinhthanh.cdnvn.com"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "ium_Latn",
+   "dev_host": "kinhthanh.httlvn.org",
+   "test_labels": [
+    "hnj_Latn"
+   ],
+   "test_hosts": [
+    "kinhthanh.httlvn.org"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "kaa_Cyrl",
+   "dev_host": "corpora.tika.apache.org",
+   "test_labels": [
+    "abk_Cyrl"
+   ],
+   "test_hosts": [
+    "corpora.tika.apache.org"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "kbd_Cyrl",
+   "dev_host": "dovlet.info",
+   "test_labels": [
+    "ady_Cyrl"
+   ],
+   "test_hosts": [
+    "dovlet.info"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "kbd_Cyrl",
+   "dev_host": "incubator.m.wikimedia.org",
+   "test_labels": [
+    "cak_Latn",
+    "efi_Latn",
+    "mni_Mtei",
+    "otw_Latn",
+    "pfl_Latn",
+    "shn_Mymr",
+    "yua_Latn"
+   ],
+   "test_hosts": [
+    "incubator.m.wikimedia.org"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "kbd_Cyrl",
+   "dev_host": "www.adyglife.com",
+   "test_labels": [
+    "ady_Cyrl"
+   ],
+   "test_hosts": [
+    "www.adyglife.com"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "kbd_Cyrl",
+   "dev_host": "www.circassianpress.com",
+   "test_labels": [
+    "ady_Cyrl"
+   ],
+   "test_hosts": [
+    "www.circassianpress.com"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "ksw_Mymr",
+   "dev_host": "principles-of-humanity.org",
+   "test_labels": [
+    "shn_Mymr"
+   ],
+   "test_hosts": [
+    "principles-of-humanity.org"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "lug_Latn",
+   "dev_host": "aivideo-app.com",
+   "test_labels": [
+    "doi_Deva",
+    "mni_Mtei"
+   ],
+   "test_hosts": [
+    "aivideo-app.com"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "lug_Latn",
+   "dev_host": "help.grindr.com",
+   "test_labels": [
+    "doi_Deva"
+   ],
+   "test_hosts": [
+    "help.grindr.com"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "lug_Latn",
+   "dev_host": "www.divmagic.com",
+   "test_labels": [
+    "ewe_Latn"
+   ],
+   "test_hosts": [
+    "www.divmagic.com"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "nah_Latn",
+   "dev_host": "incubator.m.wikimedia.org",
+   "test_labels": [
+    "cak_Latn",
+    "efi_Latn",
+    "mni_Mtei",
+    "otw_Latn",
+    "pfl_Latn",
+    "shn_Mymr",
+    "yua_Latn"
+   ],
+   "test_hosts": [
+    "incubator.m.wikimedia.org"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "sma_Latn",
+   "dev_host": "www.socialstyrelsen.se",
+   "test_labels": [
+    "rmn_Latn"
+   ],
+   "test_hosts": [
+    "www.socialstyrelsen.se"
+   ],
+   "kind": "exact"
+  },
+  {
+   "dev_label": "xmf_Geor",
+   "dev_host": "incubator.m.wikimedia.org",
+   "test_labels": [
+    "cak_Latn",
+    "efi_Latn",
+    "mni_Mtei",
+    "otw_Latn",
+    "pfl_Latn",
+    "shn_Mymr",
+    "yua_Latn"
+   ],
+   "test_hosts": [
+    "incubator.m.wikimedia.org"
+   ],
+   "kind": "exact"
+  }
+ ]
+}

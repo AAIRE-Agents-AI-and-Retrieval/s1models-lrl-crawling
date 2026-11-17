@@ -1,0 +1,34 @@
+Third-party components and data
+
+This repository does not include third-party model files or corpora. It uses or refers to:
+
+1. GlotLID (language identification model, v3)
+   Kargaran et al., "GlotLID: Language Identification for Low-Resource Languages", Findings of EMNLP 2023.
+   The model file model_v3.bin is NOT shipped. Get it from https://huggingface.co/cis-lmu/glotlid
+   (see the licence on that page) and set the env var LRL_GLOTLID_MODEL to the file.
+   The page labels and the per-link numbers in the released data were computed with this model.
+
+2. GlotCC (web corpus for minority languages)
+   Kargaran et al., "GlotCC: An Open Broad-Coverage CommonCrawl Corpus and Pipeline for Minority Languages",
+   NeurIPS 2024 Datasets and Benchmarks. https://huggingface.co/datasets/cis-lmu/GlotCC-V1
+   The sampled sites and the seed URLs come from the hosts of GlotCC (derived from Common Crawl).
+   No GlotCC text is included.
+
+3. fastText (library of the per-language scorer PL)
+   Joulin et al., "Bag of Tricks for Efficient Text Classification", EACL 2017.
+   https://github.com/facebookresearch/fastText (MIT licence). Installed from PyPI as fasttext-wheel.
+
+4. GlotWeb blocklist
+   config/filterlist.txt is metadata/filterlist.txt of https://github.com/cisnlp/GlotWeb
+   (source and commit: config/filterlist.SOURCE). See the licence of that repository.
+
+5. ISO 639-3 code table
+   The URL-tag features read /usr/share/iso-codes/json/iso_639-3.json from the Debian/Ubuntu package
+   iso-codes (LGPL-2.1). It is not shipped.
+
+6. trafilatura (main-text extraction)
+   Barbaresi, "Trafilatura: A Web Scraping Library and Command-Line Tool for Text Discovery and Extraction", ACL 2021
+   System Demonstrations. https://github.com/adbar/trafilatura (Apache-2.0). The page labels and the page texts of the
+   data set GlotCrawl-60 come from trafilatura.extract.
+
+The Python packages in requirements*.txt keep their own licences.

@@ -1,0 +1,21 @@
+{
+ "label": "bre_Latn",
+ "n": 1000,
+ "omp_threads": "1",
+ "glotlid_load_cpu_s": 9.33589843,
+ "features_cpu_s": 1.5728979800000005,
+ "max_abs_diff_vs_e35_features": 0.0,
+ "train_cpu_s": 5.972199416999999,
+ "train_labels": 15,
+ "train_rows": 120000,
+ "train_pos": 40336,
+ "n_iter": 200,
+ "model_pickle_bytes": 371181,
+ "predict_cpu_s": 0.02320771200000138,
+ "distinct_scores": 757,
+ "per_1000_links_cpu_s": {
+  "features": 1.5728979800000005,
+  "predict": 0.02320771200000138,
+  "total": 1.5961056920000019
+ }
+}
